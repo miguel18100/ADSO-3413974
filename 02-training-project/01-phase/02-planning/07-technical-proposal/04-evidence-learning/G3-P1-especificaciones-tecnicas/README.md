@@ -16,26 +16,29 @@
 
 | Artefacto | Archivo de origen en mi fork | Cómo lo reutilicé |
 |---|---|---|
-| Evidencias de la fase de análisis (G1) | Carpeta de evidencias de G1 del proyecto de formación | Se utilizarán como base para identificar requerimientos, contexto, alcance y necesidades técnicas del proyecto. |
-| Evidencias de diseño (G2) | `02-training-project/01-phase/02-planning/06-architecture/04-evidence-learning/` | Se revisarán los diagramas, diseño de datos y demás artefactos de arquitectura para establecer las especificaciones técnicas de la propuesta. |
+| Evidencias de la fase de análisis (G1) | Carpeta de evidencias de G1 del proyecto de formación | Base de referencia para identificar requerimientos, contexto, alcance y necesidades técnicas del proyecto. |
+| Evidencias de diseño (G2) | `02-training-project/01-phase/02-planning/06-architecture/04-evidence-learning/` | Referencia de diagramas, diseño de datos y artefactos de arquitectura para establecer las especificaciones técnicas de la propuesta. |
 
-Los artefactos anteriores constituyen la base de referencia del proyecto. La reutilización específica, los ajustes y las decisiones derivadas se documentarán conforme se construyan y verifiquen los entregables de G3-P1.
+Los artefactos anteriores constituyen la base de referencia del proyecto. La reutilización específica, los ajustes y las decisiones derivadas se documentan conforme se construyen y verifican los entregables de G3-P1.
 
 ## 3. Qué ajusté o construí
 
 | Artefacto | Qué cambié o construí | Justificación |
 |---|---|---|
-| README de G3-P1 | Se organizó la identificación del producto, el registro de reutilización, la lista de entregables, la autoevaluación y la declaración de uso de IA. | Facilitar la trazabilidad del trabajo y el seguimiento de los criterios de la rúbrica. |
-| Especificaciones técnicas A1-A6 | Pendiente de construcción y verificación. | Cumplir los criterios técnicos, normativos, de licenciamiento, capacidad y estimación económica establecidos para G3-P1. |
-
-Los ajustes y construcciones adicionales se registrarán en esta tabla a medida que se desarrollen y verifiquen.
+| README de G3-P1 | Actualización del seguimiento de avances, entregables, commits, autoevaluación y pendientes. | Mantener trazabilidad del desarrollo y cumplimiento de los criterios de la rúbrica. |
+| A1 - Ficha de especificaciones técnicas | Elaboración de la ficha técnica inicial de SIGMAVITAL. | Identificar y documentar las características técnicas generales del producto. |
+| A2 - Fichas técnicas de software y hardware | Elaboración de cuatro fichas de especificaciones para software propio, software de apoyo e infraestructura propuesta. | Documentar características técnicas, condiciones y requisitos de los componentes seleccionados. |
+| A3 - Referencias legales y técnicas | Documentación de referentes normativos y técnicos, su aplicabilidad y mecanismos de verificación. | Identificar criterios legales y técnicos relevantes para el desarrollo de SIGMAVITAL. |
+| A4 - Inventario de componentes y licencias | Elaboración del inventario de componentes, dependencias, condiciones de licencia, obligaciones y decisión preliminar sobre la licencia del software propio. | Identificar recursos tecnológicos, dependencias, obligaciones y aspectos pendientes de verificación. |
+| A5 - Parámetros de capacidad y servicio | Pendiente de elaboración. | Estimar condiciones de capacidad y servicio de acuerdo con el escenario del proyecto. |
+| A6 - Estimación económica y de esfuerzo | Pendiente de elaboración. | Estimar costos, esfuerzo, recursos y condiciones económicas mediante una hoja de cálculo con fórmulas. |
 
 ## 4. Entregables
 
-- [ ] A1. Formato de ficha técnica.
-- [ ] A2. Fichas técnicas diligenciadas (4 o más).
-- [ ] A3. Referentes técnicos (4 obligatorios y 1 opcional).
-- [ ] A4. Dimensionamiento de licencias e inventario de dependencias.
+- [x] A1. Formato de ficha técnica.
+- [x] A2. Fichas técnicas de software y hardware (4 fichas).
+- [x] A3. Referentes legales y técnicos documentados.
+- [x] A4. Inventario de componentes, licencias y dependencias.
 - [ ] A5. Estimación de condiciones técnicas (5 o más parámetros).
 - [ ] A6. Estimación preliminar de condiciones económicas (hoja de cálculo con fórmulas).
 
@@ -43,51 +46,59 @@ Los ajustes y construcciones adicionales se registrarán en esta tabla a medida 
 
 | Artefacto | Archivo | Estado |
 |---|---|---|
-| A1. Formato de ficha técnica | [Ruta relativa] | [Pendiente/Completado] |
-| A2. Fichas técnicas | [Ruta relativa] | [Pendiente/Completado] |
-| A3. Referentes técnicos | [Ruta relativa] | [Pendiente/Completado] |
-| A4. Licencias y dependencias | [Ruta relativa] | [Pendiente/Completado] |
-| A5. Condiciones técnicas | [Ruta relativa] | [Pendiente/Completado] |
-| A6. Estimación económica | [Ruta relativa] | [Pendiente/Completado] |
+| A1. Ficha de especificaciones técnicas | `A1-Ficha-Especificaciones-Tecnicas-SIGMAVITAL.md` | Completado |
+| A2. Fichas técnicas | `A2-Fichas-Especificaciones-Software-Hardware-SIGMAVITAL.md` | Completado |
+| A3. Referencias legales y técnicas | `A3-Referencias-Legales-y-Tecnicas-SIGMAVITAL.md` | Completado |
+| A4. Inventario de componentes y licencias | `A4-Inventario-Componentes-Licencias-SIGMAVITAL.md` | Completado |
+| A5. Condiciones técnicas | Pendiente de elaboración | Pendiente |
+| A6. Estimación económica | Pendiente de elaboración | Pendiente |
 
 ## 5. Autoevaluación de mínimos
 
 | Criterio | Verificación |
 |---|---|
-| Fichas técnicas diligenciadas | [Cantidad] |
-| Características medibles por ficha | [Cantidad] |
-| Referentes técnicos consultados | [Cantidad] |
-| Ley 1581 de 2012 incluida | [Sí/No] |
-| Ley 23 de 1982 incluida | [Sí/No] |
-| Decisión Andina 351 incluida | [Sí/No] |
-| Estándar técnico incluido | [Sí/No] |
-| Componentes, licencias y dependencias inventariados | [Cantidad] |
-| Parámetros de condiciones técnicas estimados | [Cantidad] |
-| Hoja económica con fórmulas | [Sí/No] |
+| Ficha técnica A1 elaborada | Sí |
+| Fichas técnicas A2 elaboradas | 4 fichas |
+| Características medibles por ficha A2 | Documentadas; revisión final pendiente |
+| Referentes legales y técnicos A3 documentados | Sí |
+| Ley 1581 de 2012 incluida | Sí |
+| Decreto 1074 de 2015 incluido | Sí |
+| Ley 23 de 1982 incluida | Sí |
+| Decisión Andina 351 de 1993 incluida | Sí |
+| Estándar técnico incluido | ISO/IEC 25010 |
+| Componentes, licencias y dependencias inventariados | 6 componentes y 5 dependencias |
+| Decisión de licencia del software propio | Pendiente |
+| Parámetros de condiciones técnicas estimados | Pendiente A5 |
+| Hoja económica con fórmulas | Pendiente A6 |
 
-Esta autoevaluación se completará únicamente después de verificar los artefactos.
+Esta autoevaluación es un registro de avance y no sustituye la verificación final de los criterios de la guía.
 
 ## 6. Historial de trabajo
 
 | Fecha | Actividad realizada | Commit |
 |---|---|---|
 | 2026-11-29 | Organización inicial de las carpetas y evidencias de G3-P1 y G3-P2 | Pendiente de identificar commits anteriores |
-| 2026-11-30 | Actualización y organización inicial de este README | Commit por registrar |
+| 2026-11-29 | Elaboración de A1 - Ficha de especificaciones técnicas | `739dffc` |
+| 2026-11-30 | Elaboración de A2 - Fichas de especificaciones de software y hardware | `7e06ad3` |
+| 2026-11-30 | Elaboración de A3 - Referencias legales y técnicas | `286281d` |
+| 2026-11-30 | Elaboración de A4 - Inventario de componentes, licencias y dependencias | `2b67910` |
+| 2026-11-30 | Actualización del README de seguimiento de G3-P1 | Pendiente de commit |
+
 Se registrará el trabajo realizado en al menos dos días distintos y se mantendrá un mínimo de tres commits asociados al producto, conforme a las instrucciones de la actividad.
 
 ## 7. Fuentes consultadas
 
-| Fuente | Fecha de consulta | Utilidad |
-|---|---|---|
-| [Nombre y enlace de la fuente] | [AAAA-MM-DD] | [Descripción] |
+Las fuentes normativas y técnicas utilizadas en A3 están documentadas en el archivo:
 
-Las referencias normativas y técnicas deberán verificarse en fuentes oficiales. Los precios y valores económicos deberán indicar su fuente y fecha de consulta.
+`A3-Referencias-Legales-y-Tecnicas-SIGMAVITAL.md`
+
+Los precios, valores económicos, licencias y características que requieran confirmación deberán indicar su fuente y fecha de consulta en los entregables correspondientes.
 
 ## 8. Uso de herramientas de IA
 
 | Herramienta | Uso | Parte del producto | Verificación |
 |---|---|---|---|
-| ChatGPT (OpenAI) | Apoyo en la organización de entregables, estructuración de documentación, revisión de redacción, orientación técnica y asistencia en matrices y estimaciones preliminares. | Organización y documentación de las especificaciones técnicas (A1–A6). | Los contenidos fueron revisados, ajustados y verificados por el autor antes de incorporarlos al repositorio. |
+| ChatGPT (OpenAI) | Apoyo en organización de entregables, estructuración de documentación, revisión de redacción, orientación técnica y asistencia en matrices y estimaciones preliminares. | Organización y documentación de las especificaciones técnicas (A1–A6). | Los contenidos fueron revisados, ajustados y verificados por el autor antes de incorporarlos al repositorio. |
 
 La inteligencia artificial se utilizó como herramienta de apoyo durante el desarrollo de esta evidencia. Las decisiones técnicas, revisión, adaptación de contenidos, validación de entregables y responsabilidad sobre el resultado final corresponden al autor.
 
@@ -102,8 +113,3 @@ Declaro además que no incluí datos personales reales ni documentos reales de t
 Usuario de GitHub: @miguel18100
 
 Fecha: 2026-11-30
-
-
-
-
-
