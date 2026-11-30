@@ -1,4 +1,4 @@
-﻿# A4. Inventario de componentes, licencias y dependencias de SIGMAVITAL
+# A4. Inventario de componentes, licencias y dependencias de SIGMAVITAL
 
 ## 1. Identificación
 
@@ -171,26 +171,36 @@ instalados, adquiridos, desplegados o contratados.
 
 ## 5. Decisión preliminar sobre la licencia del software propio
 
-SIGMAVITAL se identifica como software propio en desarrollo académico.
-Sin embargo, a la fecha de elaboración de este inventario no se establece
-una licencia definitiva para su distribución.
+SIGMAVITAL se identifica como software propio en desarrollo académico. A la fecha de revisión, no se ha formalizado una licencia de distribución para el software.
 
-### Decisión pendiente
+### 5.1. Recomendación provisional
 
-- Definir si el software se distribuirá como software propietario,
-  libre o de código abierto.
-- Confirmar los derechos de los autores y participantes.
-- Revisar las dependencias y sus condiciones.
-- Documentar la licencia seleccionada.
-- Incluir los avisos de licencia correspondientes.
-- Verificar la compatibilidad de las licencias de los componentes
-  incorporados.
+Se recomienda no declarar ni aplicar una licencia de código abierto al software propio hasta que los autores y responsables del proyecto acuerden formalmente las condiciones de uso, modificación y distribución.
 
-### Estado
+Mientras se adopta dicha decisión:
 
-La decisión de licencia permanece pendiente de aprobación y documentación.
-No se declara que SIGMAVITAL esté licenciado bajo MIT, GPL, Apache u
-otra licencia específica.
+- No se debe atribuir al proyecto una licencia MIT, GPL, Apache u otra licencia sin autorización y decisión documentada.
+- La publicación del repositorio no debe interpretarse como una autorización general para reutilizar, modificar o redistribuir el software.
+- Se deben identificar los autores, aportes y derechos que correspondan.
+- Las licencias de las dependencias deben analizarse independientemente de la licencia del software propio.
+- La decisión definitiva deberá documentarse en el repositorio y reflejarse en los avisos y archivos de licencia que correspondan.
+
+### 5.2. Criterios para la decisión definitiva
+
+| Criterio | Acción requerida | Estado |
+|---|---|---|
+| Titularidad y autoría | Identificar autores, aportes y derechos correspondientes | Pendiente de formalización |
+| Modelo de distribución | Definir si el software será propietario, abierto u otro modelo permitido | Pendiente de decisión |
+| Compatibilidad de dependencias | Revisar condiciones de los componentes incorporados | Pendiente de verificación |
+| Licencia seleccionada | Documentar la licencia aprobada por los responsables | Pendiente |
+| Archivo y avisos | Incorporar el archivo de licencia y avisos correspondientes, si aplica | Pendiente |
+| Revisión final | Verificar que la documentación y el repositorio reflejen la decisión | Pendiente |
+
+### 5.3. Estado de la decisión
+
+La licencia de SIGMAVITAL permanece pendiente de formalización. La recomendación provisional es no otorgar una licencia abierta sin una decisión explícita de los responsables del proyecto.
+
+Esta recomendación no constituye una decisión jurídica definitiva ni sustituye la revisión de titularidad y derechos de los autores.
 
 ## 6. Matriz resumida
 
@@ -205,15 +215,31 @@ otra licencia específica.
 
 ## 7. Obligaciones y controles propuestos
 
-- Mantener un inventario actualizado de componentes.
-- Registrar versiones de software y dependencias.
-- Revisar las licencias antes de distribuir el sistema.
-- Conservar avisos de copyright y licencia cuando corresponda.
-- Documentar componentes propios y de terceros.
-- Revisar compatibilidad entre licencias.
-- Registrar cambios y actualizaciones.
-- Documentar costos de adquisición, operación y mantenimiento.
-- Evitar utilizar componentes cuya licencia o procedencia no haya sido revisada.
+- Mantener un inventario actualizado de componentes, versiones y dependencias.
+- Registrar la procedencia de cada componente incorporado.
+- Verificar las licencias de las versiones efectivamente utilizadas.
+- Conservar avisos de copyright, licencia y atribución cuando corresponda.
+- Documentar la licencia del software propio una vez formalizada.
+- Revisar compatibilidad entre licencias de componentes y el modelo de distribución seleccionado.
+- Registrar cambios, actualizaciones y sustituciones de componentes.
+- Documentar costos de adquisición, operación, mantenimiento y soporte.
+- Evitar incorporar componentes cuya licencia, procedencia o condiciones de uso no hayan sido revisadas.
+- Mantener evidencia de las verificaciones realizadas, incluyendo enlaces a fuentes oficiales y fecha de consulta.
+- Revisar el inventario antes de publicar nuevas versiones o distribuir el software.
+
+### 7.1. Registro de verificación pendiente
+
+| Elemento | Acción | Evidencia requerida | Estado |
+|---|---|---|---|
+| SIGMAVITAL | Formalizar modelo y licencia de distribución | Decisión documentada y archivo de licencia, si aplica | Pendiente |
+| MySQL / MariaDB | Confirmar motor, versión y condiciones aplicables | Documentación oficial de la versión seleccionada | Pendiente |
+| Docker / Compose | Confirmar herramientas, ediciones y condiciones de uso | Documentación oficial de las herramientas seleccionadas | Pendiente |
+| Nginx | Confirmar versión y avisos aplicables | Documentación y licencia de la versión | Pendiente |
+| Laravel | Confirmar versión y licencia de la dependencia | Registro de dependencias y fuente oficial | Pendiente |
+| React | Confirmar versión y licencia de la dependencia | Registro de dependencias y fuente oficial | Pendiente |
+| Vite | Confirmar versión y licencia de la dependencia | Registro de dependencias y fuente oficial | Pendiente |
+| Infraestructura | Validar recursos y costos | Cotización, propuesta de proveedor o escenario documentado | Pendiente |
+| Inventario general | Actualizar versiones, procedencia y cambios | Inventario revisado | Pendiente |
 
 ## 8. Limitaciones y supuestos
 
@@ -238,6 +264,8 @@ y mantenimiento del sistema.
 ## 10. Registro de revisión
 
 - Evidencia: G3-P1 A4.
-- Estado: Inventario preliminar documentado.
-- Próxima actividad: Verificar versiones, licencias, costos y decisión
-  de distribución del software propio.
+- Estado: Inventario preliminar documentado y revisado.
+- Alcance de la revisión: componentes, dependencias, licencias, costos, obligaciones y decisión preliminar sobre la licencia del software propio.
+- Decisión sobre licencia del software propio: pendiente de formalización; se recomienda no otorgar una licencia abierta hasta que exista una decisión explícita.
+- Próxima actividad: verificar versiones, licencias, costos, procedencia y modelo de distribución.
+- Evidencia de validación futura: fuentes oficiales, registros de dependencias, decisión de licencia y cotizaciones o estimaciones documentadas.

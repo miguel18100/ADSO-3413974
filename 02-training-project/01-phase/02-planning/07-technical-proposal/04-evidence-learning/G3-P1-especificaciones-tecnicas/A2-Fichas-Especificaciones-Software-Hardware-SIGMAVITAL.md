@@ -1,4 +1,4 @@
-﻿# A2 - Fichas de Especificaciones de Software y Hardware
+# A2 - Fichas de Especificaciones de Software y Hardware
 
 Proyecto: SIGMAVITAL  
 Producto: G3-P1 - Especificaciones técnicas  
@@ -148,7 +148,7 @@ deberán establecerse durante la implementación.
 | 3 | Almacenamiento | SSD de 100 GB como punto inicial de estimación |
 | 4 | Sistema operativo | Linux Server compatible con Docker |
 | 5 | Conectividad | Interfaz de red con conectividad HTTPS |
-| 6 | Ancho de banda | Mínimo inicial de referencia de 100 Mbps; validar con carga real |
+| 6 | Ancho de banda | Hasta 100 Mbps como referencia inicial; ajustar según escenario de capacidad y validar mediante pruebas de carga |
 | 7 | Servicios | Docker, aplicación backend y componentes web |
 | 8 | Publicación | TCP 443 mediante configuración de servidor web/proxy |
 | 9 | Disponibilidad | Depende del proveedor, arquitectura y SLA contratado |
@@ -200,7 +200,7 @@ No se consideran dimensionamiento definitivo ni capacidad garantizada.
 |---|---|---|
 | 1 | CPU | 4 vCPU como punto inicial de estimación |
 | 2 | RAM | 8 GB como punto inicial de estimación |
-| 3 | Almacenamiento | SSD de 150 GB como punto inicial de estimación |
+| 3 | Almacenamiento | SSD de 100 GB como punto inicial de estimación, con reserva de crecimiento según A5 |
 | 4 | Motor | MySQL 8.0 o MariaDB 10.4+ |
 | 5 | Motor de almacenamiento | InnoDB |
 | 6 | Red | Red privada con el servidor de aplicación |

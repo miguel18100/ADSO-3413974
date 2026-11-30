@@ -1,4 +1,4 @@
-﻿# G3-P1 · Especificaciones técnicas
+# G3-P1 · Especificaciones técnicas
 
 ## 1. Identificación
 
@@ -19,7 +19,7 @@
 | Evidencias de la fase de análisis (G1) | Carpeta de evidencias de G1 del proyecto de formación | Base de referencia para identificar requerimientos, contexto, alcance y necesidades técnicas del proyecto. |
 | Evidencias de diseño (G2) | `02-training-project/01-phase/02-planning/06-architecture/04-evidence-learning/` | Referencia de diagramas, diseño de datos y artefactos de arquitectura para establecer las especificaciones técnicas de la propuesta. |
 
-Los artefactos anteriores constituyen la base de referencia del proyecto. La reutilización específica, los ajustes y las decisiones derivadas se documentan conforme se construyen y verifican los entregables de G3-P1.
+Los artefactos anteriores constituyen la base de referencia del proyecto. La reutilización específica, los ajustes y las decisiones derivadas se documentan conforme se construyen y verifican los entregables de G3-P1. Durante la revisión de consistencia se armonizaron las referencias preliminares de almacenamiento y ancho de banda de A2 con los escenarios de capacidad definidos en A5.
 
 ## 3. Qué ajusté o construí
 
@@ -27,31 +27,33 @@ Los artefactos anteriores constituyen la base de referencia del proyecto. La reu
 |---|---|---|
 | README de G3-P1 | Actualización del seguimiento de avances, entregables, commits, autoevaluación y pendientes. | Mantener trazabilidad del desarrollo y cumplimiento de los criterios de la rúbrica. |
 | A1 - Ficha de especificaciones técnicas | Elaboración de la ficha técnica inicial de SIGMAVITAL. | Identificar y documentar las características técnicas generales del producto. |
-| A2 - Fichas técnicas de software y hardware | Elaboración de cuatro fichas de especificaciones para software propio, software de apoyo e infraestructura propuesta. | Documentar características técnicas, condiciones y requisitos de los componentes seleccionados. |
-| A3 - Referencias legales y técnicas | Documentación de referentes normativos y técnicos, su aplicabilidad y mecanismos de verificación. | Identificar criterios legales y técnicos relevantes para el desarrollo de SIGMAVITAL. |
-| A4 - Inventario de componentes y licencias | Elaboración del inventario de componentes, dependencias, condiciones de licencia, obligaciones y decisión preliminar sobre la licencia del software propio. | Identificar recursos tecnológicos, dependencias, obligaciones y aspectos pendientes de verificación. |
+| A2 - Fichas técnicas de software y hardware | Elaboración y revisión de cuatro fichas de especificaciones para software propio, software de apoyo e infraestructura propuesta; armonización preliminar del almacenamiento y ancho de banda con A5. | Documentar características técnicas, condiciones y requisitos de los componentes seleccionados, manteniendo coherencia entre dimensionamiento y escenarios. |
+| A3 - Referencias legales y técnicas | Documentación de referentes normativos y técnicos, aplicabilidad y mecanismos de verificación; actualización de una referencia de calidad de software. | Identificar criterios legales y técnicos relevantes para el desarrollo de SIGMAVITAL. |
+| A4 - Inventario de componentes y licencias | Elaboración y revisión del inventario de componentes, dependencias, condiciones de licencia, obligaciones y decisiones pendientes. | Identificar recursos tecnológicos, dependencias, obligaciones y aspectos pendientes de verificación. |
 | A5 - Parámetros de capacidad y servicio | Elaboración de parámetros preliminares de usuarios, concurrencia, procesamiento, almacenamiento, conectividad, rendimiento, disponibilidad, seguridad, continuidad y recuperación. | Establecer una base de dimensionamiento y condiciones de servicio que deberán validarse mediante pruebas. |
 | A6 - Estimación económica y de esfuerzo | Elaboración de hoja de cálculo con fórmulas para estimar esfuerzo humano, infraestructura, licencias, operación, riesgos y costos a 12 y 36 meses. | Proporcionar una estimación económica preliminar trazable, con supuestos, fórmulas y escenarios que deberán ajustarse al escenario asignado. |
 
 ## 4. Entregables
 
-- [x] A1. Formato de ficha técnica.
-- [x] A2. Fichas técnicas de software y hardware (4 fichas).
+- [x] A1. Formato de ficha técnica elaborado.
+- [x] A2. Cuatro fichas técnicas de software y hardware elaboradas.
 - [x] A3. Referentes legales y técnicos documentados.
-- [x] A4. Inventario de componentes, licencias y dependencias.
-- [x] A5. Estimación de condiciones técnicas (parámetros de capacidad, servicio, continuidad y recuperación documentados; validación real pendiente).
-- [x] A6. Estimación preliminar de condiciones económicas (hoja de cálculo con fórmulas; valores y supuestos preliminares pendientes de validación y ajuste al escenario asignado).
+- [x] A4. Inventario de componentes, licencias y dependencias elaborado.
+- [x] A5. Parámetros preliminares de capacidad, servicio, continuidad y recuperación documentados.
+- [x] A6. Hoja de cálculo económica con fórmulas y estimaciones preliminares elaborada.
+
+La elaboración documental de los artefactos no implica que todos los componentes, parámetros, licencias, precios o escenarios hayan sido verificados o implementados. Las validaciones pendientes se identifican en los archivos correspondientes.
 
 ### Archivos entregados
 
 | Artefacto | Archivo | Estado |
 |---|---|---|
-| A1. Ficha de especificaciones técnicas | `A1-Ficha-Especificaciones-Tecnicas-SIGMAVITAL.md` | Completado |
-| A2. Fichas técnicas | `A2-Fichas-Especificaciones-Software-Hardware-SIGMAVITAL.md` | Completado |
-| A3. Referencias legales y técnicas | `A3-Referencias-Legales-y-Tecnicas-SIGMAVITAL.md` | Completado |
-| A4. Inventario de componentes y licencias | `A4-Inventario-Componentes-Licencias-SIGMAVITAL.md` | Completado |
-| A5. Condiciones técnicas | A5-Parametros-Capacidad-y-Servicio-SIGMAVITAL.md | Elaborado; validación mediante pruebas pendiente |
-| A6. Estimación económica | A6-Estimacion-Economica-y-Esfuerzo-SIGMAVITAL.xlsx | Elaborado; estimación preliminar pendiente de validación y ajuste al escenario asignado |
+| A1. Ficha de especificaciones técnicas | `A1-Ficha-Especificaciones-Tecnicas-SIGMAVITAL.md` | Elaborado y documentado |
+| A2. Fichas técnicas | `A2-Fichas-Especificaciones-Software-Hardware-SIGMAVITAL.md` | Cuatro fichas elaboradas |
+| A3. Referencias legales y técnicas | `A3-Referencias-Legales-y-Tecnicas-SIGMAVITAL.md` | Documentado; aplicabilidad y verificación final pendientes |
+| A4. Inventario de componentes y licencias | `A4-Inventario-Componentes-Licencias-SIGMAVITAL.md` | Elaborado; decisiones y verificaciones finales pendientes |
+| A5. Condiciones técnicas | `A5-Parametros-Capacidad-y-Servicio-SIGMAVITAL.md` | Parámetros documentados; pruebas reales pendientes |
+| A6. Estimación económica | `A6-Estimacion-Economica-y-Esfuerzo-SIGMAVITAL.xlsx` | Elaborado; valores preliminares y escenario definitivo pendientes de validación |
 
 ## 5. Autoevaluación de mínimos
 
@@ -59,48 +61,48 @@ Los artefactos anteriores constituyen la base de referencia del proyecto. La reu
 |---|---|
 | Ficha técnica A1 elaborada | Sí |
 | Fichas técnicas A2 elaboradas | 4 fichas |
-| Características medibles por ficha A2 | Documentadas; revisión final pendiente |
+| Características medibles por ficha A2 | Documentadas; verificación final pendiente |
 | Referentes legales y técnicos A3 documentados | Sí |
 | Ley 1581 de 2012 incluida | Sí |
 | Decreto 1074 de 2015 incluido | Sí |
 | Ley 23 de 1982 incluida | Sí |
 | Decisión Andina 351 de 1993 incluida | Sí |
-| Estándar técnico incluido | ISO/IEC 25010 |
+| Referente técnico de calidad de software | Referencia académica sobre modelos de calidad en sistemas de salud |
 | Componentes, licencias y dependencias inventariados | 6 componentes y 5 dependencias |
-| Decisión de licencia del software propio | Pendiente |
+| Decisión definitiva de licencia del software propio | Pendiente |
 | Parámetros de condiciones técnicas estimados | Documentados en A5; pruebas reales pendientes |
-| Hoja económica con fórmulas | Elaborada en A6; supuestos, valores y escenario definitivo pendientes de validación |
+| Hoja económica con fórmulas | Elaborada en A6; cotizaciones, supuestos y escenario definitivo pendientes de validación |
 
-Esta autoevaluación es un registro de avance y no sustituye la verificación final de los criterios de la guía.
+Esta autoevaluación constituye un registro del estado documental del producto y no sustituye la verificación de los criterios de la guía, las pruebas reales ni la validación por parte del instructor.
 
 ## 6. Historial de trabajo
 
 | Fecha | Actividad realizada | Commit |
 |---|---|---|
-| 2026-11-29 | Organización inicial de las carpetas y evidencias de G3-P1 y G3-P2 | Pendiente de identificar commits anteriores |
 | 2026-11-29 | Elaboración de A1 - Ficha de especificaciones técnicas | `739dffc` |
-| 2026-11-30 | Elaboración de A2 - Fichas de especificaciones de software y hardware | `7e06ad3` |
+| 2026-11-30 | Elaboración de A2 - Fichas técnicas de software y hardware | `7e06ad3` |
 | 2026-11-30 | Elaboración de A3 - Referencias legales y técnicas | `286281d` |
-| 2026-11-30 | Elaboración de A4 - Inventario de componentes, licencias y dependencias | `2b67910` |
-| 2026-11-30 | Elaboración de A5 - Parámetros de capacidad y servicio | Pendiente de commit |
-| 2026-11-30 | Elaboración de A6 - Estimación económica y de esfuerzo mediante hoja de cálculo con fórmulas | Pendiente de commit |
-| 2026-11-30 | Actualización del README de seguimiento de G3-P1 (A1-A6) | Pendiente de commit |
+| 2026-11-30 | Elaboración de A4 - Inventario de componentes y licencias | `2b67910` |
+| 2026-11-30 | Actualización de README con seguimiento de A1-A4 | `4e3ae62` |
+| 2026-11-30 | Elaboración y documentación de A5 - Parámetros de capacidad y servicio | `ab0b69b` |
+| 2026-11-30 | Elaboración de A6 - Estimación económica y de esfuerzo | `7b3f729` |
+| 2026-11-30 | Actualización de A3 - Sustitución de referencia de calidad de software | `a8ebd21` |
 
-Se registrará el trabajo realizado en al menos dos días distintos y se mantendrá un mínimo de tres commits asociados al producto, conforme a las instrucciones de la actividad.
+El historial del repositorio registra el desarrollo y las actualizaciones del producto. Los commits anteriores relacionados con la organización inicial y el README también se conservan en Git.
 
 ## 7. Fuentes consultadas
 
-Las fuentes normativas y técnicas utilizadas en A3 están documentadas en el archivo:
+Las fuentes normativas, legales y técnicas utilizadas en A3 están documentadas en el archivo:
 
 `A3-Referencias-Legales-y-Tecnicas-SIGMAVITAL.md`
 
-Los precios, valores económicos, licencias y características que requieran confirmación deberán indicar su fuente y fecha de consulta en los entregables correspondientes.
+Los precios, valores económicos, licencias, características de infraestructura y parámetros que requieran confirmación deberán indicar su fuente, fecha de consulta y condición de verificación en los entregables correspondientes.
 
 ## 8. Uso de herramientas de IA
 
 | Herramienta | Uso | Parte del producto | Verificación |
 |---|---|---|---|
-| ChatGPT (OpenAI) | Apoyo en organización de entregables, estructuración de documentación, revisión de redacción, orientación técnica y asistencia en matrices y estimaciones preliminares. | Organización y documentación de las especificaciones técnicas (A1–A6). | Los contenidos fueron revisados, ajustados y verificados por el autor antes de incorporarlos al repositorio. |
+| ChatGPT (OpenAI) | Apoyo en organización de entregables, estructuración documental, revisión de redacción, orientación técnica y asistencia en matrices y estimaciones preliminares. | Organización y documentación de las especificaciones técnicas (A1-A6). | Los contenidos fueron revisados, ajustados y contrastados por el autor antes de incorporarlos al repositorio. |
 
 La inteligencia artificial se utilizó como herramienta de apoyo durante el desarrollo de esta evidencia. Las decisiones técnicas, revisión, adaptación de contenidos, validación de entregables y responsabilidad sobre el resultado final corresponden al autor.
 
@@ -115,4 +117,3 @@ Declaro además que no incluí datos personales reales ni documentos reales de t
 Usuario de GitHub: @miguel18100
 
 Fecha: 2026-11-30
-
