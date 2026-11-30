@@ -1,0 +1,179 @@
+﻿# A1 - Ficha de Especificaciones Técnicas de SIGMAVITAL
+
+## 1. Identificación de la solución
+
+| Campo | Especificación |
+|---|---|
+| Nombre del proyecto | SIGMAVITAL |
+| Nombre de la solución | Sistema Gestor de Ambulancias (SGA) |
+| Tipo de solución | Aplicación web de gestión operativa y administrativa |
+| Dominio funcional | Gestión de servicios de ambulancias y atención prehospitalaria |
+| Documento | A1 - Ficha de Especificaciones Técnicas |
+| Fase | G3 - Propuesta técnica |
+| Producto | G3-P1 - Especificaciones técnicas |
+| Versión documental | 1.0 |
+| Estado | Propuesta técnica documentada, pendiente de validación integral |
+| Moneda de referencia | COP |
+| Fuente principal | Documentación de análisis G1 y arquitectura G2 del proyecto SIGMAVITAL |
+
+## 2. Objetivo de la solución
+
+SIGMAVITAL tiene como objetivo centralizar y gestionar información relacionada con
+la operación de servicios de ambulancias, facilitando el registro, seguimiento,
+asignación, control y trazabilidad de las actividades operativas y administrativas.
+
+La solución contempla módulos relacionados con solicitudes, servicios,
+ambulancias, asignaciones de personal, pacientes, proveedores, contratos,
+documentos, novedades operativas, visitantes, PQRS, gestión financiera y auditoría.
+
+## 3. Características técnicas generales
+
+| Característica | Especificación |
+|---|---|
+| Tipo de arquitectura | Monolito modular |
+| Arquitectura lógica | Cuatro capas documentadas |
+| Backend | PHP 8.3 con Laravel 11 |
+| Frontend | React 18 con Vite |
+| Comunicación frontend-backend | API REST sobre HTTPS |
+| Comunicación en tiempo real | WebSockets, Laravel Echo y Reverb, según propuesta |
+| Motor de base de datos | MySQL 8.0 o MariaDB 10.4+ |
+| Motor de almacenamiento | InnoDB |
+| Persistencia | PDO/MySQL, según documentación arquitectónica |
+| Infraestructura propuesta | Docker y Docker Compose |
+| Servidor web | Nginx |
+| Protocolo web | HTTPS |
+| Puerto web propuesto | TCP 443 |
+| Puerto de base de datos | TCP 3306, en red privada |
+| Correo electrónico | SMTP con TLS, puerto 587 propuesto |
+| Autenticación | JWT, según arquitectura documentada |
+| Control de acceso | RBAC (control de acceso basado en roles) |
+| Seguridad de contraseñas | Argon2id o bcrypt, según documentación |
+| Integridad documental | Hash SHA-256, según diseño |
+| Interfaz | Aplicación web tipo SPA |
+| Despliegue | Modelo propuesto de tres nodos |
+| Estado de implementación | Las tecnologías y configuraciones corresponden a documentación de propuesta; no se declara despliegue productivo verificado |
+
+## 4. Componentes funcionales contemplados
+
+| Componente | Descripción |
+|---|---|
+| Gestión de solicitudes | Registro y seguimiento de solicitudes de servicios |
+| Gestión de servicios | Control del ciclo operativo de los servicios |
+| Gestión de ambulancias | Administración y consulta de unidades |
+| Asignaciones | Asignación de unidades y personal |
+| Gestión de pacientes | Registro y gestión de información asociada a pacientes |
+| Gestión de personal | Administración de personal vinculado a operaciones |
+| Gestión de proveedores | Registro y gestión de proveedores |
+| Contratos | Administración de contratos y relaciones con proveedores |
+| Gestión financiera | Registro y control de movimientos y documentos financieros |
+| PQRS | Gestión de peticiones, quejas, reclamos y sugerencias |
+| Novedades operativas | Registro y seguimiento de novedades |
+| Auditoría | Trazabilidad de actividades y registros |
+
+## 5. Arquitectura de despliegue propuesta
+
+La propuesta documentada contempla tres nodos principales:
+
+1. Cliente: navegador web desde el dispositivo del usuario.
+2. Servidor de aplicación: backend, frontend y componentes de aplicación.
+3. Servidor de base de datos: persistencia de datos en una red privada.
+
+La comunicación entre cliente y aplicación se propone mediante HTTPS.
+La conexión entre aplicación y base de datos se plantea sobre TCP 3306
+dentro de una red privada, evitando el acceso directo del cliente a la base de datos.
+
+Esta configuración corresponde a la arquitectura propuesta y requiere validación
+en el entorno real de despliegue.
+
+## 6. Seguridad técnica propuesta
+
+- Autenticación mediante el mecanismo JWT documentado.
+- Control de acceso basado en roles (RBAC).
+- Protección de credenciales mediante Argon2id o bcrypt.
+- Comunicación web cifrada mediante HTTPS/TLS.
+- Restricción de acceso directo a la base de datos.
+- Registro y trazabilidad de eventos de auditoría.
+- Integridad documental mediante SHA-256.
+- Protección de información personal conforme al marco normativo aplicable.
+- Aplicación de políticas de acceso y restricciones sobre información sensible.
+
+Las medidas descritas son requisitos y decisiones documentadas que deberán
+validarse mediante pruebas y evidencia de implementación.
+
+## 7. Requisitos de infraestructura
+
+La infraestructura definitiva deberá determinarse a partir de la variante
+de capacidad confirmada por el instructor, los resultados de las pruebas
+de carga y las condiciones del proveedor seleccionado.
+
+La propuesta contempla:
+
+- Servidor de aplicación.
+- Servidor o servicio de base de datos.
+- Red privada entre aplicación y base de datos.
+- Servicio de almacenamiento documental.
+- Servicio de correo electrónico.
+- Contenedores Docker para facilitar despliegue y configuración.
+- Servidor web Nginx.
+- Mecanismos de respaldo y recuperación.
+
+No se declara capacidad de hardware, rendimiento ni disponibilidad productiva
+como verificados mientras no existan pruebas o evidencias correspondientes.
+
+## 8. Referencias y trazabilidad documental
+
+Esta ficha se construye a partir de los documentos técnicos previamente elaborados:
+
+| Fuente | Relación con esta ficha |
+|---|---|
+| G1-P1 - Caracterización de la solución | Contexto, objetivo y alcance general |
+| G1-P1 - Matriz de requisitos y casos de uso | Funcionalidades y necesidades del sistema |
+| G2-P1 - A1 Requisitos y decisiones tecnológicas | Selección y justificación tecnológica |
+| G2-P1 - A4 Software Architecture Decisions | Arquitectura lógica, capas y decisiones de diseño |
+| G2-P1 - A6 Deployment Specification | Arquitectura de despliegue y comunicaciones |
+| G2-P2 - Diseño de datos | Modelo de datos, persistencia y consideraciones de seguridad |
+
+## 9. Supuestos y restricciones
+
+- La solución se plantea como una aplicación web.
+- La arquitectura documentada corresponde a un monolito modular.
+- La infraestructura definitiva depende de la variante de capacidad aprobada.
+- Las tecnologías propuestas deben verificarse en el entorno de implementación.
+- Los costos de infraestructura, licencias y servicios deberán detallarse en los productos posteriores.
+- La capacidad, rendimiento y disponibilidad no se consideran certificados sin pruebas.
+- El tratamiento de información personal deberá ajustarse a las obligaciones legales aplicables.
+- La variante de capacidad deberá confirmarse con el instructor antes de consolidar los cálculos de infraestructura.
+
+## 10. Estado de validación
+
+| Elemento | Estado |
+|---|---|
+| Caracterización funcional | Documentada en G1 |
+| Requisitos funcionales y no funcionales | Documentados en G1 |
+| Decisiones tecnológicas | Documentadas en G2 |
+| Arquitectura de software | Documentada en G2 |
+| Diseño de despliegue | Documentado en G2 |
+| Tecnologías seleccionadas | Documentadas como propuesta |
+| Despliegue productivo | No verificado |
+| Pruebas de rendimiento | Pendientes de validación según entorno |
+| Capacidad definitiva | Pendiente de confirmación de variante |
+| Validación integral de esta ficha | Pendiente |
+
+## 11. Conclusión
+
+SIGMAVITAL cuenta con una base documental de análisis, requisitos,
+arquitectura de software y diseño de datos que permite consolidar
+una propuesta técnica inicial.
+
+Esta ficha integra las características generales de la solución,
+la arquitectura tecnológica documentada, los componentes funcionales,
+los aspectos de seguridad, las necesidades de infraestructura y
+las fuentes de trazabilidad.
+
+Las especificaciones deberán complementarse con las fichas de componentes,
+las referencias normativas, el inventario de licencias, el análisis de capacidad
+y la estimación económica de G3-P1.
+
+---
+
+Documento elaborado como evidencia técnica del producto G3-P1.
