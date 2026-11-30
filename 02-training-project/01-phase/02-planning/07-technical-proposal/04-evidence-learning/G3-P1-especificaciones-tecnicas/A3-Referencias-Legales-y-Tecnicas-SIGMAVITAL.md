@@ -170,37 +170,28 @@ en SIGMAVITAL.
 Decisión Andina 351 de 1993.
 https://www.derechodeautor.gov.co/es/decision-andina
 
-## 7. ISO/IEC 25010:2023 - Modelo de calidad del producto de software
+## 7. Modelo de calidad del software en sistemas de salud
 
 ### Descripción
 
-ISO/IEC 25010:2023 establece un modelo de calidad del producto aplicable
-a productos de software y productos de tecnologías de información y
-comunicación. El modelo define características y subcaracterísticas
-utilizables como referencia para especificar, medir y evaluar calidad.
+El artículo académico *Assessing the impact of software quality models in healthcare software systems* analiza la relevancia y aplicación de modelos de calidad de software en sistemas relacionados con el ámbito de la salud, considerando diferentes características y enfoques utilizados para evaluar la calidad de los productos de software.
 
 ### Relevancia para SIGMAVITAL
 
-La norma se propone como referencia para organizar criterios de calidad
-del sistema, definir métricas y orientar pruebas de evaluación.
+La publicación constituye una referencia académica para orientar el análisis de calidad de SIGMAVITAL, debido a que permite fundamentar la consideración de características de calidad del software en sistemas vinculados con servicios de salud.
 
 ### Aplicabilidad propuesta
 
-Se utilizará como referencia para establecer criterios medibles asociados
-a aspectos como:
+Se utilizará como referencia académica complementaria para orientar criterios medibles relacionados con:
 
 - Adecuación funcional.
 - Eficiencia de desempeño.
-- Compatibilidad.
-- Capacidad de interacción.
+- Usabilidad.
 - Fiabilidad.
 - Seguridad.
 - Mantenibilidad.
-- Flexibilidad.
-- Seguridad operacional.
 
-La selección de características y métricas deberá ajustarse a la versión
-oficial de la norma y a los objetivos del proyecto.
+Estos criterios deberán traducirse en requisitos, métricas, pruebas y criterios de aceptación específicos para SIGMAVITAL.
 
 ### Mecanismos de verificación
 
@@ -213,9 +204,9 @@ oficial de la norma y a los objetivos del proyecto.
 
 ### Fuente
 
-ISO/IEC 25010:2023.
-https://www.iso.org/standard/78176.html
+Assessing the impact of software quality models in healthcare software systems.
 
+https://pmc.ncbi.nlm.nih.gov/articles/PMC10013535/
 ## 8. Matriz de aplicabilidad y verificación
 
 | Referencia | Aspecto | Aplicación en SIGMAVITAL | Verificación propuesta |
@@ -224,7 +215,7 @@ https://www.iso.org/standard/78176.html
 | Decreto 1074 de 2015 | Reglamentación del tratamiento | Procedimientos, responsabilidades y documentación | Revisión documental y de procedimientos |
 | Ley 23 de 1982 | Derechos de autor | Código, documentación y recursos utilizados | Revisión de autoría, referencias y licencias |
 | Decisión 351 de 1993 | Propiedad intelectual | Protección de software y materiales del proyecto | Revisión del repositorio y componentes |
-| ISO/IEC 25010:2023 | Calidad del producto | Métricas, evaluación y pruebas | Matriz de calidad y resultados de pruebas |
+| Artículo académico sobre modelos de calidad en sistemas de salud | Calidad del software | Criterios de calidad, métricas, evaluación y pruebas | Matriz de calidad y resultados de pruebas |
 
 ## 9. Limitaciones y supuestos
 
