@@ -1,105 +1,108 @@
-# G3 · Propuesta técnica · README de entrega
-
-> Copia este archivo como `README.md` dentro de cada carpeta de entrega de **tu fork** y complétalo. Borra las instrucciones entre corchetes y la sección del producto que no corresponde.
->
-> - Producto 1: `02-training-project/01-phase/02-planning/07-technical-proposal/04-evidence-learning/G3-P1-<nombre-corto>/`
-> - Producto 2: `02-training-project/01-phase/02-planning/07-technical-proposal/04-evidence-learning/G3-P2-<nombre-corto>/`
->
-> Este repositorio es público. No escribas tu nombre completo, tu número de documento, teléfonos ni correos, ni datos reales de terceros. Identifícate con tu usuario de GitHub.
+﻿# G3-P1 · Especificaciones técnicas
 
 ## 1. Identificación
 
 | Campo | Valor |
 |---|---|
-| Producto | [P1 Especificaciones técnicas / P2 Propuesta técnica y validación] |
-| Usuario de GitHub del autor | [@usuario] |
+| Producto | P1 - Especificaciones técnicas |
+| Usuario de GitHub del autor | @miguel18100 |
 | Ficha | 3413974 |
-| Variante del escenario asignada (A, B, C o D) | [ ] |
-| Caso de estudio (nombre del proyecto de mi fork) | [ ] |
-| Fecha de la última actualización | [AAAA-MM-DD] |
-| Plazo de entrega | A más tardar el sábado 5 de diciembre de 2026 a las 6:00 a. m. |
+| Variante del escenario asignada | Pendiente de confirmar con el instructor |
+| Caso de estudio | Sistema de Horarios SENA |
+| Fecha de actualización | 2026-11-30 |
+| Fecha límite | 5 de diciembre de 2026 - 6:00 a. m. |
 
 ## 2. Qué reutilicé de mi trabajo del año
 
-| Artefacto de este producto | Archivo de origen en mi fork (ruta) | Cómo lo reutilicé |
+| Artefacto | Archivo de origen en mi fork | Cómo lo reutilicé |
 |---|---|---|
-| [ej. Fichas técnicas] | [ej. `03-execute/13-week/02-optional-activity/...`] | [ej. tomé la lista de tecnologías y la convertí en fichas con valores medibles] |
-| | | |
+| Evidencias de la fase de análisis (G1) | Carpeta de evidencias de G1 del proyecto de formación | Se utilizarán como base para identificar requerimientos, contexto, alcance y necesidades técnicas del proyecto. |
+| Evidencias de diseño (G2) | `02-training-project/01-phase/02-planning/06-architecture/04-evidence-learning/` | Se revisarán los diagramas, diseño de datos y demás artefactos de arquitectura para establecer las especificaciones técnicas de la propuesta. |
 
-Si algún artefacto no existe en mi fork, indicar de dónde tomé el punto de partida: [ ].
+Los artefactos anteriores constituyen la base de referencia del proyecto. La reutilización específica, los ajustes y las decisiones derivadas se documentarán conforme se construyan y verifiquen los entregables de G3-P1.
 
-## 3. Qué ajusté o construí desde cero
+## 3. Qué ajusté o construí
 
-| Artefacto | Qué cambié o construí | Por qué (necesidad del caso o criterio de la rúbrica) |
+| Artefacto | Qué cambié o construí | Justificación |
 |---|---|---|
-| | | |
+| README de G3-P1 | Se organizó la identificación del producto, el registro de reutilización, la lista de entregables, la autoevaluación y la declaración de uso de IA. | Facilitar la trazabilidad del trabajo y el seguimiento de los criterios de la rúbrica. |
+| Especificaciones técnicas A1-A6 | Pendiente de construcción y verificación. | Cumplir los criterios técnicos, normativos, de licenciamiento, capacidad y estimación económica establecidos para G3-P1. |
 
-Para cada artefacto reutilizado, mostrar al menos un cambio concreto frente a la versión original (el instructor lo puede comprobar en el historial de commits).
+Los ajustes y construcciones adicionales se registrarán en esta tabla a medida que se desarrollen y verifiquen.
 
-## 4. Enlaces a los entregables
+## 4. Entregables
 
-[Escribe rutas relativas dentro de esta carpeta. Marca cada artefacto que entregas.]
+- [ ] A1. Formato de ficha técnica.
+- [ ] A2. Fichas técnicas diligenciadas (4 o más).
+- [ ] A3. Referentes técnicos (4 obligatorios y 1 opcional).
+- [ ] A4. Dimensionamiento de licencias e inventario de dependencias.
+- [ ] A5. Estimación de condiciones técnicas (5 o más parámetros).
+- [ ] A6. Estimación preliminar de condiciones económicas (hoja de cálculo con fórmulas).
 
-### Solo Producto 1
+### Archivos entregados
 
-- [ ] A1. Formato de ficha técnica: [enlace]
-- [ ] A2. Fichas técnicas diligenciadas (4 o más): [enlace]
-- [ ] A3. Referente técnico (4 referentes obligatorios con fecha y enlace de verificación; un quinto opcional): [enlace]
-- [ ] A4. Dimensionamiento de licencias e inventario de dependencias: [enlace]
-- [ ] A5. Estimación de condiciones técnicas (5 o más parámetros): [enlace]
-- [ ] A6. Estimación preliminar de condiciones económicas (hoja de cálculo con fórmulas): [enlace]
+| Artefacto | Archivo | Estado |
+|---|---|---|
+| A1. Formato de ficha técnica | [Ruta relativa] | [Pendiente/Completado] |
+| A2. Fichas técnicas | [Ruta relativa] | [Pendiente/Completado] |
+| A3. Referentes técnicos | [Ruta relativa] | [Pendiente/Completado] |
+| A4. Licencias y dependencias | [Ruta relativa] | [Pendiente/Completado] |
+| A5. Condiciones técnicas | [Ruta relativa] | [Pendiente/Completado] |
+| A6. Estimación económica | [Ruta relativa] | [Pendiente/Completado] |
 
-### Solo Producto 2
+## 5. Autoevaluación de mínimos
 
-- [ ] B1. Análisis comparativo de proveedores (2 categorías, 3 alternativas cada una): [enlace]
-- [ ] B2. Presupuesto de software y hardware (hoja de cálculo con fórmulas, columna de trazabilidad a los nodos del diagrama y fila de margen): [enlace]
-- [ ] B3. Propuesta técnica (12 secciones, 6 a 12 páginas, diagrama de arquitectura o despliegue) versión 1.0: [enlace]
-- [ ] B4. Presentación a la contraparte: [enlace]
-- [ ] B5. Acta de validación (sugerencias clasificadas y ajustes): [enlace]
-- [ ] B6. Lista de verificación para contrato, matriz de cumplimiento de términos de referencia y ANS: [enlace]
-- [ ] B7. Propuesta ajustada versión 1.1 con control de cambios: [enlace]
-
-## 5. Autoevaluación de mínimos (marca solo lo que verificaste)
-
-Los mínimos y las rúbricas están en `Rubricas_G3.md` (carpeta `03-support-material` de esta actividad).
-
-| Mínimo | Mi conteo |
+| Criterio | Verificación |
 |---|---|
-| [P1] Fichas diligenciadas / características medibles por ficha | [ ] / [ ] |
-| [P1] Referentes técnicos (4 o más) / incluyen Ley 1581 de 2012, Ley 23 de 1982, Decisión Andina 351 y un estándar | [ ] / [sí-no] |
-| [P1] Componentes de licencias / dependencias inventariadas | [ ] / [ ] |
-| [P2] Alternativas por categoría / criterios que suman 100 % | [ ] / [sí-no] |
-| [P2] Riesgos en la matriz (6 o más) / tareas de la EDT (10 o más, con duración y predecesoras) | [ ] / [ ] |
-| [P2] Sugerencias clasificadas (4 o más) / ajustes de parámetros (2 o más) | [ ] / [ ] |
-| [P2] Fecha del acta de validación (anterior a la entrega) | [AAAA-MM-DD] |
-| Mis hojas de cálculo usan fórmulas | [sí-no] |
+| Fichas técnicas diligenciadas | [Cantidad] |
+| Características medibles por ficha | [Cantidad] |
+| Referentes técnicos consultados | [Cantidad] |
+| Ley 1581 de 2012 incluida | [Sí/No] |
+| Ley 23 de 1982 incluida | [Sí/No] |
+| Decisión Andina 351 incluida | [Sí/No] |
+| Estándar técnico incluido | [Sí/No] |
+| Componentes, licencias y dependencias inventariados | [Cantidad] |
+| Parámetros de condiciones técnicas estimados | [Cantidad] |
+| Hoja económica con fórmulas | [Sí/No] |
+
+Esta autoevaluación se completará únicamente después de verificar los artefactos.
 
 ## 6. Historial de trabajo
 
-| Fecha | Qué hice ese día | Commits |
+| Fecha | Actividad realizada | Commit |
 |---|---|---|
-| [AAAA-MM-DD] | | |
-
-Regla: commits en al menos 2 días distintos entre la publicación de la guía (sábado 21 de noviembre de 2026) y la entrega, con un mínimo de 3 commits por producto.
+| 2026-11-29 | Organización inicial de las carpetas y evidencias de G3-P1 y G3-P2 | Pendiente de identificar commits anteriores |
+| 2026-11-30 | Actualización y organización inicial de este README | Commit por registrar |
+Se registrará el trabajo realizado en al menos dos días distintos y se mantendrá un mínimo de tres commits asociados al producto, conforme a las instrucciones de la actividad.
 
 ## 7. Fuentes consultadas
 
-| Fuente (nombre y enlace) | Fecha de consulta | Para qué la usé |
+| Fuente | Fecha de consulta | Utilidad |
 |---|---|---|
-| | | |
+| [Nombre y enlace de la fuente] | [AAAA-MM-DD] | [Descripción] |
 
-Las normas se consultan en fuentes oficiales (por ejemplo Secretaría del Senado, SUIN-Juriscol, Superintendencia de Industria y Comercio, Dirección Nacional de Derecho de Autor). Los precios se toman de páginas públicas de proveedores con fecha de consulta.
+Las referencias normativas y técnicas deberán verificarse en fuentes oficiales. Los precios y valores económicos deberán indicar su fuente y fecha de consulta.
 
-## 8. Uso de herramientas de IA (declaración)
+## 8. Uso de herramientas de IA
 
-| Herramienta | Para qué la usé | Qué parte del producto | Cómo verifiqué el resultado |
+| Herramienta | Uso | Parte del producto | Verificación |
 |---|---|---|---|
-| [ej. ninguna] | | | |
+| ChatGPT (OpenAI) | Apoyo en la organización de entregables, estructuración de documentación, revisión de redacción, orientación técnica y asistencia en matrices y estimaciones preliminares. | Organización y documentación de las especificaciones técnicas (A1–A6). | Los contenidos fueron revisados, ajustados y verificados por el autor antes de incorporarlos al repositorio. |
+
+La inteligencia artificial se utilizó como herramienta de apoyo durante el desarrollo de esta evidencia. Las decisiones técnicas, revisión, adaptación de contenidos, validación de entregables y responsabilidad sobre el resultado final corresponden al autor.
 
 ## 9. Declaración de autoría
 
-Declaro que este producto es de mi autoría, que lo elaboré reutilizando y ajustando el trabajo que realicé durante el año en mi fork, que las fuentes están citadas, que los usos de IA están declarados arriba y que puedo explicar cada decisión y cada cálculo en la verificación oral del sábado 5 de diciembre de 2026. Si trabajé con compañeros de equipo, lo indico aquí: [nada / descripción sin nombres, solo usuarios de GitHub].
+Declaro que este producto es de mi autoría, que reutilicé y ajusté los artefactos de mi trabajo previo cuando correspondía, que las fuentes consultadas están identificadas y que los usos de herramientas de inteligencia artificial están declarados.
+
+Declaro que puedo explicar las decisiones técnicas, las estimaciones, los cálculos y los artefactos desarrollados durante la verificación.
 
 Declaro además que no incluí datos personales reales ni documentos reales de terceros en este repositorio público.
 
-Usuario de GitHub: [@usuario] · Fecha: [AAAA-MM-DD]
+Usuario de GitHub: @miguel18100
+
+Fecha: 2026-11-30
+
+
+
+
