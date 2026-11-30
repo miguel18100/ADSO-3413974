@@ -8,7 +8,7 @@
 | Usuario de GitHub del autor | @miguel18100 |
 | Ficha | 3413974 |
 | Variante del escenario asignada | Pendiente de confirmar con el instructor |
-| Caso de estudio | Sistema de Horarios SENA |
+| Caso de estudio | SIGMAVITAL |
 | Fecha de actualización | 2026-11-30 |
 | Fecha límite | 5 de diciembre de 2026 - 6:00 a. m. |
 
@@ -102,6 +102,7 @@ Declaro además que no incluí datos personales reales ni documentos reales de t
 Usuario de GitHub: @miguel18100
 
 Fecha: 2026-11-30
+
 
 
 
