@@ -30,7 +30,7 @@ Los artefactos anteriores constituyen la base de referencia del proyecto. La reu
 | A2 - Fichas técnicas de software y hardware | Elaboración de cuatro fichas de especificaciones para software propio, software de apoyo e infraestructura propuesta. | Documentar características técnicas, condiciones y requisitos de los componentes seleccionados. |
 | A3 - Referencias legales y técnicas | Documentación de referentes normativos y técnicos, su aplicabilidad y mecanismos de verificación. | Identificar criterios legales y técnicos relevantes para el desarrollo de SIGMAVITAL. |
 | A4 - Inventario de componentes y licencias | Elaboración del inventario de componentes, dependencias, condiciones de licencia, obligaciones y decisión preliminar sobre la licencia del software propio. | Identificar recursos tecnológicos, dependencias, obligaciones y aspectos pendientes de verificación. |
-| A5 - Parámetros de capacidad y servicio | Pendiente de elaboración. | Estimar condiciones de capacidad y servicio de acuerdo con el escenario del proyecto. |
+| A5 - Parámetros de capacidad y servicio | Elaboración de parámetros preliminares de usuarios, concurrencia, procesamiento, almacenamiento, conectividad, rendimiento, disponibilidad, seguridad, continuidad y recuperación. | Establecer una base de dimensionamiento y condiciones de servicio que deberán validarse mediante pruebas. |
 | A6 - Estimación económica y de esfuerzo | Pendiente de elaboración. | Estimar costos, esfuerzo, recursos y condiciones económicas mediante una hoja de cálculo con fórmulas. |
 
 ## 4. Entregables
@@ -39,7 +39,7 @@ Los artefactos anteriores constituyen la base de referencia del proyecto. La reu
 - [x] A2. Fichas técnicas de software y hardware (4 fichas).
 - [x] A3. Referentes legales y técnicos documentados.
 - [x] A4. Inventario de componentes, licencias y dependencias.
-- [ ] A5. Estimación de condiciones técnicas (5 o más parámetros).
+- [x] A5. Estimación de condiciones técnicas (parámetros de capacidad, servicio, continuidad y recuperación documentados; validación real pendiente).
 - [ ] A6. Estimación preliminar de condiciones económicas (hoja de cálculo con fórmulas).
 
 ### Archivos entregados
@@ -50,7 +50,7 @@ Los artefactos anteriores constituyen la base de referencia del proyecto. La reu
 | A2. Fichas técnicas | `A2-Fichas-Especificaciones-Software-Hardware-SIGMAVITAL.md` | Completado |
 | A3. Referencias legales y técnicas | `A3-Referencias-Legales-y-Tecnicas-SIGMAVITAL.md` | Completado |
 | A4. Inventario de componentes y licencias | `A4-Inventario-Componentes-Licencias-SIGMAVITAL.md` | Completado |
-| A5. Condiciones técnicas | Pendiente de elaboración | Pendiente |
+| A5. Condiciones técnicas | A5-Parametros-Capacidad-y-Servicio-SIGMAVITAL.md | Elaborado; validación mediante pruebas pendiente |
 | A6. Estimación económica | Pendiente de elaboración | Pendiente |
 
 ## 5. Autoevaluación de mínimos
@@ -68,7 +68,7 @@ Los artefactos anteriores constituyen la base de referencia del proyecto. La reu
 | Estándar técnico incluido | ISO/IEC 25010 |
 | Componentes, licencias y dependencias inventariados | 6 componentes y 5 dependencias |
 | Decisión de licencia del software propio | Pendiente |
-| Parámetros de condiciones técnicas estimados | Pendiente A5 |
+| Parámetros de condiciones técnicas estimados | Documentados en A5; pruebas reales pendientes |
 | Hoja económica con fórmulas | Pendiente A6 |
 
 Esta autoevaluación es un registro de avance y no sustituye la verificación final de los criterios de la guía.
@@ -82,7 +82,8 @@ Esta autoevaluación es un registro de avance y no sustituye la verificación fi
 | 2026-11-30 | Elaboración de A2 - Fichas de especificaciones de software y hardware | `7e06ad3` |
 | 2026-11-30 | Elaboración de A3 - Referencias legales y técnicas | `286281d` |
 | 2026-11-30 | Elaboración de A4 - Inventario de componentes, licencias y dependencias | `2b67910` |
-| 2026-11-30 | Actualización del README de seguimiento de G3-P1 | Pendiente de commit |
+| 2026-11-30 | Elaboración de A5 - Parámetros de capacidad y servicio | Pendiente de commit |
+| 2026-11-30 | Actualización del README de seguimiento de G3-P1 (A1-A5) | Pendiente de commit |
 
 Se registrará el trabajo realizado en al menos dos días distintos y se mantendrá un mínimo de tres commits asociados al producto, conforme a las instrucciones de la actividad.
 
@@ -113,3 +114,4 @@ Declaro además que no incluí datos personales reales ni documentos reales de t
 Usuario de GitHub: @miguel18100
 
 Fecha: 2026-11-30
+
