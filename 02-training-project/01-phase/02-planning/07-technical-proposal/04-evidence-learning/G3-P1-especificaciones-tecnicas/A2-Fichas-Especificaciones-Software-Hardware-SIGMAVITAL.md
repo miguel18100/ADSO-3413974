@@ -1,259 +1,189 @@
 # A2 - Fichas de Especificaciones de Software y Hardware
 
-Proyecto: SIGMAVITAL  
-Producto: G3-P1 - Especificaciones técnicas  
-Versión documental: 1.0  
-Estado: Propuesta preliminar pendiente de validación de capacidad y proveedores.
+**Proyecto:** SIGMAVITAL
+**Producto:** G3-P1 - Especificaciones técnicas
+**Versión:** 1.1
+**Fecha:** 2 de diciembre de 2026
+**Estado:** Especificaciones preliminares; sujetas a pruebas, cotizaciones y confirmación de variante.
 
----
+## 1. Método y formato común
 
-# Ficha 1. Software propio - SIGMAVITAL
+Se utiliza el mismo formato de ficha para los cuatro componentes. La estructura contiene identificación, descripción, característica con valor, unidad y método de verificación, cantidad, unidad de cantidad, normas o estándares, garantía/soporte, compatibilidad y observaciones.
 
-## Identificación
+Los valores de CPU, memoria, almacenamiento, concurrencia, tiempos y disponibilidad son objetivos de diseño para el escenario B adoptado como supuesto del equipo. No representan capacidad instalada ni pruebas ejecutadas. La selección de proveedor no se convierte en requisito de marca: se comparan configuraciones equivalentes en B1.
 
-| Campo | Especificación |
+## 2. Ficha 1 - Software propio SIGMAVITAL
+
+### 2.1 Identificación
+
+| Campo | Valor |
 |---|---|
+| Identificador | SW-01 |
 | Nombre | SIGMAVITAL |
 | Tipo | Aplicación web de gestión operativa y administrativa |
-| Clasificación | Software propio del proyecto |
-| Arquitectura | Monolito modular de cuatro capas |
-| Backend | PHP 8.3 / Laravel 11 |
-| Frontend | React 18 / Vite |
-| Comunicación | API REST sobre HTTPS |
-| Tiempo real | WebSockets / Laravel Echo / Reverb, según diseño |
-| Base de datos | MySQL 8.0 |
-| Interfaz | SPA web |
-| Estado | Diseño y especificación documentados; implementación integral no verificada |
+| Descripción | Sistema para registrar y gestionar servicios, ambulancias, personal, pacientes, proveedores, documentos, PQRS y auditoría |
+| Arquitectura | Monolito modular organizado en cuatro capas |
+| Cantidad | 1 |
+| Unidad de cantidad | Sistema lógico / proyecto |
+| Ambiente | Desarrollo, pruebas y despliegue propuesto |
+| Versión funcional | Según control de versiones del repositorio; no se declara versión productiva |
+| Estándares | ISO/IEC 25010:2023 como modelo de calidad; HTTPS para transporte |
+| Garantía / soporte | 90 días calendario propuestos en B7, pendientes de aprobación |
+| Compatibilidad | Navegadores modernos; API REST HTTPS; base de datos MySQL 8/InnoDB |
+| Observaciones | Especificación derivada de G1 y G2; implementación integral no verificada |
 
-## Especificaciones técnicas
+### 2.2 Características técnicas medibles
 
-| N.º | Característica | Especificación |
-|---|---|---|
-| 1 | Arquitectura | Monolito modular con cuatro capas documentadas |
-| 2 | Backend | PHP 8.3 y Laravel 11 |
-| 3 | Frontend | React 18 y Vite |
-| 4 | API | API REST con comunicación HTTPS |
-| 5 | Base de datos | MySQL 8.0 con InnoDB |
-| 6 | Autenticación | JWT, según diseño arquitectónico |
-| 7 | Control de acceso | RBAC |
-| 8 | Comunicación en tiempo real | WebSockets con Laravel Echo/Reverb, según propuesta |
-| 9 | Interfaz | Aplicación web SPA |
-| 10 | Integridad documental | SHA-256, según diseño |
-| 11 | Seguridad de credenciales | Argon2id o bcrypt, según especificación |
-| 12 | Despliegue | Docker y Docker Compose, según propuesta |
+| N.º | Característica | Valor | Unidad | Método de verificación |
+|---:|---|---:|---|---|
+| 1 | Usuarios registrados de referencia | 120 | usuarios | Confirmación de escenario |
+| 2 | Concurrencia máxima de diseño | 30 | sesiones simultáneas | Prueba de carga |
+| 3 | Sedes de referencia | 2 | sedes | Validación de alcance |
+| 4 | Arquitectura lógica | 4 | capas | Inspección de arquitectura y código |
+| 5 | Tiempo de respuesta de operaciones comunes | ≤ 3 | segundos, p95 | Prueba de rendimiento |
+| 6 | Tiempo de respuesta de operaciones complejas | ≤ 5 | segundos, p95 | Prueba de rendimiento |
+| 7 | Disponibilidad objetivo | 99,5 | % mensual | Monitoreo mensual |
+| 8 | RPO objetivo | ≤ 24 | horas | Ejercicio de recuperación |
+| 9 | RTO objetivo | ≤ 4 | horas | Prueba de restauración cronometrada |
+| 10 | Protocolo de acceso | HTTPS | TCP/443 | Inspección de configuración TLS |
+| 11 | Base de datos | MySQL 8.0 / InnoDB | motor/versión | Verificación de versión y pruebas SQL |
+| 12 | Control de acceso | RBAC | modelo | Pruebas de autorización por rol |
 
-## Funcionalidad contemplada
+### 2.3 Licenciamiento y compatibilidad
 
-- Gestión de solicitudes y servicios.
-- Gestión de ambulancias.
-- Asignaciones de unidades y personal.
-- Gestión de pacientes.
-- Gestión de personal.
-- Gestión de proveedores y contratos.
-- Gestión financiera.
-- PQRS.
-- Novedades operativas.
-- Documentos.
-- Auditoría.
+El software se propone como desarrollo propio. La recomendación de licencia se documenta en A4 como modelo propietario / todos los derechos reservados, sujeto a ratificación expresa de los autores y a la revisión de titularidad. No se debe publicar un archivo LICENSE ni conceder permisos de redistribución hasta contar con esa decisión escrita.
 
-## Licenciamiento
+## 3. Ficha 2 - Software y servicio de infraestructura: Docker, Compose y Nginx
 
-SIGMAVITAL se identifica como software propio en el contexto del proyecto formativo.
+### 3.1 Identificación
 
-La titularidad, licencia de distribución, derechos de autor y condiciones de
-uso deberán definirse y documentarse de acuerdo con la normativa aplicable
-y la decisión del equipo responsable.
-
-No se declara una licencia comercial ni una licencia de código abierto
-definitiva mientras no exista una decisión formal documentada.
-
-## Observaciones
-
-Las características anteriores se derivan de la documentación G1 y G2.
-No constituyen una certificación de rendimiento, seguridad ni despliegue
-productivo del sistema.
-
----
-
-# Ficha 2. Software/servicio externo - Docker y Nginx
-
-## Identificación
-
-| Campo | Especificación |
+| Campo | Valor |
 |---|---|
-| Nombre | Docker / Docker Compose / Nginx |
-| Tipo | Software de infraestructura y despliegue |
-| Uso | Empaquetamiento, configuración y publicación de la aplicación |
-| Aplicación | Entorno propuesto para SIGMAVITAL |
-| Docker | Plataforma de contenedores |
-| Docker Compose | Orquestación local o de infraestructura de contenedores |
-| Nginx | Servidor web y proxy inverso, según configuración |
-| Estado | Selección documentada; instalación productiva no verificada |
+| Identificador | SW-02 |
+| Nombre | Docker Engine, Docker Compose y Nginx |
+| Tipo | Herramientas de contenedorización, ejecución y proxy inverso |
+| Descripción | Ejecutar los servicios de la aplicación en contenedores y publicar el acceso web mediante proxy |
+| Cantidad | 1 |
+| Unidad de cantidad | Entorno de despliegue |
+| Ambiente | Desarrollo, pruebas y despliegue propuesto |
+| Estándares | HTTPS/TLS; protocolos de red definidos en G2 |
+| Garantía / soporte | Según producto, edición y modalidad; por verificar |
+| Compatibilidad | Linux Server; imágenes compatibles con PHP/Laravel y frontend web |
+| Observaciones | Revisar por separado licencias, ediciones y condiciones de uso de cada producto |
 
-## Especificaciones técnicas
+### 3.2 Características técnicas medibles
 
-| N.º | Característica | Especificación |
-|---|---|---|
-| 1 | Contenedores | Contenedores Docker |
-| 2 | Configuración de servicios | Docker Compose |
-| 3 | Servidor web | Nginx |
-| 4 | Publicación web | HTTPS, puerto TCP 443 propuesto |
-| 5 | Proxy inverso | Nginx, según configuración propuesta |
-| 6 | Separación de servicios | Aplicación y base de datos en servicios separados |
-| 7 | Configuración | Variables de entorno y archivos de configuración |
-| 8 | Portabilidad | Despliegue en ambientes compatibles con Docker |
-| 9 | Persistencia | Volúmenes cuando corresponda a los servicios |
-| 10 | Red | Red interna entre servicios, según despliegue |
-| 11 | Gestión | Docker CLI y Docker Compose |
-| 12 | Estado | Configuración propuesta, pendiente de pruebas en entorno objetivo |
+| N.º | Característica | Valor | Unidad | Método de verificación |
+|---:|---|---:|---|---|
+| 1 | Entornos de configuración inicial | 1 | entorno | Inspección de compose.yaml |
+| 2 | Servicios mínimos contenerizados | 3 | servicios (proxy, aplicación, workers) | `docker compose config` |
+| 3 | Puerto público web | 443 | TCP | Escaneo y revisión de firewall |
+| 4 | Redirección HTTP a HTTPS | 100 | % de solicitudes HTTP redirigidas | Prueba HTTP |
+| 5 | Versión de TLS mínima propuesta | 1.2 | versión de protocolo | Escaneo de configuración TLS |
+| 6 | Comprobación de salud | ≤ 30 | segundos entre verificaciones, objetivo | Inspección de healthcheck |
+| 7 | Política de reinicio de servicios | `unless-stopped` o equivalente | política | Inspección de compose |
+| 8 | Exposición de base de datos | 0 | puertos DB públicos | Revisión de reglas de red |
+| 9 | Servicios web publicados | 1 | punto de entrada HTTPS | Prueba de acceso |
+| 10 | Registro de contenedores | 1 | fuente central de logs por entorno | Inspección de logs |
+| 11 | Copias de configuración | 1 | conjunto versionado | Revisión del repositorio |
+| 12 | Compatibilidad de despliegue | Linux + Docker Compose v2 o equivalente | plataforma | Prueba de despliegue |
 
-## Licenciamiento
+### 3.3 Licenciamiento y obligaciones
 
-- Docker Engine: revisar licencia y condiciones aplicables a la edición y
-  modalidad de uso seleccionada.
-- Docker Desktop: verificar condiciones comerciales vigentes si se utiliza.
-- Docker Compose: verificar su distribución y condiciones según plataforma.
-- Nginx: verificar licencia del componente y versión seleccionada.
+Docker Engine, Docker Compose y Nginx deben verificarse individualmente según versión y edición. Se conservarán avisos y licencias aplicables. El costo cero de licencia de un componente abierto no significa costo cero de infraestructura, operación, soporte o administración.
 
-La selección final deberá documentarse en el inventario de licencias de A4.
+## 4. Ficha 3 - Infraestructura: servidor de aplicación
 
-## Observaciones
+### 4.1 Identificación
 
-Docker y Nginx se proponen como herramientas de infraestructura.
-La versión definitiva, configuración, proveedor y modalidad de despliegue
-deberán establecerse durante la implementación.
-
----
-
-# Ficha 3. Hardware - Servidor de aplicación
-
-## Identificación
-
-| Campo | Especificación |
+| Campo | Valor |
 |---|---|
-| Nombre | Servidor de aplicación SIGMAVITAL |
-| Tipo | Hardware o instancia de infraestructura de cómputo |
-| Función | Ejecutar servicios de aplicación y componentes web |
-| Ambiente | Propuesta de despliegue |
-| Ubicación | Centro de datos, proveedor cloud o infraestructura institucional por definir |
-| Estado | Especificación preliminar |
-| Dimensionamiento | Variante B como supuesto de diseño; pendiente de pruebas de carga |
+| Identificador | HW-01 |
+| Nombre | Servidor cloud de aplicación SIGMAVITAL |
+| Tipo | Instancia virtual de cómputo |
+| Descripción | Ejecuta proxy web, API Laravel, WebSockets y workers |
+| Cantidad | 1 |
+| Unidad de cantidad | Instancia virtual |
+| Escenario | B como supuesto de planificación del equipo |
+| Ubicación | Región cloud por seleccionar |
+| Estándares | HTTPS/TLS y controles de red definidos en G2 |
+| Garantía / soporte | Según proveedor y plan contratado; por cotizar |
+| Compatibilidad | Linux Server, Docker, PHP 8.3, Laravel 11 y Nginx |
+| Observaciones | No se exige una marca; DigitalOcean Basic es candidato de comparación en B1 y usa CPU compartida; probar rendimiento antes de producción |
 
-## Especificaciones preliminares
+### 4.2 Características técnicas medibles
 
-| N.º | Característica | Especificación propuesta |
-|---|---|---|
-| 1 | CPU | 4 vCPU como punto inicial de estimación |
-| 2 | RAM | 8 GB como punto inicial de estimación |
-| 3 | Almacenamiento | SSD de 100 GB como punto inicial de estimación |
-| 4 | Sistema operativo | Linux Server compatible con Docker |
-| 5 | Conectividad | Interfaz de red con conectividad HTTPS |
-| 6 | Ancho de banda | 50 Mbps como referencia del escenario B; validar mediante pruebas de carga |
-| 7 | Servicios | Docker, aplicación backend y componentes web |
-| 8 | Publicación | TCP 443 mediante configuración de servidor web/proxy |
-| 9 | Disponibilidad | Depende del proveedor, arquitectura y SLA contratado |
-| 10 | Escalabilidad | Ampliación de CPU, RAM y almacenamiento según demanda |
-| 11 | Monitoreo | Métricas de CPU, RAM, almacenamiento, red y procesos |
-| 12 | Respaldo | Respaldo de configuración y componentes que corresponda |
+| N.º | Característica | Valor | Unidad | Método de verificación |
+|---:|---|---:|---|---|
+| 1 | CPU | 4 | vCPU | Panel del proveedor / `lscpu` |
+| 2 | Memoria RAM | 8 | GiB | Panel del proveedor / `free -h` |
+| 3 | Almacenamiento SSD de instancia | ≥ 160 | GB | Panel del proveedor / `lsblk` |
+| 4 | Transferencia incluida de referencia | ≥ 5 | TB/mes | Plan contratado / panel |
+| 5 | Puerto público | 443 | TCP | Escaneo externo |
+| 6 | Puerto de base de datos público | 0 | puertos | Escaneo externo y firewall |
+| 7 | Concurrencia objetivo del sistema | 30 | usuarios simultáneos | Prueba de carga integrada |
+| 8 | Ancho de banda de referencia de sede | 50 | Mbps | Prueba de conectividad |
+| 9 | Política de reinicio | Automática ante fallo de proceso | política | Prueba controlada |
+| 10 | Monitoreo | CPU, RAM, disco, red y procesos | 5 grupos de métricas | Panel/logs |
+| 11 | Copias de configuración | Diaria y versionada | copia/día | Revisión de tarea y logs |
+| 12 | Comunicación con BD | Red privada | TCP/3306 | Revisión de reglas de red |
 
-## Justificación
+## 5. Ficha 4 - Infraestructura: servidor de base de datos
 
-El servidor de aplicación deberá ejecutar los componentes necesarios para
-la operación de SIGMAVITAL, gestionar solicitudes de los clientes,
-procesar reglas de negocio y comunicarse con el servidor de base de datos.
+### 5.1 Identificación
 
-Las características presentadas son una estimación preliminar.
-No se consideran dimensionamiento definitivo ni capacidad garantizada.
-
-## Validaciones pendientes
-
-- Tomar como referencia la Variante B: 120 usuarios registrados, hasta 30 concurrentes y 2 sedes.
-- Ejecutar pruebas de carga.
-- Revisar consumo de memoria y CPU.
-- Validar disponibilidad del proveedor.
-- Confirmar almacenamiento.
-- Definir monitoreo.
-- Definir estrategia de recuperación.
-- Confirmar costos y SLA.
-
----
-
-# Ficha 4. Hardware - Servidor de base de datos
-
-## Identificación
-
-| Campo | Especificación |
+| Campo | Valor |
 |---|---|
-| Nombre | Servidor de base de datos SIGMAVITAL |
-| Tipo | Hardware o instancia de infraestructura de almacenamiento y cómputo |
-| Función | Persistencia y gestión de datos del sistema |
-| Motor | MySQL 8.0 |
-| Motor de almacenamiento | InnoDB |
-| Ambiente | Propuesta de despliegue |
-| Ubicación | Infraestructura institucional o proveedor cloud por definir |
-| Estado | Especificación preliminar |
-| Dimensionamiento | Variante B como supuesto de diseño; pendiente de validación técnica |
+| Identificador | HW-02 |
+| Nombre | Servidor cloud de base de datos SIGMAVITAL |
+| Tipo | Instancia virtual de cómputo y almacenamiento |
+| Descripción | Aloja MySQL 8.0/InnoDB y la persistencia relacional |
+| Cantidad | 1 |
+| Unidad de cantidad | Instancia virtual |
+| Escenario | B como supuesto de planificación del equipo |
+| Ubicación | Red privada / región cloud por seleccionar |
+| Estándares | MySQL protocol, controles de acceso y protección de datos |
+| Garantía / soporte | Según proveedor y plan contratado; por cotizar |
+| Compatibilidad | MySQL 8.0, InnoDB, conectividad privada desde aplicación |
+| Observaciones | La base de datos no se expone directamente a Internet; validar CPU compartida/dedicada mediante prueba de carga |
 
-## Especificaciones preliminares
+### 5.2 Características técnicas medibles
 
-| N.º | Característica | Especificación propuesta |
-|---|---|---|
-| 1 | CPU | 4 vCPU como punto inicial de estimación |
-| 2 | RAM | 8 GB como punto inicial de estimación |
-| 3 | Almacenamiento | SSD de 150 GB como capacidad provisionada de referencia, conforme al dimensionamiento de A5 |
-| 4 | Motor | MySQL 8.0 |
-| 5 | Motor de almacenamiento | InnoDB |
-| 6 | Red | Red privada con el servidor de aplicación |
-| 7 | Puerto | TCP 3306 restringido a la red y servicios autorizados |
-| 8 | Respaldos | Copias de seguridad periódicas |
-| 9 | Recuperación | Procedimiento de restauración y validación |
-| 10 | Integridad | Claves, restricciones y transacciones según diseño |
-| 11 | Monitoreo | CPU, RAM, disco, conexiones y rendimiento de consultas |
-| 12 | Seguridad | Acceso restringido, credenciales protegidas y controles de red |
+| N.º | Característica | Valor | Unidad | Método de verificación |
+|---:|---|---:|---|---|
+| 1 | CPU | 4 | vCPU | Panel del proveedor / `lscpu` |
+| 2 | Memoria RAM | 8 | GiB | Panel del proveedor / `free -h` |
+| 3 | Almacenamiento SSD provisionado | ≥ 160 | GB | Panel del proveedor / `lsblk` |
+| 4 | Motor de base de datos | MySQL 8.0 | versión | `SELECT VERSION()` |
+| 5 | Motor de almacenamiento | InnoDB | motor | Consulta de tablas |
+| 6 | Puerto de escucha | 3306 | TCP privado | Revisión de configuración |
+| 7 | Acceso público a DB | 0 | accesos directos | Escaneo externo / firewall |
+| 8 | Usuarios concurrentes de referencia | 30 | usuarios de aplicación | Prueba de carga y métricas |
+| 9 | RPO | ≤ 24 | horas | Simulación de pérdida/restauración |
+| 10 | RTO | ≤ 4 | horas | Prueba cronometrada de recuperación |
+| 11 | Retención de respaldos | 30 | copias consecutivas | Inventario de objetos y política |
+| 12 | Verificación de restauración | Trimestral | prueba | Acta de restauración |
 
-## Justificación
+## 6. Trazabilidad entre fichas
 
-El servidor de base de datos permitirá almacenar, consultar y administrar
-la información persistente de SIGMAVITAL.
-
-Se plantea una separación de red respecto al cliente, restringiendo la
-comunicación al servidor de aplicación y a los servicios autorizados.
-
-## Validaciones pendientes
-
-- Confirmar volumen de datos.
-- Dimensionar tomando como referencia la Variante B: 120 usuarios registrados, hasta 30 concurrentes y 2 sedes.
-- Ejecutar pruebas de carga y consultas.
-- Validar configuración del motor.
-- Confirmar almacenamiento y crecimiento.
-- Definir política de respaldos.
-- Realizar pruebas de restauración.
-- Confirmar costos y proveedor.
-- Validar controles de acceso y seguridad.
-
----
-
-# Comparación y trazabilidad de las cuatro fichas
-
-| Ficha | Tipo | Elemento | Fuente / justificación |
+| Ficha | Componente | Fuente principal | Partida presupuestal |
 |---|---|---|---|
-| 1 | Software propio | SIGMAVITAL | G1 caracterización, requisitos, G2 arquitectura y despliegue |
-| 2 | Software/servicio | Docker y Nginx | G2 arquitectura y despliegue |
-| 3 | Hardware | Servidor de aplicación | G2 despliegue; dimensionamiento preliminar |
-| 4 | Hardware | Servidor de base de datos | G2 despliegue y diseño de datos; dimensionamiento preliminar |
+| SW-01 | SIGMAVITAL | G1, G2-P1 y G2-P2 | Talento humano / mantenimiento |
+| SW-02 | Docker, Compose y Nginx | G2-P1 despliegue | Infraestructura / operación |
+| HW-01 | Servidor de aplicación | G2-P1 despliegue y B1 | Infraestructura cloud, nodo aplicación |
+| HW-02 | Servidor de base de datos | G2-P1 despliegue y G2-P2 datos | Infraestructura cloud, nodo BD |
 
-## Limitaciones generales
+## 7. Limitaciones y validaciones pendientes
 
-- Las especificaciones de hardware son estimaciones iniciales.
-- La Variante B se adopta como supuesto de diseño del equipo y no como asignación oficial del instructor.
-- Los valores de CPU, RAM, almacenamiento y conectividad requieren validación.
-- Las versiones tecnológicas documentadas deben verificarse antes de contratar o desplegar.
-- Las licencias y obligaciones se consolidarán en el inventario A4.
-- Los costos se calcularán en el producto económico correspondiente.
-- No se declara infraestructura productiva implementada ni probada.
+1. Confirmar con el instructor la variante que corresponde al aprendiz. La Variante B se mantiene solo como supuesto del equipo.
+2. Obtener cotizaciones finales y verificar región, transferencia, impuestos, soporte y SLA.
+3. Ejecutar pruebas de carga con 30 usuarios concurrentes.
+4. Ejecutar pruebas de restauración para demostrar RPO y RTO.
+5. Verificar versiones exactas y licencias de todos los componentes.
+6. Confirmar la política de respaldo y su consumo real de almacenamiento.
+7. No declarar que una característica está implementada o probada mientras no exista evidencia.
+
+**Conclusión:** las cuatro fichas utilizan el mismo formato, incluyen más de seis características medibles cada una y mantienen valores, unidades y métodos de verificación. Los valores son especificaciones de referencia, no resultados de operación.
 
 ---
-
-Documento elaborado como evidencia técnica de A2 para G3-P1.
-
-
+Documento elaborado como evidencia A2 de G3-P1.

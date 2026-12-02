@@ -1,4 +1,4 @@
-﻿# PROPUESTA TÉCNICA Y COMERCIAL - SIGMAVITAL
+# PROPUESTA TÉCNICA Y COMERCIAL - SIGMAVITAL
 
 **Versión:** 1.0  
 **Fecha:** 1 de diciembre de 2026  
@@ -725,7 +725,7 @@ Los valores presentados corresponden a una estimación presupuestal y comercial,
 | Capacitación | $300.000 |
 | Licencias | $0 |
 | Hardware | $0 |
-| **Costo base estimado** | **$39.768.000** |
+| **Costo base estimado** | **$55.464.000** |
 
 ### 8.2. Contingencia y costos tributarios
 
@@ -733,23 +733,23 @@ El presupuesto contempla una reserva para contingencias estimada mediante el an�
 
 | Concepto | Valor estimado (COP) |
 |---|---:|
-| Costo base | $39.768.000 |
+| Costo base | $55.464.000 |
 | Reserva de contingencia estimada | $1.900.000 |
-| **Subtotal antes de IVA** | **$41.668.000** |
-| IVA estimado (19%) | $7.916.920 |
-| **Total estimado del proyecto** | **$49.584.920** |
+| **Subtotal antes de IVA** | **$57.364.000** |
+| IVA estimado (19%) | $10.899.160 |
+| **Total estimado del proyecto** | **$68.263.160** |
 
 La reserva de contingencia corresponde a una estimación para atender posibles desviaciones, necesidades adicionales o situaciones no previstas. Su utilización estará sujeta a evaluación y autorización.
 
 ### 8.3. Precio comercial estimado
 
-Como referencia comercial, se considera un margen del 15% sobre el costo estimado total utilizado en el modelo presupuestal.
+Como referencia comercial, se considera un margen del 15% sobre el precio comercial, calculado de manera que cubra el costo total estimado.
 
 | Concepto | Valor estimado (COP) |
 |---|---:|
-| Costo total estimado | $49.584.920 |
-| Margen comercial estimado (15%) | $8.750.280 |
-| **Precio comercial estimado** | **$58.335.200** |
+| Costo total estimado | $68.263.160 |
+| Margen comercial estimado (15%) | $12.046.440 |
+| **Precio comercial estimado** | **$80.309.600** |
 
 El precio comercial estimado constituye una referencia para la presentación de la propuesta y deberá ajustarse conforme a las condiciones de negociación, alcance contractual, obligaciones tributarias y acuerdos con el cliente.
 
@@ -979,7 +979,7 @@ Las condiciones comerciales propuestas son:
 | Condición | Descripción propuesta |
 |---|---|
 | Modalidad de contratación | Contratación por alcance y entregables definidos. |
-| Valor estimado de la propuesta | $58.335.200 COP. |
+| Valor estimado de la propuesta | $80.309.600 COP. |
 | Moneda | Pesos colombianos (COP). |
 | Duración estimada de implementación | 35 días hábiles, según cronograma propuesto. |
 | Servicios tecnológicos | Sujetos a las configuraciones, consumos y tarifas de proveedores. |

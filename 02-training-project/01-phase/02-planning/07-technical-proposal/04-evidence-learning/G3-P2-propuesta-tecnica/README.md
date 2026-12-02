@@ -1,4 +1,4 @@
-﻿# G3-P2 · Propuesta técnica · SIGMAVITAL
+# G3-P2 · Propuesta técnica · SIGMAVITAL
 
 ## 1. Identificación
 
@@ -8,8 +8,8 @@
 | Usuario de GitHub | @miguel18100 |
 | Ficha | 3413974 |
 | Caso de estudio | SIGMAVITAL |
-| Fecha de actualización | 2026-12-01 |
-| Estado | En desarrollo |
+| Fecha de actualización | 2026-12-02 |
+| Estado | Documentación revisada; B5 pendiente de validación real y cotizaciones pendientes |
 
 ## 2. Trabajo realizado
 
@@ -39,36 +39,36 @@ Archivos:
 - `AUDITORIA-B2.md`
 
 ### B3. Propuesta técnica versión 1.0
-- [ ] Documento de propuesta técnica.
-- [ ] Arquitectura o diagrama de despliegue.
-- [ ] EDT, actividades, dependencias y cronograma.
-- [ ] Riesgos, recursos, costos y alcance.
+- [x] Documento de propuesta técnica v1.0 en Markdown y PDF (6 páginas).
+- [x] Diagramas de arquitectura y despliegue.
+- [x] EDT, actividades, dependencias, cronograma y ruta crítica documentados.
+- [x] Riesgos, recursos, costos y alcance documentados.
 
 ### B4. Presentación
-- [ ] Presentación comercial y técnica.
-- [ ] Guion de exposición.
-- [ ] Preparación de respuestas a objeciones.
+- [x] Presentación técnica y comercial de 10 diapositivas.
+- [x] Guion de exposición.
+- [x] Estrategia de negociación con objeciones y respuestas.
 
 ### B5. Validación con contraparte
-- [ ] Registro de fecha de validación.
-- [ ] Registro de sugerencias.
-- [ ] Clasificación y confirmación de sugerencias.
+- [x] Acta de escenario académico simulado, con fecha 2026-12-01.
+- [x] Cuatro sugerencias documentadas y clasificadas en escenario simulado.
+- [ ] Confirmación escrita de contraparte real (pendiente; no se declara validación real).
 
 ### B6. Requisitos contractuales
-- [ ] Lista de verificación contractual.
-- [ ] Matriz de términos de referencia.
-- [ ] Acuerdos de nivel de servicio (ANS).
+- [x] Checklist contractual.
+- [x] Matriz TOR.
+- [x] ANS propuesto con disponibilidad, tiempos de respuesta, RTO, RPO y retención.
 
 ### B7. Propuesta ajustada versión 1.1
-- [ ] Registro de cambios.
-- [ ] Ajustes sustentados.
-- [ ] Presupuesto y propuesta actualizados.
+- [x] Registro de cambios v1.1 y propuesta ajustada en Markdown y PDF (7 páginas).
+- [x] Ajustes técnicos y comerciales documentados como escenario académico.
+- [x] Presupuesto y propuesta conciliados; precios/cotizaciones pendientes de formalización.
 
 ## 4. Auditoría de B2
 
-El presupuesto fue objeto de una revisión matemática independiente. Se identificó y corrigió una inconsistencia en el cálculo del almacenamiento de backup en el flujo de caja.
+El presupuesto fue recalculado para reflejar dos instancias cloud separadas, 3.000 GB de respaldo de referencia (30 copias × 100 GB), operación de respaldos, monitoreo y soporte. Se actualizó el flujo de caja de 36 meses y la comparación del tope exclusivamente con el costo de los primeros 12 meses.
 
-La reconstrucción matemática de los costos base y del flujo de 36 meses arroja una diferencia de COP 0.
+La hoja conserva fórmulas y fuerza el recálculo al abrirse en Excel. Los valores comerciales siguen siendo estimaciones y no cotizaciones.
 
 La auditoría documenta los supuestos, las fórmulas revisadas y las limitaciones de la verificación. Los valores comerciales y las estimaciones deben validarse con proveedores y contraparte.
 
@@ -84,8 +84,8 @@ La auditoría documenta los supuestos, las fórmulas revisadas y las limitacione
 
 | Fecha | Actividad |
 |---|---|
-| 2026-12-01 | Revisión, corrección y conciliación matemática del presupuesto B2. |
-| 2026-12-01 | Documentación de auditoría financiera B2. |
+| 2026-12-02 | Conciliación de arquitectura, respaldos, presupuesto B2 y flujo de caja. |
+| 2026-12-02 | Actualización de B1, B3, B4, B6 y B7 con las cifras conciliadas. |
 | 2026-12-01 | Actualización del README de seguimiento. |
 
 ## 7. Declaración de autoría
@@ -93,3 +93,12 @@ La auditoría documenta los supuestos, las fórmulas revisadas y las limitacione
 La documentación y los entregables de esta evidencia se desarrollan a partir del trabajo del proyecto SIGMAVITAL. Se emplearon herramientas de apoyo para revisión, organización, cálculos y documentación. Los resultados deben ser revisados y explicados por el autor durante la sustentación.
 
 Se mantiene la trazabilidad del trabajo mediante Git y GitHub.
+
+
+## 8. Pendientes que requieren evidencia externa
+
+- Confirmar oficialmente con el instructor la variante asignada. La Variante B sigue siendo un supuesto del equipo.
+- Obtener cotizaciones formales y validar región, impuestos, soporte y SLA.
+- Conseguir confirmación escrita de una contraparte real para B5. El acta actual es una simulación académica y no se presenta como validación real.
+- Ejecutar pruebas de carga y restauración para demostrar los objetivos de capacidad, RPO y RTO.
+- Ratificar por escrito la decisión de licencia propietaria propuesta en A4.

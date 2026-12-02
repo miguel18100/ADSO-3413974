@@ -29,9 +29,9 @@ instalados, adquiridos, desplegados o contratados.
 | Función | Gestión de procesos administrativos y operativos relacionados con ambulancias |
 | Cantidad | 1 sistema lógico |
 | Tecnología propuesta | PHP 8.3, Laravel 11, React 18 y Vite |
-| Licencia | Pendiente de decisión formal |
+| Licencia | Propietario / todos los derechos reservados, propuesta sujeta a ratificación escrita del equipo |
 | Modelo de costo | Desarrollo propio; esfuerzo de construcción y mantenimiento |
-| Costo de adquisición | No determinado |
+| Costo de adquisición | COP 0 por licencia en el escenario propietario; esfuerzo de desarrollo estimado en A6: COP 8.640.000 |
 | Obligaciones | Definir titularidad, licencia, atribuciones y derechos de distribución |
 | Estado | Propuesta académica |
 
@@ -43,9 +43,9 @@ instalados, adquiridos, desplegados o contratados.
 | Tipo | Sistema de gestión de bases de datos relacional |
 | Función | Almacenamiento y gestión de los datos del sistema |
 | Cantidad | 1 instancia lógica inicial propuesta |
-| Licencia | Verificar las condiciones de licencia de la edición seleccionada; MySQL Community y las ediciones comerciales pueden tener condiciones diferentes |
-| Modelo de costo | Depende de la edición, modalidad de despliegue y servicios asociados |
-| Costo | Pendiente de validación o cotización, según la edición seleccionada |
+| Licencia | MySQL Community Server: GPLv2; verificar obligaciones y edición exacta. Ediciones comerciales tienen condiciones distintas |
+| Modelo de costo | Licencia Community sin tarifa por usuario; el servicio cloud se cobra por instancia mensual |
+| Costo | COP 0 de licencia para Community como supuesto; cotizar si se requiere edición comercial o soporte |
 | Obligaciones | Cumplir las condiciones de licencia, uso, distribución y avisos aplicables |
 | Estado | Tecnología propuesta; edición y condiciones pendientes de verificación |
 
@@ -57,9 +57,9 @@ instalados, adquiridos, desplegados o contratados.
 | Tipo | Herramientas de contenedorización y administración de servicios |
 | Función | Facilitar la construcción, configuración y ejecución de los contenedores del entorno de desarrollo |
 | Cantidad | 1 entorno de configuración inicial |
-| Licencia | Verificar por separado la licencia de Docker Engine, Docker Compose y cualquier edición o producto adicional utilizado |
-| Modelo de costo | Depende del producto, edición, modalidad de uso y condiciones aplicables a la organización |
-| Costo | Pendiente de validación |
+| Licencia | Docker Engine/Moby y Docker Compose: Apache-2.0 en sus proyectos abiertos; Docker Desktop es producto distinto con términos/suscripción propios |
+| Modelo de costo | Gratuito para Engine/Compose open source; suscripción por usuario/organización solo si se adopta Docker Desktop o servicios comerciales |
+| Costo | COP 0 de licencia para Engine/Compose open source; Docker Desktop excluido |
 | Obligaciones | Revisar las condiciones de uso, distribución y posibles requisitos de suscripción de cada producto |
 | Estado | Herramientas propuestas; condiciones pendientes de verificación |
 ### C4. Servidor web y proxy
@@ -83,11 +83,11 @@ instalados, adquiridos, desplegados o contratados.
 | Componente | Servidor de aplicación |
 | Tipo | Infraestructura virtual o física |
 | Función | Ejecución de backend, frontend y servicios asociados |
-| Cantidad | 1 servidor de referencia inicial |
-| Características preliminares | 4 vCPU, 8 GB RAM y 100 GB SSD |
+| Cantidad | 1 instancia cloud independiente |
+| Características preliminares | 4 vCPU, 8 GiB RAM y 160 GiB SSD |
 | Licencia | No aplica a hardware; software instalado sujeto a sus licencias |
-| Modelo de costo | Compra, alquiler, nube o infraestructura existente |
-| Costo | Pendiente de cotización |
+| Modelo de costo | Suscripción cloud mensual por instancia |
+| Costo | COP 384.000/mes; COP 4.608.000 a 12 meses; COP 13.824.000 a 36 meses (DigitalOcean USD 48 × TRM 4.000) |
 | Obligaciones | Seguridad, mantenimiento, disponibilidad y soporte |
 | Estado | Dimensionamiento preliminar |
 
@@ -98,11 +98,11 @@ instalados, adquiridos, desplegados o contratados.
 | Componente | Servidor de base de datos |
 | Tipo | Infraestructura virtual o física |
 | Función | Almacenamiento y procesamiento de datos |
-| Cantidad | 1 servidor de referencia inicial |
-| Características preliminares | 4 vCPU, 8 GB RAM y 150 GB SSD |
+| Cantidad | 1 instancia cloud independiente |
+| Características preliminares | 4 vCPU, 8 GiB RAM y 160 GiB SSD |
 | Licencia | No aplica a hardware; software instalado sujeto a sus licencias |
-| Modelo de costo | Compra, alquiler, nube o infraestructura existente |
-| Costo | Pendiente de cotización |
+| Modelo de costo | Suscripción cloud mensual por instancia |
+| Costo | COP 384.000/mes; COP 4.608.000 a 12 meses; COP 13.824.000 a 36 meses (DigitalOcean USD 48 × TRM 4.000) |
 | Obligaciones | Protección de datos, copias de seguridad, mantenimiento y control de acceso |
 | Estado | Dimensionamiento preliminar |
 
@@ -168,11 +168,16 @@ instalados, adquiridos, desplegados o contratados.
 | Obligaciones | Conservar avisos de licencia aplicables |
 | Verificación | Revisar licencia y versión |
 
-## 5. Decisión preliminar sobre la licencia del software propio
+## 5. Decisión propuesta sobre la licencia del software propio
 
 SIGMAVITAL se identifica como software propio en desarrollo académico. A la fecha de revisión, no se ha formalizado una licencia de distribución para el software.
 
-### 5.1. Recomendación provisional
+### 5.1. Decisión propuesta
+
+Se propone clasificar SIGMAVITAL como **software propietario / todos los derechos reservados** mientras el equipo no apruebe expresamente una licencia de código abierto. Esta opción evita conceder por defecto permisos de copia, modificación, redistribución o explotación comercial a terceros.
+
+La decisión es una propuesta documental para ratificación expresa de los autores y responsables del proyecto. No presume que una sola persona sea titular exclusiva de los derechos. Antes de publicar un archivo LICENSE o conceder permisos, se debe acordar por escrito la titularidad y el alcance de los derechos de cada autor.
+
 
 Se recomienda no declarar ni aplicar una licencia de código abierto al software propio hasta que los autores y responsables del proyecto acuerden formalmente las condiciones de uso, modificación y distribución.
 
@@ -189,17 +194,23 @@ Mientras se adopta dicha decisión:
 | Criterio | Acción requerida | Estado |
 |---|---|---|
 | Titularidad y autoría | Identificar autores, aportes y derechos correspondientes | Pendiente de formalización |
-| Modelo de distribución | Definir si el software será propietario, abierto u otro modelo permitido | Pendiente de decisión |
+| Modelo de distribución | Propietario / todos los derechos reservados, sujeto a ratificación escrita de autores | Propuesto; ratificación pendiente |
 | Compatibilidad de dependencias | Revisar condiciones de los componentes incorporados | Pendiente de verificación |
-| Licencia seleccionada | Documentar la licencia aprobada por los responsables | Pendiente |
+| Licencia seleccionada | Documentar la licencia propietaria ratificada por los responsables | Pendiente de ratificación |
 | Archivo y avisos | Incorporar el archivo de licencia y avisos correspondientes, si aplica | Pendiente |
 | Revisión final | Verificar que la documentación y el repositorio reflejen la decisión | Pendiente |
 
-### 5.3. Estado de la decisión
+### 5.3. Estado y justificación
 
-La licencia de SIGMAVITAL permanece pendiente de formalización. La recomendación provisional es no otorgar una licencia abierta sin una decisión explícita de los responsables del proyecto.
+| Aspecto | Decisión propuesta | Justificación / condición |
+|---|---|---|
+| Modelo de distribución | Propietario / todos los derechos reservados | No conceder derechos de redistribución o modificación sin autorización |
+| Archivo LICENSE público | No publicar hasta ratificación | Evita declarar una licencia sin acuerdo de los autores |
+| Titularidad | Pendiente de acuerdo escrito del equipo | Deben identificarse aportes y derechos de cada autor |
+| Uso de dependencias abiertas | Permitido solo respetando sus licencias | Mantener avisos, atribuciones y compatibilidad |
+| Revisión | Antes de publicar o distribuir | Verificar autoría, dependencias y obligaciones |
 
-Esta recomendación no constituye una decisión jurídica definitiva ni sustituye la revisión de titularidad y derechos de los autores.
+**Conclusión:** para la evidencia G3-P1 se adopta como decisión propuesta el modelo propietario / todos los derechos reservados, sujeto a ratificación escrita del equipo. No se declara una licencia de código abierto ni se presume titularidad individual exclusiva.
 
 ## 6. Dimensionamiento de referencia - Variante B
 
@@ -229,30 +240,54 @@ Los valores de esta matriz corresponden a un dimensionamiento académico prelimi
 
 ### 7.1. Componentes principales
 
-| Código | Componente | Cantidad de referencia | Tipo o modalidad | Modelo de cobro y cálculo | Costo de licencia | Estado |
-|---|---|---:|---|---|---|---|
-| C1 | SIGMAVITAL | 1 producto | Software propio; licencia pendiente de decisión | No se calcula por usuario hasta definir el modelo de distribución | Por definir | Titularidad y licencia pendientes de formalización |
-| C2 | Motor de base de datos MySQL 8.0 | 1 instancia | Edición por seleccionar; condiciones de licencia pendientes de verificar | Según edición y modalidad de despliegue | Por cotizar si aplica modalidad comercial | Confirmar edición y licencia seleccionadas |
-| C3 | Docker Engine / Docker Compose | 1 entorno de despliegue | Herramientas y condiciones por verificar por separado | Según producto, edición y tipo de organización | Por validar | Confirmar versiones y condiciones de uso aplicables |
-| C4 | Nginx | 1 instancia | Software de código abierto; licencia BSD-2-Clause por verificar en la versión seleccionada | Sin cobro de licencia previsto para la distribución abierta; operación incluida en infraestructura | COP 0 como supuesto de licencia; no equivale a costo total cero | Verificar versión y avisos |
-| C5 | Servidor de aplicación | 1 servidor | Infraestructura contratada | Costo mensual del proveedor × 12 meses | Incluido en infraestructura; cotización pendiente | Por cotizar |
-| C6 | Servidor de base de datos | 1 servidor | Infraestructura contratada | Costo mensual del proveedor × 12 meses | Incluido en infraestructura; cotización pendiente | Por cotizar |
+| Código | Componente | Cantidad y fórmula | Tipo / modelo de cobro | Costo de licencia | Costo de uso y periodo | Obligación / alerta |
+|---|---|---|---|---:|---|---|
+| C1 | SIGMAVITAL | 1 producto propio | Propietario propuesto; desarrollo único y mantenimiento separado | COP 0 por licencia en el modelo propietario | Esfuerzo de desarrollo A6: COP 8.640.000; no volver a sumar | Ratificar titularidad y derechos de todos los autores; no publicar licencia abierta sin acuerdo |
+| C2 | MySQL Community 8.0 | 1 instancia BD por entorno de producción | GPLv2; modelo gratuito para Community, no por usuario | COP 0 provisional | Instancia cloud incluida en C6; no duplicar | Verificar versión/edición y obligaciones de distribución; cotizar si se requiere edición comercial |
+| C3 | Docker Engine / Compose | 1 entorno por ambiente inicial | Apache-2.0 en proyectos abiertos; no confundir con Docker Desktop | COP 0 para Engine/Compose | Operación incluida en infraestructura; Docker Desktop no incluido | Conservar avisos; si se usa Desktop, revisar suscripción por usuario/organización |
+| C4 | Nginx Open Source | 1 proxy por entorno | BSD-2-Clause | COP 0 para OSS | Incluido en instancia de aplicación C5 | Conservar avisos; Nginx Plus es producto comercial distinto |
+| C5 | Servidor cloud de aplicación | 1 instancia (1 rol de aplicación) | Suscripción por instancia mensual | No aplica a hardware | COP 384.000/mes; COP 4.608.000/12 meses; COP 13.824.000/36 meses | Referencia DigitalOcean USD 48 × TRM 4.000; cotización, región, transferencia y SLA pendientes |
+| C6 | Servidor cloud de base de datos | 1 instancia (1 rol de BD separado) | Suscripción por instancia mensual | No aplica a hardware | COP 384.000/mes; COP 4.608.000/12 meses; COP 13.824.000/36 meses | Referencia DigitalOcean USD 48 × TRM 4.000; acceso solo por red privada; cotización y SLA pendientes |
+
+Los costos de C5 y C6 son referencias de precio público consultadas el 2026-12-02 y se encuentran armonizados con A6/B2. Los costos de licencia cero aplican únicamente a las ediciones abiertas indicadas; no incluyen infraestructura, operación, soporte ni asesoría. Si se cambia la edición o modalidad, se debe recalcular la licencia y el TCO.
 
 ### 7.2. Dimensionamiento de dependencias de software
 
-Las siguientes dependencias complementan los componentes principales. MySQL y Nginx se registran únicamente en la sección 7.1 (C2 y C4), por lo que no se vuelven a contabilizar en esta tabla.
+Se inventarían seis dependencias/componentes de la pila tecnológica declarada en A2 y B3. Las versiones exactas deberán fijarse en los archivos de bloqueo o manifiestos cuando se consolide el código ejecutable. No se presume que una versión se encuentre instalada solo por estar propuesta.
 
-| Código | Dependencia | Cantidad de referencia | Licencia o condición | Modelo de cobro | Costo de licencia estimado | Verificación pendiente |
-|---|---|---:|---|---|---|---|
-| D1 | Laravel 11 | 1 proyecto backend | MIT, sujeto a confirmar versión utilizada | Sin cobro de licencia previsto para el framework | COP 0 como supuesto de licencia; no incluye desarrollo ni soporte | Revisar licencia de la versión y dependencias instaladas |
-| D2 | React 18 | 1 proyecto frontend | MIT, sujeto a confirmar versión utilizada | Sin cobro de licencia previsto para la biblioteca | COP 0 como supuesto de licencia; no incluye desarrollo ni soporte | Revisar licencia de la versión y dependencias instaladas |
-| D3 | Vite | 1 herramienta de construcción | MIT, sujeto a confirmar versión utilizada | Sin cobro de licencia previsto para la herramienta | COP 0 como supuesto de licencia; no incluye desarrollo ni soporte | Confirmar versión y licencia del paquete |
+| Código | Dependencia | Cantidad de referencia | Licencia / condición | Modelo de cobro | Costo de licencia | Alerta de compatibilidad / acción |
+|---|---|---:|---|---|---:|---|
+| D1 | Laravel 11 | 1 proyecto backend | MIT, confirmar versión exacta | Gratuito; no incluye desarrollo ni soporte | COP 0 | Laravel 11 requiere PHP 8.2 o superior; se propone PHP 8.3. Verificar extensiones Composer y dependencias |
+| D2 | React 18 | 1 proyecto frontend | MIT, confirmar versión exacta | Gratuito | COP 0 | Verificar compatibilidad con versión de Node.js, Vite y navegadores soportados |
+| D3 | Vite | 1 herramienta de construcción | MIT, confirmar versión exacta | Gratuito | COP 0 | Fijar versión de Node.js compatible en package.json/lockfile y CI |
+| D4 | PHP 8.3 | 1 runtime de aplicación | PHP License v3.01 | Gratuito; infraestructura/soporte separados | COP 0 | Verificar extensiones requeridas por Laravel 11 y configuración de producción |
+| D5 | MySQL Community 8.0 | 1 instancia de base de datos | GPLv2; revisar obligaciones y edición | Sin tarifa de licencia para Community; instancia cloud se presupuesta aparte | COP 0 provisional | Revisar obligaciones si se distribuye software/binarios; probar driver MySQL y versión exacta |
+| D6 | Nginx Open Source | 1 proxy por entorno | BSD-2-Clause | Sin tarifa de licencia prevista; operación incluida en infraestructura | COP 0 | Conservar avisos y validar módulos/versión; no confundir Nginx OSS con Nginx Plus |
 
-**Criterio para evitar doble contabilización:** MySQL y Nginx se encuentran registrados como componentes C2 y C4. Docker / Docker Compose se encuentra registrado como C3. Las dependencias D1 a D3 corresponden exclusivamente a Laravel, React y Vite. Cada componente deberá contabilizarse una sola vez en la consolidación económica de A6.
+Docker Engine y Docker Compose se registran en C3 como herramientas de despliegue (Apache-2.0 en los proyectos abiertos). Docker Desktop y servicios comerciales no se incluyen en el costo; si se adoptan, se debe recalcular por usuario y modalidad. Los componentes C2, C3 y C4 no se vuelven a sumar como partidas de infraestructura; los servidores cloud C5 y C6 sí se presupuestan por separado.
 
-La cantidad de referencia expresa proyectos o entornos de uso y no equivale necesariamente a cantidad de licencias comerciales. La modalidad y las condiciones definitivas deben comprobarse contra las versiones y ediciones que se seleccionen.
+
 
 ### 7.3. Método de cálculo y supuestos económicos
+
+Para el escenario B utilizado como supuesto de planificación, las cantidades se calculan así:
+
+| Componente | Fórmula de cantidad | Resultado de referencia |
+|---|---|---:|
+| Sistema propio SIGMAVITAL | 1 instancia lógica del producto | 1 |
+| Base de datos | 1 instancia por entorno de producción propuesto | 1 |
+| Docker / Compose | 1 entorno de despliegue por ambiente | 1 inicial |
+| Nginx | 1 punto de entrada web por entorno | 1 inicial |
+| Servidor de aplicación | 1 instancia de aplicación | 1 |
+| Servidor de base de datos | 1 instancia de persistencia separada | 1 |
+| Usuarios concurrentes de diseño | 120 usuarios × 25 % | 30 usuarios |
+| Respaldos retenidos | 1 copia diaria × 30 días consecutivos | 30 copias |
+| Capacidad externa conservadora de respaldo | 100 GB por copia × 30 copias completas | 3.000 GB |
+
+Las cantidades de infraestructura y almacenamiento son dimensionamiento preliminar, no licencias adquiridas ni recursos desplegados. Si se emplean copias incrementales/deduplicadas, el consumo real se medirá y el presupuesto se ajustará con evidencia.
+
+
+Para la infraestructura cloud seleccionada como referencia, el cálculo queda así: servidor de aplicación = 1 instancia × COP 384.000/mes × 12 o 36 meses; servidor de base de datos = 1 instancia × COP 384.000/mes × 12 o 36 meses. El valor mensual de COP 384.000 se obtiene de USD 48 × TRM COP 4.000. La cantidad de nodos se deriva de la arquitectura separada: 1 nodo de aplicación + 1 nodo de base de datos = 2 instancias.
 
 Para los componentes que requieran pago, se utilizarán las siguientes fórmulas:
 
@@ -314,14 +349,12 @@ El presupuesto de referencia no constituye una aprobación comercial ni una coti
 - Los costos no están confirmados ni cotizados.
 - Las licencias deben verificarse sobre las versiones efectivamente seleccionadas.
 - Las características de hardware son referencias preliminares.
-- La licencia de SIGMAVITAL está pendiente de decisión.
+- La licencia propietaria de SIGMAVITAL está propuesta y pendiente de ratificación escrita por los autores.
 - Este inventario no constituye asesoría jurídica ni certificación de cumplimiento.
 
 ## 10. Conclusión
 
-El inventario identifica los componentes tecnológicos principales,
-las dependencias propuestas y los aspectos que deben verificarse
-antes de implementar o distribuir SIGMAVITAL.
+El inventario identifica seis componentes principales, seis dependencias de la pila tecnológica, modelos de cobro, cantidades calculadas, costos de infraestructura y obligaciones de licencia. Los costos se armonizan con A6 y B2.
 
 La gestión de licencias, costos, versiones, obligaciones y procedencia
 de los componentes deberá mantenerse como parte del proceso de desarrollo
@@ -330,9 +363,9 @@ y mantenimiento del sistema.
 ## 11. Registro de revisión
 
 - Evidencia: G3-P1 A4.
-- Estado: Inventario preliminar documentado y revisado.
+- Estado: Inventario preliminar documentado y revisado; seis componentes y seis dependencias registradas.
 - Alcance de la revisión: componentes, dependencias, licencias, costos, obligaciones y decisión preliminar sobre la licencia del software propio.
-- Decisión sobre licencia del software propio: pendiente de formalización; se recomienda no otorgar una licencia abierta hasta que exista una decisión explícita.
+- Decisión propuesta sobre licencia del software propio: propietario / todos los derechos reservados, pendiente de ratificación escrita de los autores.
 - Próxima actividad: verificar versiones, licencias, costos, procedencia y modelo de distribución.
 - Evidencia de validación futura: fuentes oficiales, registros de dependencias, decisión de licencia y cotizaciones o estimaciones documentadas.
 

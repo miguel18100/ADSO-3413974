@@ -10,7 +10,7 @@ Esta evidencia documenta el escenario de revisión y negociación de la propuest
 
 
 
-El documento se elaboró como ejercicio académico de validación y negociación. La confirmación de una contraparte real permanece pendiente.
+El documento se elaboró como ejercicio académico de validación y negociación. La confirmación escrita de una contraparte real permanece pendiente. El acta es una simulación académica y no se presenta como validación real.
 
 
 
@@ -83,8 +83,3 @@ Esta evidencia pertenece a:
 
 
 `G3-P2-propuesta-tecnica/B5-Acta-Validacion/`
-
-
-
-
-

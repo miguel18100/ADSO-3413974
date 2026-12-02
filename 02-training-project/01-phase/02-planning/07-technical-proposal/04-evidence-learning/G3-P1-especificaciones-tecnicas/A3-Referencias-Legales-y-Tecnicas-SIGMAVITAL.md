@@ -168,7 +168,7 @@ en SIGMAVITAL.
 ### Fuente
 
 Decisión Andina 351 de 1993.
-https://www.derechodeautor.gov.co/es/decision-andina
+https://www.comunidadandina.org/StaticFiles/DocOf/DEC351.pdf
 
 ## 7. ISO/IEC 25010:2023 - Modelo de calidad del producto de software
 
@@ -256,6 +256,19 @@ no implica que SIGMAVITAL cumpla actualmente con ellas.
 
 ## 11. Registro de revisión
 
+### 11.1. Registro de fuentes y consulta
+
+| Referencia | Fuente oficial / institucional | Fecha de consulta documental | Estado |
+|---|---|---|---|
+| Ley 1581 de 2012 | https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=49981 | 2026-12-02 | Texto de referencia localizado; revisar modificaciones y aplicabilidad antes de producción |
+| Decreto 1074 de 2015 | https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=76608 | 2026-12-02 | Decreto compilatorio; revisar disposiciones aplicables y modificaciones |
+| Ley 23 de 1982 | https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=3431 | 2026-12-02 | Norma de derechos de autor; registra modificaciones, entre ellas Ley 1915 de 2018; revisar texto consolidado |
+| Decisión Andina 351 de 1993 | https://www.comunidadandina.org/StaticFiles/DocOf/DEC351.pdf | 2026-12-02 | Referencia comunitaria; revisar aplicación específica |
+| ISO/IEC 25010:2023 | https://www.iso.org/standard/78176.html | 2026-12-02 | Norma publicada, edición 2 (2023-11), modelo de calidad del producto |
+
+La Ley 23 de 1982 registra modificaciones, entre ellas la Ley 1915 de 2018 (https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=87419). La Ley 1581 de 2012 tiene reglamentación parcial y disposiciones compiladas en el Decreto 1074 de 2015, además de normas relacionadas. La consulta de fuentes no equivale a un concepto jurídico ni a una certificación de cumplimiento. Para el uso real de SIGMAVITAL deberá revisarse el texto consolidado y la aplicabilidad de cada disposición al responsable, encargado, tipo de dato y operación efectivamente realizada.
+
+
 - Evidencia: G3-P1 A3.
 - Estado: Documento revisado y ajustado; análisis documental preliminar.
 - Supuesto de diseño: Variante B, seleccionada por el equipo para orientar
@@ -264,5 +277,3 @@ no implica que SIGMAVITAL cumpla actualmente con ellas.
 - Próxima actividad: Verificar las referencias oficiales, revisar la
   correspondencia con los requisitos del proyecto y documentar evidencias
   de los mecanismos de verificación.
-
-

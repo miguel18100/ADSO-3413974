@@ -1,22 +1,22 @@
-\# B6 – Acuerdo de Nivel de Servicio (ANS) SIGMAVITAL
+# B6 – Acuerdo de Nivel de Servicio (ANS) SIGMAVITAL
 
 
 
-\*\*Proyecto:\*\* SIGMAVITAL  
+**Proyecto:** SIGMAVITAL
 
-\*\*Producto:\*\* G3-P2 – Propuesta técnica  
+**Producto:** G3-P2 – Propuesta técnica
 
-\*\*Documento:\*\* Acuerdo de Nivel de Servicio (ANS)  
+**Documento:** Acuerdo de Nivel de Servicio (ANS)
 
-\*\*Versión:\*\* 1.0 – Propuesta académica  
+**Versión:** 1.1 – Propuesta académica actualizada
 
-\*\*Fecha:\*\* 1 de diciembre de 2026  
+**Fecha:** 2 de diciembre de 2026
 
-\*\*Estado:\*\* Propuesto – Pendiente de aprobación  
+**Estado:** Propuesto – Pendiente de aprobación
 
 
 
-\## 1. Objetivo
+## 1. Objetivo
 
 
 
@@ -28,7 +28,7 @@ Este ANS constituye una propuesta académica y no representa un compromiso contr
 
 
 
-\## 2. Alcance
+## 2. Alcance
 
 
 
@@ -36,19 +36,19 @@ El ANS contempla la evaluación de los siguientes aspectos:
 
 
 
-\- Disponibilidad del sistema.
+- Disponibilidad del sistema.
 
-\- Tiempo de respuesta inicial ante incidentes.
+- Tiempo de respuesta inicial ante incidentes.
 
-\- Seguimiento de incidentes y solicitudes de soporte.
+- Seguimiento de incidentes y solicitudes de soporte.
 
-\- Registro y seguimiento de incumplimientos.
+- Registro y seguimiento de incumplimientos.
 
-\- Evaluación periódica del servicio.
+- Evaluación periódica del servicio.
 
 
 
-\## 3. Horario propuesto de soporte
+## 3. Horario propuesto de soporte
 
 
 
@@ -68,11 +68,11 @@ Las ventanas descritas son propuestas y deberán acordarse formalmente con la co
 
 
 
-\## 4. Métricas del ANS
+## 4. Métricas del ANS
 
 
 
-\### ANS-01. Disponibilidad mensual del sistema
+### ANS-01. Disponibilidad mensual del sistema
 
 
 
@@ -98,7 +98,7 @@ Las ventanas descritas son propuestas y deberán acordarse formalmente con la co
 
 
 
-\*\*Fórmula:\*\*
+**Fórmula:**
 
 
 
@@ -106,11 +106,11 @@ Disponibilidad (%) = ((Tiempo total del periodo − Tiempo de indisponibilidad n
 
 
 
-\*\*Objetivo:\*\* Medir la disponibilidad del sistema durante el periodo acordado.
+**Objetivo:** Medir la disponibilidad del sistema durante el periodo acordado.
 
 
 
-\### ANS-02. Tiempo de respuesta inicial para incidentes críticos
+### ANS-02. Tiempo de respuesta inicial para incidentes críticos
 
 
 
@@ -120,9 +120,9 @@ Disponibilidad (%) = ((Tiempo total del periodo − Tiempo de indisponibilidad n
 
 | Indicador | Tiempo de respuesta inicial a incidentes críticos |
 
-| Meta propuesta | Máximo 4 horas hábiles |
+| Meta propuesta | Máximo 4 horas calendario, dentro de la ventana crítica 24/7 propuesta |
 
-| Unidad | Horas hábiles |
+| Unidad | Horas calendario |
 
 | Periodicidad | Por incidente |
 
@@ -134,19 +134,19 @@ Disponibilidad (%) = ((Tiempo total del periodo − Tiempo de indisponibilidad n
 
 
 
-\*\*Definición:\*\* Tiempo transcurrido entre la recepción y registro de un incidente crítico y la primera respuesta documentada del equipo de soporte.
+**Definición:** Tiempo transcurrido entre la recepción y registro de un incidente crítico y la primera respuesta documentada del equipo de soporte.
 
 
 
-\*\*Objetivo:\*\* Garantizar que los incidentes críticos sean atendidos oportunamente.
+**Objetivo:** Garantizar que los incidentes críticos sean atendidos oportunamente.
 
 
 
-\*\*Nota:\*\* La respuesta inicial no equivale a resolución del incidente.
+**Nota:** La respuesta inicial no equivale a resolución del incidente.
 
 
 
-\### ANS-03. Tiempo de respuesta inicial para incidentes de alta prioridad
+### ANS-03. Tiempo de respuesta inicial para incidentes de alta prioridad
 
 
 
@@ -170,15 +170,15 @@ Disponibilidad (%) = ((Tiempo total del periodo − Tiempo de indisponibilidad n
 
 
 
-\*\*Definición:\*\* Tiempo transcurrido entre el registro del incidente y la primera respuesta documentada durante la ventana de soporte acordada.
+**Definición:** Tiempo transcurrido entre el registro del incidente y la primera respuesta documentada durante la ventana de soporte acordada.
 
 
 
-\*\*Objetivo:\*\* Reducir el tiempo de atención inicial de problemas que afectan funcionalidades importantes.
+**Objetivo:** Reducir el tiempo de atención inicial de problemas que afectan funcionalidades importantes.
 
 
 
-\### ANS-04. Tiempo de respuesta inicial para incidentes de prioridad media
+### ANS-04. Tiempo de respuesta inicial para incidentes de prioridad media
 
 
 
@@ -202,11 +202,11 @@ Disponibilidad (%) = ((Tiempo total del periodo − Tiempo de indisponibilidad n
 
 
 
-\*\*Definición:\*\* Tiempo transcurrido entre el registro y la primera respuesta documentada durante la ventana de soporte.
+**Definición:** Tiempo transcurrido entre el registro y la primera respuesta documentada durante la ventana de soporte.
 
 
 
-\### ANS-05. Tiempo de respuesta inicial para incidentes de prioridad baja
+### ANS-05. Tiempo de respuesta inicial para incidentes de prioridad baja
 
 | Campo | Definición |
 |---|---|
@@ -222,7 +222,37 @@ Disponibilidad (%) = ((Tiempo total del periodo − Tiempo de indisponibilidad n
 
 **Objetivo:** Establecer un plazo de atención inicial para consultas, ajustes menores e inconvenientes sin afectación significativa.
 
-\## 5. Tabla consolidada de métricas
+
+### ANS-06. Objetivo de tiempo de recuperación (RTO)
+
+| Campo | Definición |
+|---|---|
+| Indicador | Tiempo objetivo de recuperación del servicio (RTO) |
+| Meta propuesta | Máximo 4 horas |
+| Unidad | Horas calendario |
+| Periodicidad | Por incidente crítico con interrupción |
+| Fuente | Registro del incidente, bitácora de recuperación y prueba de restauración |
+| Responsable de medición | Responsable de infraestructura |
+| Ventana | Desde la declaración del incidente hasta la restauración del servicio validada |
+
+**Definición:** tiempo objetivo máximo para recuperar el servicio después de una interrupción grave. Es un objetivo de diseño heredado del RNF-029 de G2, no una recuperación probada ni garantía contractual.
+
+### ANS-07. Objetivo de punto de recuperación (RPO) y retención
+
+| Campo | Definición |
+|---|---|
+| Indicador | RPO y retención de respaldos |
+| Meta propuesta | RPO máximo 24 horas; 30 copias consecutivas |
+| Unidad | Horas / copias |
+| Periodicidad | Respaldo automático diario; revisión de inventario diaria |
+| Fuente | Logs de respaldo, inventario del almacenamiento externo y actas de restauración |
+| Responsable de medición | Responsable de infraestructura / datos |
+| Ventana | Retención móvil de 30 copias consecutivas |
+| Prueba | Restauración trimestral documentada |
+
+**Definición:** se propone un respaldo automático diario en ubicación externa separada del servidor principal, conservando 30 copias consecutivas. El cumplimiento del RPO y la capacidad de retención deberán probarse mediante ejercicios de restauración.
+
+## 5. Tabla consolidada de métricas
 
 
 
@@ -232,16 +262,20 @@ Disponibilidad (%) = ((Tiempo total del periodo − Tiempo de indisponibilidad n
 
 | ANS-01 | Disponibilidad | 99,5 % mensual (objetivo sujeto a aprobación) | Mensual | Logs y monitoreo |
 
-| ANS-02 | Respuesta inicial crítica | ≤ 4 horas hábiles | Por incidente | Tickets |
+| ANS-02 | Respuesta inicial crítica | ≤ 4 horas calendario | Por incidente | Tickets |
 
 | ANS-03 | Respuesta inicial alta | ≤ 8 horas hábiles | Por incidente | Tickets |
 
 | ANS-04 | Respuesta inicial media | ≤ 1 día hábil | Por incidente | Tickets |
 | ANS-05 | Respuesta inicial baja | ≤ 2 días hábiles | Por incidente | Tickets |
+| ANS-06 | RTO | ≤ 4 horas calendario | Por incidente crítico | Bitácora y prueba de restauración |
+| ANS-07 | RPO / retención | ≤ 24 horas / 30 copias consecutivas | Diario / trimestral | Logs de respaldo e inventario externo |
 
 
 
-\## 6. Clasificación de incidentes
+**Compatibilidad entre metas:** una disponibilidad de 99,5 % en un mes de 30 días admite aproximadamente 3,6 horas de indisponibilidad. Un único incidente que consuma las 4 horas completas del RTO podría incumplir la meta mensual de disponibilidad. Ambas métricas se miden por separado y deberán validarse conjuntamente; el RTO no garantiza por sí solo el 99,5 %.
+
+## 6. Clasificación de incidentes
 
 
 
@@ -263,7 +297,7 @@ La clasificación definitiva deberá acordarse entre las partes.
 
 
 
-\## 7. Compensaciones y acciones ante incumplimiento
+## 7. Compensaciones y acciones ante incumplimiento
 
 
 
@@ -285,49 +319,49 @@ Las siguientes compensaciones son propuestas académicas sujetas a revisión y n
 
 
 
-\### Condiciones para las compensaciones
+### Condiciones para las compensaciones
 
 
 
-\- Las compensaciones deberán calcularse sobre el valor mensual del servicio de soporte, si este existe y está contractualmente separado.
+- Las compensaciones deberán calcularse sobre el valor mensual del servicio de soporte, si este existe y está contractualmente separado.
 
-\- Los créditos no deberán aplicarse automáticamente sin revisión de las condiciones contractuales.
+- Los créditos no deberán aplicarse automáticamente sin revisión de las condiciones contractuales.
 
-\- Se deberán documentar los incidentes, causas, ventanas de medición y exclusiones.
+- Se deberán documentar los incidentes, causas, ventanas de medición y exclusiones.
 
-\- Los porcentajes son propuestas académicas y deberán negociarse.
+- Los porcentajes son propuestas académicas y deberán negociarse.
 
-\- Las compensaciones deberán establecer límites y condiciones de aplicación en un eventual contrato.
-
-
-
-\## 8. Procedimiento de seguimiento
+- Las compensaciones deberán establecer límites y condiciones de aplicación en un eventual contrato.
 
 
 
-1\. Registrar los incidentes en el sistema de tickets.
-
-2\. Clasificar cada incidente según su prioridad.
-
-3\. Registrar fecha, hora, responsable y acciones ejecutadas.
-
-4\. Medir los tiempos de respuesta inicial.
-
-5\. Consolidar las métricas mensualmente.
-
-6\. Comparar resultados con las metas propuestas.
-
-7\. Documentar incumplimientos y causas.
-
-8\. Proponer acciones correctivas.
-
-9\. Presentar el informe de seguimiento a las partes.
-
-10\. Revisar y ajustar el ANS cuando se aprueben cambios de alcance.
+## 8. Procedimiento de seguimiento
 
 
 
-\## 9. Informe mensual de seguimiento
+1. Registrar los incidentes en el sistema de tickets.
+
+2. Clasificar cada incidente según su prioridad.
+
+3. Registrar fecha, hora, responsable y acciones ejecutadas.
+
+4. Medir los tiempos de respuesta inicial.
+
+5. Consolidar las métricas mensualmente.
+
+6. Comparar resultados con las metas propuestas.
+
+7. Documentar incumplimientos y causas.
+
+8. Proponer acciones correctivas.
+
+9. Presentar el informe de seguimiento a las partes.
+
+10. Revisar y ajustar el ANS cuando se aprueben cambios de alcance.
+
+
+
+## 9. Informe mensual de seguimiento
 
 
 
@@ -335,27 +369,27 @@ El informe deberá contener:
 
 
 
-\- Periodo evaluado.
+- Periodo evaluado.
 
-\- Disponibilidad mensual.
+- Disponibilidad mensual.
 
-\- Número de incidentes registrados.
+- Número de incidentes registrados.
 
-\- Incidentes por prioridad.
+- Incidentes por prioridad.
 
-\- Tiempo de respuesta inicial por prioridad.
+- Tiempo de respuesta inicial por prioridad.
 
-\- Incidentes que incumplieron las metas.
+- Incidentes que incumplieron las metas.
 
-\- Causas identificadas.
+- Causas identificadas.
 
-\- Acciones correctivas.
+- Acciones correctivas.
 
-\- Recomendaciones de mejora.
+- Recomendaciones de mejora.
 
 
 
-\## 10. Aprobación
+## 10. Aprobación
 
 
 
@@ -369,17 +403,16 @@ El informe deberá contener:
 
 
 
-\*\*Estado del documento:\*\* Propuesta académica de ANS, pendiente de validación y aprobación formal.
+**Estado del documento:** Propuesta académica de ANS, pendiente de validación y aprobación formal.
 
 
 
-\---
+---
 
 
 
-\*\*Elaborado por:\*\* Equipo proponente SIGMAVITAL  
+**Elaborado por:** Equipo proponente SIGMAVITAL
 
-\*\*Versión:\*\* 1.0  
+**Versión:** 1.1
 
-\*\*Fecha:\*\* 1 de diciembre de 2026
-
+**Fecha:** 2 de diciembre de 2026

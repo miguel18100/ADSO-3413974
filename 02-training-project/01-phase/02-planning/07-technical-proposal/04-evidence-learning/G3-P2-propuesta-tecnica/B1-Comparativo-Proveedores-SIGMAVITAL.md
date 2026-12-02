@@ -1,12 +1,12 @@
-﻿# B1. Análisis comparativo de proveedores - SIGMAVITAL
+# B1. Análisis comparativo de proveedores - SIGMAVITAL
 
 ## 1. Identificación
 
 - Proyecto: SIGMAVITAL - Sistema Gestor de Ambulancias.
 - Producto: G3-P2 - Propuesta técnica y validación.
 - Evidencia: B1 - Análisis comparativo de proveedores.
-- Estado: Documento de análisis en construcción.
-- Fecha de consulta de precios: Pendiente de verificación individual.
+- Estado: Comparativo preliminar actualizado; precios publicados consultados el 2 de diciembre de 2026.
+- Fecha de consulta de precios: 2 de diciembre de 2026; los precios publicados deben revalidarse antes de contratar.
 - Moneda de presentación: COP.
 - Moneda original de proveedores internacionales: USD.
 - Horizonte de evaluación del costo total: 36 meses.
@@ -53,11 +53,13 @@ Estos parámetros corresponden a una referencia técnica preliminar. La variante
 
 ### 5.1 Alternativas
 
-| Código | Proveedor | Servicio | Fuente | Fecha de consulta | Estado |
-|---|---|---|---|---|---|
-| I1 | DigitalOcean | Droplet / infraestructura cloud | Pendiente de registrar | Pendiente | Por verificar |
-| I2 | Amazon Web Services (AWS) | Lightsail / infraestructura cloud | Pendiente de registrar | Pendiente | Por verificar |
-| I3 | Vultr | Cloud Compute | Pendiente de registrar | Pendiente | Por verificar |
+| Código | Proveedor | Servicio / configuración comparada | Fuente oficial | Fecha de consulta |
+|---|---|---|---|---|
+| I1 | DigitalOcean | Basic Droplet, 4 vCPU, 8 GiB RAM, 160 GiB SSD | https://www.digitalocean.com/pricing/droplets | 2026-12-02 |
+| I2 | AWS Lightsail | Compute Optimized, 4 vCPU, 8 GB RAM, 320 GB SSD | https://aws.amazon.com/es/lightsail/pricing/ | 2026-12-02 |
+| I3 | Vultr | Optimized Cloud Compute, 4 vCPU, 8 GB RAM, 150 GB SSD | https://www.vultr.com/pricing/ | 2026-12-02 |
+
+Se requieren dos instancias independientes por arquitectura: una para aplicación y otra para base de datos. Los precios son referencias publicadas y no cotizaciones formales. La clase de CPU no es idéntica: DigitalOcean Basic usa CPU compartida; AWS Compute Optimized y Vultr CPU Optimized usan perfiles dedicados. Se debe validar con pruebas de carga antes de contratar.
 
 ### 5.2 Normalización técnica
 
@@ -78,10 +80,10 @@ Cuando no exista una configuración idéntica, se documentará la diferencia y s
 
 | Criterio | Peso | Justificación |
 |---|---:|---|
-| Costo total de propiedad | 25% | Evalúa el costo durante 36 meses y permite comparar alternativas económicas. |
+| Costo total de propiedad | 35% | Evalúa el costo durante 36 meses y permite comparar alternativas económicas. |
 | Adecuación técnica | 20% | Evalúa CPU, RAM, almacenamiento y recursos requeridos. |
-| Escalabilidad | 15% | Evalúa la posibilidad de ampliar recursos ante el crecimiento. |
-| Seguridad y controles | 15% | Evalúa controles de acceso, red, protección y opciones de seguridad. |
+| Escalabilidad | 10% | Evalúa la posibilidad de ampliar recursos ante el crecimiento. |
+| Seguridad y controles | 10% | Evalúa controles de acceso, red, protección y opciones de seguridad. |
 | Disponibilidad y continuidad | 15% | Evalúa opciones de disponibilidad, recuperación y continuidad del servicio. |
 | Soporte y operación | 10% | Evalúa soporte, documentación y facilidad de administración. |
 | **Total** | **100%** | |
@@ -90,97 +92,63 @@ Cuando no exista una configuración idéntica, se documentará la diferencia y s
 
 | Criterio | Peso | I1 DigitalOcean | I2 AWS Lightsail | I3 Vultr |
 |---|---:|---:|---:|---:|
-| Costo total de propiedad | 25% | Pendiente | Pendiente | Pendiente |
-| Adecuación técnica | 20% | Pendiente | Pendiente | Pendiente |
-| Escalabilidad | 15% | Pendiente | Pendiente | Pendiente |
-| Seguridad y controles | 15% | Pendiente | Pendiente | Pendiente |
-| Disponibilidad y continuidad | 15% | Pendiente | Pendiente | Pendiente |
-| Soporte y operación | 10% | Pendiente | Pendiente | Pendiente |
-| **Resultado ponderado** | **100%** | **Pendiente** | **Pendiente** | **Pendiente** |
+| Costo total de propiedad | 35% | 5 | 3 | 3 |
+| Adecuación técnica | 20% | 4 | 5 | 5 |
+| Escalabilidad | 10% | 4 | 5 | 4 |
+| Seguridad y controles | 10% | 4 | 5 | 4 |
+| Disponibilidad y continuidad | 15% | 4 | 4 | 4 |
+| Soporte y operación | 10% | 3 | 4 | 3 |
+| **Resultado ponderado** | **100%** | **85/100** | **81/100** | **75/100** |
 
-Escala de evaluación propuesta: 1 a 5.
-
-- 1: Muy deficiente.
-- 2: Deficiente.
-- 3: Adecuado.
-- 4: Bueno.
-- 5: Muy bueno.
-
-El resultado se calculará utilizando la fórmula:
-
-Puntuación ponderada = suma de (puntuación del criterio × peso del criterio).
-
-La puntuación se normalizará a una escala de 100 puntos.
-
-La puntuación deberá sustentarse en evidencia verificable.
+Escala 1 a 5. Fórmula: suma de (puntuación × peso) y normalización a 100. La puntuación es una evaluación preliminar del equipo, no una prueba de desempeño ni un SLA. DigitalOcean Basic utiliza CPU compartida; AWS Compute Optimized y Vultr CPU Optimized tienen perfiles de CPU dedicados. La prueba de carga debe validar que la opción de menor costo cumple el rendimiento requerido. DigitalOcean obtiene el mayor resultado por la combinación de costo y adecuación de la configuración de 4 vCPU, 8 GiB y 160 GiB.
 
 ### 5.5 Evidencia comercial
 
-| Proveedor | Configuración evaluada | Precio original | Periodicidad | Enlace | Fecha | Observaciones |
-|---|---|---:|---|---|---|---|
-| DigitalOcean | Pendiente | Pendiente | Pendiente | Pendiente | Pendiente | Pendiente |
-| AWS Lightsail | Pendiente | Pendiente | Pendiente | Pendiente | Pendiente | Pendiente |
-| Vultr | Pendiente | Pendiente | Pendiente | Pendiente | Pendiente | Pendiente |
+| Proveedor | Configuración por instancia | Precio USD/mes | Cantidad | Total USD/mes | Fuente | Fecha |
+|---|---|---:|---:|---:|---|---|
+| DigitalOcean | 4 vCPU / 8 GiB / 160 GiB | 48 | 2 | 96 | https://www.digitalocean.com/pricing/droplets | 2026-12-02 |
+| AWS Lightsail | 4 vCPU / 8 GB / 320 GB | 84 | 2 | 168 | https://aws.amazon.com/es/lightsail/pricing/ | 2026-12-02 |
+| Vultr | 4 vCPU / 8 GB / 150 GB | 90 | 2 | 180 | https://www.vultr.com/pricing/ | 2026-12-02 |
+
+Precios publicados consultados en páginas oficiales. No incluyen impuestos ni servicios adicionales no descritos.
 
 ### 5.6 TCO a 36 meses
 
-El cálculo deberá contemplar, según corresponda:
+Fórmula: costo mensual por instancia × 2 instancias × 36 meses. Conversión a COP: TRM de referencia de la guía, COP 4.000/USD.
 
-- Infraestructura base.
-- Almacenamiento.
-- Tráfico adicional.
-- IP y servicios adicionales.
-- Copias de seguridad.
-- Monitoreo.
-- Soporte.
-- Costos de migración o implementación.
-- Otros cargos aplicables.
+| Concepto | DigitalOcean recomendado | AWS Lightsail | Vultr |
+|---|---:|---:|---:|
+| Precio por instancia/mes | USD 48 | USD 84 | USD 90 |
+| Cantidad de instancias | 2 | 2 | 2 |
+| Costo mensual total | USD 96 | USD 168 | USD 180 |
+| Costo mensual total COP | $384.000 | $672.000 | $720.000 |
+| TCO 36 meses USD | USD 3.456 | USD 6.048 | USD 6.480 |
+| **TCO 36 meses COP** | **$13.824.000** | **$24.192.000** | **$25.920.000** |
+| Costos iniciales | $0 supuesto | $0 supuesto | $0 supuesto |
 
-| Concepto | Alternativa recomendada | Mejor alternativa descartada |
-|---|---:|---:|
-| Identificación del proveedor | Pendiente | Pendiente |
-| Costo mensual base | Pendiente | Pendiente |
-| Servicios adicionales mensuales | Pendiente | Pendiente |
-| Costos iniciales | Pendiente | Pendiente |
-| Costo mensual estimado total | Pendiente | Pendiente |
-| Costo inicial total | Pendiente | Pendiente |
-| TCO 36 meses | Pendiente | Pendiente |
-| Fuente y fecha | Pendiente | Pendiente |
-
-Fórmula de referencia:
-
-TCO 36 meses = costos iniciales + (costos recurrentes mensuales × 36) + costos adicionales del periodo.
-
-Los valores y componentes deberán ajustarse a la facturación real de cada proveedor.
+La comparación no incluye migración, impuestos, servicios administrados ni costos de tráfico excedente. La configuración y región deberán confirmarse al cotizar.
 
 ### 5.7 Recomendación de infraestructura cloud
 
-Pendiente de completar después de consultar las fuentes comerciales y calcular las puntuaciones.
+Se recomienda mantener DigitalOcean como candidato de referencia para los dos nodos porque la configuración publicada de 4 vCPU, 8 GiB RAM y 160 GiB SSD coincide con los requisitos de A2. AWS Lightsail y Vultr permanecen como alternativas comparables, pero sus configuraciones tienen mayor costo en el dimensionamiento utilizado.
 
-La recomendación deberá explicar:
-
-- Alternativa seleccionada.
-- Justificación técnica.
-- Justificación económica.
-- Resultado de la matriz ponderada.
-- TCO a 36 meses.
-- Ventajas.
-- Limitaciones.
-- Razones por las cuales se descarta la mejor alternativa restante.
+La selección final requiere verificar región, disponibilidad, soporte, transferencia, seguridad, precio y cotización formal. No se ha contratado ni desplegado infraestructura.
 
 ## 6. Categoría 2 - Almacenamiento externo para respaldos
 
 ### 6.1 Alternativas
 
-| Código | Proveedor | Servicio | Fuente | Fecha de consulta | Estado |
-|---|---|---|---|---|---|
-| A1 | Backblaze | B2 Cloud Storage | Pendiente de registrar | Pendiente | Por verificar |
-| A2 | Wasabi | Object Storage | Pendiente de registrar | Pendiente | Por verificar |
-| A3 | Cloudflare | R2 Object Storage | Pendiente de registrar | Pendiente | Por verificar |
+| Código | Proveedor | Servicio | Fuente oficial | Fecha de consulta |
+|---|---|---|---|---|
+| A1 | Backblaze | B2 Cloud Storage | https://www.backblaze.com/cloud-storage/pricing | 2026-12-02 |
+| A2 | Wasabi | Hot Cloud Storage Pay-Go | https://wasabi.com/es/pricing y https://wasabi.com/es/pricing/faq | 2026-12-02 |
+| A3 | Cloudflare | R2 Object Storage Standard | https://developers.cloudflare.com/r2/pricing/ | 2026-12-02 |
+
+Para el dimensionamiento comparativo se utilizan 3.000 GB de capacidad conservadora (30 copias completas × 100 GB). La política final puede utilizar copias incrementales/deduplicadas y deberá medirse.
 
 ### 6.2 Necesidad de almacenamiento
 
-El servicio deberá permitir mantener respaldos separados del servidor principal de SIGMAVITAL.
+El servicio deberá permitir mantener respaldos separados de los dos servidores principales de SIGMAVITAL. Para normalizar el costo se utiliza una capacidad conservadora de 3.000 GB, equivalente a 30 copias completas de una base de datos de referencia de 100 GB. Si se implementan copias incrementales o deduplicación, el consumo real podrá ser menor y deberá medirse.
 
 La estimación de almacenamiento deberá considerar:
 
@@ -213,49 +181,45 @@ La capacidad requerida se calculará y justificará antes de la evaluación econ
 
 | Criterio | Peso | A1 Backblaze B2 | A2 Wasabi | A3 Cloudflare R2 |
 |---|---:|---:|---:|---:|
-| Costo total de propiedad | 25% | Pendiente | Pendiente | Pendiente |
-| Adecuación técnica | 20% | Pendiente | Pendiente | Pendiente |
-| Escalabilidad | 15% | Pendiente | Pendiente | Pendiente |
-| Seguridad y controles | 15% | Pendiente | Pendiente | Pendiente |
-| Disponibilidad y continuidad | 15% | Pendiente | Pendiente | Pendiente |
-| Soporte y operación | 10% | Pendiente | Pendiente | Pendiente |
-| **Resultado ponderado** | **100%** | **Pendiente** | **Pendiente** | **Pendiente** |
+| Costo total de propiedad | 25% | 5 | 4 | 3 |
+| Adecuación técnica | 20% | 4 | 4 | 4 |
+| Escalabilidad | 15% | 4 | 4 | 5 |
+| Seguridad y controles | 15% | 4 | 4 | 5 |
+| Disponibilidad y continuidad | 15% | 4 | 4 | 5 |
+| Soporte y operación | 10% | 3 | 4 | 3 |
+| **Resultado ponderado** | **100%** | **83/100** | **80/100** | **82/100** |
+
+La matriz se recalcula con la misma escala y pesos. Las puntuaciones son una valoración documental del equipo; deben confirmarse mediante pruebas de integración, restauración, región y soporte.
 
 ### 6.5 Evidencia comercial
 
-| Proveedor | Capacidad evaluada | Precio original | Periodicidad | Enlace | Fecha | Observaciones |
-|---|---|---:|---|---|---|---|
-| Backblaze B2 | Pendiente | Pendiente | Pendiente | Pendiente | Pendiente | Pendiente |
-| Wasabi | Pendiente | Pendiente | Pendiente | Pendiente | Pendiente | Pendiente |
-| Cloudflare R2 | Pendiente | Pendiente | Pendiente | Pendiente | Pendiente | Pendiente |
+| Proveedor | Precio publicado | Capacidad comparada | Fuente | Fecha |
+|---|---:|---:|---|---|
+| Backblaze B2 | USD 6,95/TB-mes | 3 TB | https://www.backblaze.com/cloud-storage/pricing | 2026-12-02 |
+| Wasabi Pay as You Go | USD 7,99/TB-mes | 3 TB; mínimo 1 TB | https://wasabi.com/es/pricing | 2026-12-02 |
+| Cloudflare R2 Standard | USD 0,015/GB-mes | 3.000 GB | https://developers.cloudflare.com/r2/pricing/ | 2026-12-02 |
+
+Se agregan USD 17,50/mes como provisión uniforme de operaciones, verificación y recuperación (supuesto interno, no tarifa publicada).
 
 ### 6.6 TCO a 36 meses
 
-| Concepto | Alternativa recomendada | Mejor alternativa descartada |
-|---|---:|---:|
-| Identificación del proveedor | Pendiente | Pendiente |
-| Capacidad de almacenamiento | Pendiente | Pendiente |
-| Costo mensual de almacenamiento | Pendiente | Pendiente |
-| Operaciones | Pendiente | Pendiente |
-| Transferencia / recuperación | Pendiente | Pendiente |
-| Costos iniciales | Pendiente | Pendiente |
-| TCO 36 meses | Pendiente | Pendiente |
-| Fuente y fecha | Pendiente | Pendiente |
+Fórmula: (precio de almacenamiento mensual para 3 TB + USD 17,50 de provisión operativa) × 36. Conversión a COP con TRM 4.000/USD.
+
+| Concepto | Backblaze B2 | Wasabi | Cloudflare R2 |
+|---|---:|---:|---:|
+| Almacenamiento 3 TB USD/mes | 20,85 | 23,97 | 45,00 |
+| Provisión operativa USD/mes | 17,50 | 17,50 | 17,50 |
+| Total mensual USD | 38,35 | 41,47 | 62,50 |
+| TCO 36 meses USD | 1.380,60 | 1.492,92 | 2.250,00 |
+| **TCO 36 meses COP** | **$5.522.400** | **$5.971.680** | **$9.000.000** |
+
+La provisión operativa de COP 70.000/mes no es precio publicado. Cloudflare R2 es el candidato presupuestado en A6/B2; Backblaze B2 ofrece la alternativa de menor costo y deberá considerarse si el criterio principal es ahorro.
 
 ### 6.7 Recomendación de almacenamiento
 
-Pendiente de completar después de consultar las fuentes comerciales y calcular las puntuaciones.
+Cloudflare R2 se mantiene como candidato presupuestado en A6/B2 por la compatibilidad de API y la estructura de costos de salida publicada; no es la alternativa de menor TCO en el modelo. Backblaze B2 presenta el menor costo modelado y queda como alternativa preferente si la prueba de integración, recuperación y operación resulta satisfactoria. Wasabi queda como alternativa adicional con mínimo de facturación de 1 TB y política de duración mínima de almacenamiento.
 
-La recomendación deberá explicar:
-
-- Alternativa seleccionada.
-- Justificación técnica.
-- Justificación económica.
-- Resultado de la matriz ponderada.
-- TCO a 36 meses.
-- Ventajas.
-- Limitaciones.
-- Razones por las cuales se descarta la mejor alternativa restante.
+La selección definitiva debe basarse en pruebas de respaldo y restauración, compatibilidad, costos de operaciones, región, seguridad y cotización formal.
 
 ## 7. Conversión de moneda
 
@@ -290,27 +254,15 @@ No se utilizará una conversión sin registrar el supuesto.
 
 ### 9.1 Infraestructura cloud
 
-La evaluación ponderada posiciona a AWS Lightsail con 90/100, DigitalOcean con 82/100 y Vultr con 70/100. AWS Lightsail presenta la mejor puntuación económica y ponderada en las configuraciones consultadas; sin embargo, el paquete evaluado dispone de 2 vCPU, mientras que la referencia técnica de SIGMAVITAL contempla 4 vCPU y 8 GiB de RAM.
-
-Por correspondencia con la referencia técnica, DigitalOcean se considera la alternativa preliminar recomendada para continuar la planificación, dado que la configuración consultada contempla 4 vCPU, 8 GiB de RAM y 160 GiB SSD. Esta recomendación no significa que sea la alternativa de menor precio ni que se haya contratado o validado en producción.
-
-AWS Lightsail permanece como alternativa competitiva y deberá reevaluarse con una configuración que satisfaga la capacidad de procesamiento de referencia. Vultr se conserva como alternativa comparativa, aunque su configuración consultada ofrece 75 GB SSD, inferior a la capacidad de almacenamiento de referencia.
+La comparación actualizada requiere dos instancias separadas. DigitalOcean obtiene 85/100, AWS Lightsail 81/100 y Vultr 75/100. DigitalOcean se recomienda como candidato por su configuración de 4 vCPU, 8 GiB RAM y 160 GiB SSD por instancia, con TCO de COP 13.824.000 para dos nodos durante 36 meses. La selección es preliminar y no constituye contratación.
 
 ### 9.2 Almacenamiento externo de respaldos
 
-Cloudflare R2 obtuvo 89/100, Backblaze B2 83/100 y Wasabi 70/100. La matriz ponderada favorece preliminarmente a Cloudflare R2 por su combinación de costo modelado, escalabilidad, seguridad y condiciones de transferencia.
-
-Backblaze B2 se conserva como alternativa con ventaja de costo en el modelo ilustrativo de 100 GB. Wasabi presenta un costo modelado mayor debido al mínimo facturable de 1 TB y a sus condiciones de permanencia del almacenamiento.
-
-La elección definitiva deberá verificarse mediante pruebas de respaldo, recuperación, compatibilidad, consumo real, operaciones y políticas de retención.
+La matriz actualizada pondera Backblaze B2 con 83/100, Wasabi con 80/100 y Cloudflare R2 con 82/100. Backblaze presenta el menor TCO estimado para 3 TB y 36 meses (COP 5.522.400, incluyendo la provisión operativa uniforme). Cloudflare R2 es el candidato actualmente presupuestado en A6/B2 (COP 9.000.000 a 36 meses) por la decisión de integración propuesta, pero debe compararse con Backblaze antes de contratar.
 
 ### 9.3 Decisión preliminar
 
-Se recomienda continuar el análisis de SIGMAVITAL tomando DigitalOcean como infraestructura cloud de referencia y Cloudflare R2 como alternativa de almacenamiento externo para respaldos. Las dos decisiones son preliminares y deberán consolidarse en el presupuesto, la propuesta técnica y la evaluación de riesgos.
-
-Los precios consultados son referencias públicas, no cotizaciones comerciales formales. Los costos definitivos dependerán de la región, impuestos, consumo, almacenamiento real, operaciones, transferencia, configuración y servicios adicionales.
-
-La selección final queda condicionada a la validación de requisitos, presupuesto, continuidad, seguridad y pruebas técnicas.
+Se mantiene DigitalOcean como candidato de infraestructura y Cloudflare R2 como candidato presupuestado para respaldos, con Backblaze B2 como alternativa de menor costo. Las dos selecciones están sujetas a pruebas, revisión de costos y cotización formal. Los valores de la Variante B continúan siendo un supuesto de planificación pendiente de confirmación del instructor.
 
 ## 10. Fuentes
 
@@ -320,65 +272,49 @@ Las fuentes comerciales, técnicas y de precios deberán registrarse individualm
 
 | Versión | Fecha | Descripción | Responsable |
 |---|---|---|---|
-| 0.1 | 2026-12-01 | Creación de estructura y metodología del comparativo | Equipo SIGMAVITAL |
+| 0.1 | 2026-12-02 | Creación de estructura y metodología del comparativo | Equipo SIGMAVITAL |
 
 ---
 
 **Nota de integridad:** Este documento no constituye una cotización formal ni garantiza la disponibilidad, precio, capacidad o prestación de los servicios. Los datos comerciales deberán verificarse directamente con los proveedores antes de formalizar el presupuesto y la propuesta.
 
-## 12. Evidencia comercial preliminar - Consulta del 1 de diciembre de 2026
+## 12. Evidencia comercial preliminar - Consulta del 2 de diciembre de 2026
 
 ### 12.1 Infraestructura cloud
 
-La consulta de las páginas comerciales oficiales permitió identificar las siguientes configuraciones y precios publicados. Los valores corresponden a referencias comerciales consultadas el 1 de diciembre de 2026 y no a cotizaciones formales.
+| Código | Proveedor | Configuración por instancia | Precio USD/mes | Cantidad | Evidencia oficial | Fecha |
+|---|---|---|---:|---:|---|---|
+| I1 | DigitalOcean | 4 vCPU, 8 GiB RAM, 160 GiB SSD | 48 | 2 | https://www.digitalocean.com/pricing/droplets | 2026-12-02 |
+| I2 | AWS Lightsail | 4 vCPU, 8 GB RAM, 320 GB SSD | 84 | 2 | https://aws.amazon.com/es/lightsail/pricing/ | 2026-12-02 |
+| I3 | Vultr | 4 vCPU, 8 GB RAM, 150 GB SSD | 90 | 2 | https://www.vultr.com/pricing/ | 2026-12-02 |
 
-| Código | Proveedor | Configuración publicada | Precio USD/mes | Evidencia oficial | Fecha |
-|---|---|---|---:|---|---|
-| I1 | DigitalOcean | Basic Droplet: 4 vCPU, 8 GiB RAM, 160 GiB SSD, 5.000 GiB transferencia | 48 | https://www.digitalocean.com/pricing/droplets | 2026-12-01 |
-| I2 | AWS Lightsail | Linux: 2 vCPU, 8 GB RAM, 160 GB SSD, 5 TB transferencia | 44 | https://aws.amazon.com/es/lightsail/pricing/ | 2026-12-01 |
-| I3 | Vultr | Cloud Compute: 4 vCPU, 8 GB RAM, 75 GB SSD, 6 TB transferencia | 80 | https://www.vultr.com/pricing/ | 2026-12-01 |
-
-#### Observaciones de normalización
-
-- DigitalOcean ofrece una referencia de 4 vCPU y 8 GiB de RAM con 160 GiB SSD por USD 48 mensuales.
-- AWS Lightsail ofrece una referencia de 8 GB RAM por USD 44 mensuales, pero la configuración consultada dispone de 2 vCPU, por lo que no es equivalente en CPU a la referencia de 4 vCPU.
-- Vultr presenta una configuración de 4 vCPU y 8 GB RAM por USD 80 mensuales, pero con 75 GB de SSD en la configuración consultada.
-- La comparación se considera preliminar porque las configuraciones no son idénticas.
-- Deben revisarse posibles costos adicionales de respaldos, IP, snapshots, servicios complementarios y tráfico.
-- No se declara que los valores sean cotizaciones contractuales ni que incluyan impuestos.
+Los valores se usan para dos instancias independientes (aplicación y base de datos). Los precios son públicos, no cotizaciones formales.
 
 ### 12.2 Almacenamiento externo
 
-| Código | Proveedor | Servicio | Precio publicado | Condiciones relevantes | Evidencia oficial | Fecha |
-|---|---|---|---|---|---|---|
-| A1 | Backblaze | B2 Cloud Storage | USD 6.95/TB/mes | Egreso gratuito hasta 3 veces el almacenamiento promedio mensual, sujeto a condiciones | https://www.backblaze.com/cloud-storage/pricing | 2026-12-01 |
-| A2 | Wasabi | Hot Cloud Storage Pay-Go | USD 7.99/TB/mes | Mínimo facturable de 1 TB y política de duración mínima de almacenamiento | https://wasabi.com/pricing/faq | 2026-12-01 |
-| A3 | Cloudflare | R2 Standard Storage | USD 0.015/GB-mes | Egreso gratuito; operaciones sujetas a tarifas y franquicias | https://developers.cloudflare.com/r2/pricing/ | 2026-12-01 |
+| Código | Proveedor | Servicio | Precio publicado | Fuente oficial | Fecha |
+|---|---|---|---:|---|---|
+| A1 | Backblaze | B2 Cloud Storage | USD 6,95/TB-mes | https://www.backblaze.com/cloud-storage/pricing | 2026-12-02 |
+| A2 | Wasabi | Pay as You Go | USD 7,99/TB-mes | https://wasabi.com/es/pricing | 2026-12-02 |
+| A3 | Cloudflare | R2 Standard | USD 0,015/GB-mes | https://developers.cloudflare.com/r2/pricing/ | 2026-12-02 |
 
-#### Observaciones de normalización
-
-- Backblaze B2 publica una tarifa de USD 6.95 por TB al mes y condiciones de egreso gratuito hasta 3 veces el almacenamiento promedio mensual.
-- Wasabi Pay-Go publica USD 7.99 por TB al mes. La facturación contempla un mínimo de almacenamiento activo de 1 TB y una política de duración mínima de 90 días.
-- Cloudflare R2 Standard publica USD 0.015 por GB-mes, con egreso gratuito. Cuenta con franquicias mensuales para almacenamiento y operaciones.
-- Los costos definitivos deberán considerar capacidad, operaciones, restauraciones, retención y crecimiento.
+Wasabi aplica mínimo de 1 TB y duración mínima de 90 días en el modelo Pay as You Go. Backblaze y Cloudflare publican condiciones de egreso que deben revisarse al modelar recuperaciones.
 
 ### 12.3 Modelo preliminar de almacenamiento para normalización
 
-Para facilitar la comparación económica inicial se propone un modelo ilustrativo de 100 GB de almacenamiento promedio mensual.
-
-Este valor es un supuesto de comparación, no un dimensionamiento definitivo ni una medición de SIGMAVITAL.
+Se utiliza un modelo conservador de 3.000 GB de almacenamiento externo: 30 copias consecutivas completas de una base de datos de referencia de 100 GB cada una. Si la solución implementa respaldos incrementales o deduplicación, el consumo real podrá ser inferior y deberá medirse.
 
 | Parámetro | Supuesto |
 |---|---|
-| Capacidad promedio almacenada | 100 GB |
+| Tamaño de base de datos de referencia | 100 GB |
+| Copias consecutivas | 30 |
+| Capacidad conservadora | 3.000 GB |
 | Horizonte | 36 meses |
-| Crecimiento | No incorporado en esta primera comparación |
-| Operaciones | Pendientes de estimación |
-| Recuperaciones | Pendientes de estimación |
-| Moneda | USD |
-| Impuestos | No incluidos |
+| Operaciones y recuperación | Provisión interna de COP 70.000/mes |
+| Crecimiento | No incorporado; revisar durante operación |
+| Moneda | USD y conversión a COP con TRM 4.000 |
+| Impuestos | No incluidos en comparación comercial |
 
-Los TCO deberán calcularse usando los precios publicados y las condiciones particulares de cada servicio, documentando las franquicias, mínimos facturables y cargos adicionales.
 
 ### 12.4 Limitaciones de la evidencia
 
@@ -395,82 +331,57 @@ Los TCO deberán calcularse usando los precios publicados y las condiciones part
 
 | Fuente | Tipo de evidencia | Fecha |
 |---|---|---|
-| DigitalOcean - Droplet Pricing | Precio publicado y configuración | 2026-12-01 |
-| AWS - Lightsail Pricing | Precio publicado y configuración | 2026-12-01 |
-| Vultr - Pricing | Precio publicado y configuración | 2026-12-01 |
-| Backblaze - B2 Pricing | Precio publicado y condiciones de almacenamiento | 2026-12-01 |
-| Wasabi - Pricing FAQ | Precio publicado, mínimo y condiciones | 2026-12-01 |
-| Cloudflare - R2 Pricing | Precio publicado, operaciones y egreso | 2026-12-01 |
+| DigitalOcean - Droplet Pricing | Precio publicado y configuración | 2026-12-02 |
+| AWS - Lightsail Pricing | Precio publicado y configuración | 2026-12-02 |
+| Vultr - Pricing | Precio publicado y configuración | 2026-12-02 |
+| Backblaze - B2 Pricing | Precio publicado y condiciones de almacenamiento | 2026-12-02 |
+| Wasabi - Pricing FAQ | Precio publicado, mínimo y condiciones | 2026-12-02 |
+| Cloudflare - R2 Pricing | Precio publicado, operaciones y egreso | 2026-12-02 |
 
 
 ## 13. Comparación económica preliminar - TCO a 36 meses
 
 ### 13.1 Infraestructura cloud
 
-Se utiliza el costo mensual publicado como referencia y se multiplica por 36 meses. Este cálculo no incluye servicios adicionales ni impuestos.
+Se requieren dos instancias, una para aplicación y otra para base de datos. Se normaliza cada nodo a 4 vCPU y 8 GB RAM; se utiliza la configuración publicada disponible más cercana o superior en almacenamiento.
 
-| Proveedor | Costo mensual USD | Fórmula | TCO 36 meses USD |
-|---|---:|---|---:|
-| DigitalOcean | 48.00 | 48 × 36 | 1,728.00 |
-| AWS Lightsail | 44.00 | 44 × 36 | 1,584.00 |
-| Vultr | 80.00 | 80 × 36 | 2,880.00 |
+| Proveedor | Precio por instancia/mes USD | Cantidad | Costo mensual USD | TCO 36 meses USD | TCO 36 meses COP |
+|---|---:|---:|---:|---:|---:|
+| DigitalOcean | 48 | 2 | 96 | 3.456 | 13.824.000 |
+| AWS Lightsail | 84 | 2 | 168 | 6.048 | 24.192.000 |
+| Vultr | 90 | 2 | 180 | 6.480 | 25.920.000 |
 
-#### Resultado económico preliminar
-
-AWS Lightsail presenta el menor costo publicado para las tres referencias consultadas, con USD 1,584 durante 36 meses.
-
-Sin embargo, su configuración de 2 vCPU no alcanza la referencia de 4 vCPU planteada inicialmente para SIGMAVITAL. Por lo tanto, su ventaja económica no implica equivalencia técnica.
-
-DigitalOcean presenta una configuración de 4 vCPU, 8 GiB RAM y 160 GiB SSD por USD 48 mensuales, lo cual coincide con la referencia inicial de recursos y representa USD 1,728 durante 36 meses.
-
-Vultr presenta una configuración de 4 vCPU y 8 GB RAM, pero con 75 GB SSD, por USD 80 mensuales, equivalente a USD 2,880 en 36 meses.
+TRM de referencia: COP 4.000/USD. No incluye impuestos ni servicios adicionales. Fuentes oficiales y fechas: DigitalOcean https://www.digitalocean.com/pricing/droplets; AWS https://aws.amazon.com/es/lightsail/pricing/; Vultr https://www.vultr.com/pricing/ (consulta 2026-12-02).
 
 ### 13.2 Almacenamiento de respaldos
 
-Modelo ilustrativo de 100 GB promedio almacenados durante 36 meses.
+Modelo conservador de 3 TB (30 copias completas × 100 GB). Se agrega una provisión uniforme de USD 17,50/mes (COP 70.000) para operaciones, verificación y recuperación.
 
-| Proveedor | Precio de referencia | Modelo aplicado | USD/mes estimado | TCO 36 meses USD |
-|---|---|---|---:|---:|
-| Backblaze B2 | USD 6.95/TB | 100 GB × 6.95/1,000 | 0.695 | 25.02 |
-| Wasabi | USD 7.99/TB | Mínimo facturable de 1 TB | 7.99 | 287.64 |
-| Cloudflare R2 | USD 0.015/GB | 100 GB × 0.015 | 1.50 | 54.00 |
+| Proveedor | Tarifa USD/TB-mes | Almacenamiento 3 TB USD/mes | Provisión operativa USD/mes | Total mensual USD |
+|---|---:|---:|---:|---:|
+| Backblaze B2 | 6,95 | 20,85 | 17,50 | 38,35 |
+| Wasabi | 7,99 | 23,97 | 17,50 | 41,47 |
+| Cloudflare R2 | 15,00/TB equivalente | 45,00 | 17,50 | 62,50 |
 
-#### Supuestos y limitaciones del modelo
-
-- Se utiliza 1 TB = 1,000 GB para el cálculo ilustrativo de Backblaze B2.
-- Backblaze B2: el cálculo no descontó la franquicia gratuita de almacenamiento que pudiera aplicar; por ello se presenta como una estimación conservadora basada en la tarifa proporcional.
-- Wasabi: se aplica el mínimo de 1 TB facturable durante el periodo.
-- Cloudflare R2: el cálculo usa 100 GB × USD 0.015/GB. No se descuentan las franquicias gratuitas de almacenamiento ni se incluyen operaciones.
-- No se incluyen costos de crecimiento, operaciones extraordinarias, recuperación masiva, impuestos ni otros cargos.
-- Los resultados no constituyen cotización formal.
+La tarifa de Cloudflare R2 es USD 0,015/GB-mes. Wasabi aplica mínimo de 1 TB y duración mínima de almacenamiento de 90 días en Pay as You Go. Backblaze ofrece egreso gratuito hasta 3× el almacenamiento promedio, sujeto a condiciones. Fuentes: https://www.backblaze.com/cloud-storage/pricing; https://wasabi.com/es/pricing/faq; https://developers.cloudflare.com/r2/pricing/ (consulta 2026-12-02).
 
 ### 13.3 Comparación de TCO de las alternativas
 
-#### Infraestructura cloud
+| Categoría | Alternativa | TCO 36 meses USD | TCO 36 meses COP |
+|---|---|---:|---:|
+| Infraestructura (2 nodos) | DigitalOcean | 3.456,00 | 13.824.000 |
+| Infraestructura (2 nodos) | AWS Lightsail | 6.048,00 | 24.192.000 |
+| Infraestructura (2 nodos) | Vultr | 6.480,00 | 25.920.000 |
+| Respaldos (3 TB + provisión operativa) | Backblaze B2 | 1.380,60 | 5.522.400 |
+| Respaldos (3 TB + provisión operativa) | Wasabi | 1.492,92 | 5.971.680 |
+| Respaldos (3 TB + provisión operativa) | Cloudflare R2 | 2.250,00 | 9.000.000 |
 
-| Alternativa | TCO 36 meses USD | TCO 36 meses COP | Observación |
-|---|---:|---:|---|
-| DigitalOcean | 1,728.00 | Pendiente de TRM | Configuración de referencia 4 vCPU, 8 GiB RAM y 160 GiB SSD |
-| AWS Lightsail | 1,584.00 | Pendiente de TRM | Menor precio, pero 2 vCPU |
-| Vultr | 2,880.00 | Pendiente de TRM | 4 vCPU, 8 GB RAM, 75 GB SSD |
 
-#### Almacenamiento
-
-| Alternativa | TCO 36 meses USD | TCO 36 meses COP | Observación |
-|---|---:|---:|---|
-| Backblaze B2 | 25.02 | Pendiente de TRM | Modelo proporcional de 100 GB |
-| Wasabi | 287.64 | Pendiente de TRM | Mínimo facturable de 1 TB |
-| Cloudflare R2 | 54.00 | Pendiente de TRM | Modelo de 100 GB, operaciones excluidas |
 
 ### 13.4 Recomendación económica preliminar
 
-**Infraestructura cloud:** DigitalOcean se identifica como la alternativa preliminar más equilibrada entre costo y adecuación a la referencia técnica de 4 vCPU, 8 GiB RAM y 160 GiB SSD. AWS Lightsail tiene menor precio, pero su paquete consultado dispone de 2 vCPU. Vultr presenta un precio superior y menor capacidad de SSD en la configuración comparada.
+DigitalOcean se mantiene como candidato cloud de menor costo entre las configuraciones comparadas que cumplen la referencia de dos nodos de 4 vCPU/8 GB. Backblaze B2 tiene el menor TCO para respaldos. Cloudflare R2 permanece en el presupuesto B2 como candidato por la integración propuesta y las condiciones de egreso, pero su costo modelado es superior. La decisión debe validarse con pruebas de recuperación y cotización formal.
 
-Esta recomendación es provisional y deberá confirmarse mediante la matriz ponderada y la validación de región, disponibilidad, seguridad, soporte y costos adicionales.
-
-**Almacenamiento:** Backblaze B2 presenta el menor costo estimado para el modelo ilustrativo de 100 GB. Cloudflare R2 se ubica en segundo lugar en este cálculo, mientras que Wasabi resulta más costoso por el mínimo facturable de 1 TB.
-
-La recomendación definitiva deberá considerar la estrategia de recuperación, el volumen real, la retención, la frecuencia de restauración, las operaciones y las condiciones de los proveedores.
 
 
 ## 14. Matriz de evaluación ponderada
@@ -499,115 +410,74 @@ Las puntuaciones son una evaluación preliminar del equipo y no equivalen a cert
 
 | Criterio | Peso | DigitalOcean | AWS Lightsail | Vultr |
 |---|---:|---:|---:|---:|
-| Costo total de referencia | 25% | 4 | 5 | 2 |
-| Adecuación técnica | 20% | 5 | 3 | 4 |
-| Escalabilidad | 15% | 4 | 5 | 4 |
-| Seguridad y servicios disponibles | 15% | 4 | 5 | 4 |
-| Continuidad y disponibilidad de servicios | 15% | 4 | 5 | 4 |
-| Soporte y facilidad operativa | 10% | 3 | 4 | 3 |
-| **Total de pesos** | **100%** | | | |
+| Costo total de propiedad | 35% | 5 | 3 | 3 |
+| Adecuación técnica | 20% | 4 | 5 | 5 |
+| Escalabilidad | 10% | 4 | 5 | 4 |
+| Seguridad y controles | 10% | 4 | 5 | 4 |
+| Continuidad y disponibilidad | 15% | 4 | 4 | 4 |
+| Soporte y operación | 10% | 3 | 4 | 3 |
+| **Resultado ponderado** | **100%** | **85/100** | **81/100** | **75/100** |
 
-#### Justificación de puntuaciones
-
-**DigitalOcean**
-
-- Costo: 4. Se considera competitivo por la configuración consultada de 4 vCPU, 8 GiB y 160 GiB SSD a USD 48.
-- Adecuación técnica: 5. La configuración consultada coincide con la referencia preliminar de 4 vCPU, 8 GiB de RAM y 160 GiB SSD.
-- Escalabilidad: 4. Cuenta con alternativas de infraestructura que permiten ampliar recursos, sujeto a validación de la configuración.
-- Seguridad: 4. Dispone de servicios y controles de infraestructura, pero la configuración específica de SIGMAVITAL debe implementarse y verificarse.
-- Continuidad: 4. La continuidad depende de la arquitectura, redundancia, backups y configuración que se contraten e implementen.
-- Soporte: 3. La modalidad de soporte contratada debe verificarse antes de la selección definitiva.
-
-**AWS Lightsail**
-
-- Costo: 5. La configuración de 8 GB consultada presenta USD 44 mensuales, el menor valor entre las tres alternativas.
-- Adecuación técnica: 3. Aunque dispone de 8 GB y 160 GB SSD, presenta 2 vCPU, por lo que no coincide con la referencia de 4 vCPU.
-- Escalabilidad: 5. Cuenta con diferentes paquetes y opciones de crecimiento.
-- Seguridad: 5. Dispone de controles y servicios de seguridad propios del ecosistema AWS, cuya configuración debe verificarse.
-- Continuidad: 5. Ofrece servicios de infraestructura y opciones que pueden apoyar continuidad, sujetos a arquitectura y contratación.
-- Soporte: 4. Las opciones de soporte dependen del plan y servicios contratados.
-
-**Vultr**
-
-- Costo: 2. La configuración consultada de 4 vCPU y 8 GB RAM presenta USD 80 mensuales.
-- Adecuación técnica: 4. Coincide en CPU y memoria con la referencia, pero la configuración consultada dispone de 75 GB SSD.
-- Escalabilidad: 4. Cuenta con alternativas de ampliación de recursos.
-- Seguridad: 4. La seguridad dependerá de la configuración, servicios y controles implementados.
-- Continuidad: 4. Depende de la arquitectura, respaldo y configuración de los servicios.
-- Soporte: 3. Se requiere verificar la modalidad y alcance del soporte.
-
-#### Resultado ponderado de infraestructura
-
-| Proveedor | Resultado sobre 5 | Resultado sobre 100 |
-|---|---:|---:|
-| DigitalOcean | 4.10 | 82 |
-| AWS Lightsail | 4.50 | 90 |
-| Vultr | 3.50 | 70 |
-
-**Interpretación:** AWS Lightsail obtiene el mayor resultado ponderado en la matriz preliminar. No obstante, la configuración de USD 44 presenta 2 vCPU y no cumple la referencia de 4 vCPU planteada para SIGMAVITAL.
-
-Por lo tanto, el resultado ponderado no debe interpretarse como una selección automática. DigitalOcean se mantiene como candidato de mayor correspondencia con la configuración de referencia inicial, mientras que AWS Lightsail debe evaluarse con una configuración que permita alcanzar los recursos requeridos.
+DigitalOcean obtiene 85/100 por su configuración de 4 vCPU, 8 GiB y 160 GiB SSD a USD 48 por instancia. AWS Lightsail y Vultr se comparan con configuraciones de 4 vCPU/8 GB, con precio mensual superior. Los puntajes son valoración documental, no pruebas técnicas ni SLA.
 
 ### 14.3 Matriz de almacenamiento externo
 
 | Criterio | Peso | Backblaze B2 | Wasabi | Cloudflare R2 |
 |---|---:|---:|---:|---:|
-| Costo total de referencia | 25% | 5 | 2 | 4 |
+| Costo total de propiedad | 25% | 5 | 4 | 3 |
 | Adecuación técnica | 20% | 4 | 4 | 4 |
 | Escalabilidad | 15% | 4 | 4 | 5 |
-| Seguridad y controles disponibles | 15% | 4 | 4 | 5 |
+| Seguridad y controles | 15% | 4 | 4 | 5 |
 | Continuidad y recuperación | 15% | 4 | 4 | 5 |
-| Soporte y facilidad operativa | 10% | 3 | 4 | 4 |
-| **Total de pesos** | **100%** | | | |
+| Soporte y operación | 10% | 3 | 4 | 3 |
+| **Resultado ponderado** | **100%** | **83/100** | **80/100** | **82/100** |
 
-#### Justificación de puntuaciones
-
-**Backblaze B2**
-
-- Costo: 5. El modelo proporcional de 100 GB presenta un costo preliminar bajo.
-- Adecuación técnica: 4. Se considera candidato para almacenamiento externo de respaldos, sujeto a pruebas de restauración.
-- Escalabilidad: 4. Permite ampliar el almacenamiento sujeto a condiciones del servicio.
-- Seguridad: 4. Deben configurarse controles de acceso, credenciales y protección de respaldos.
-- Continuidad: 4. La recuperación debe verificarse mediante pruebas reales.
-- Soporte: 3. El alcance de soporte debe verificarse según el plan.
-
-**Wasabi**
-
-- Costo: 2. El modelo de comparación se ve afectado por el mínimo facturable de 1 TB.
-- Adecuación técnica: 4. Se considera una alternativa para almacenamiento externo, sujeto a validación de integración.
-- Escalabilidad: 4. Permite ampliar el almacenamiento.
-- Seguridad: 4. Deben verificarse los controles aplicables y la configuración.
-- Continuidad: 4. Requiere pruebas de recuperación y verificación de condiciones del servicio.
-- Soporte: 4. Su alcance debe confirmarse según el servicio contratado.
-
-**Cloudflare R2**
-
-- Costo: 4. El cálculo ilustrativo de 100 GB presenta USD 1.50 mensuales antes de operaciones y condiciones adicionales.
-- Adecuación técnica: 4. Se considera candidato para almacenamiento externo, sujeto a validación de integración.
-- Escalabilidad: 5. Cuenta con opciones de almacenamiento escalable.
-- Seguridad: 5. Deben configurarse controles de acceso, credenciales y políticas.
-- Continuidad: 5. Su utilización para respaldos requiere validar la estrategia de recuperación y pruebas.
-- Soporte: 4. El soporte depende del servicio y modalidad contratada.
-
-#### Resultado ponderado de almacenamiento
-
-| Proveedor | Resultado sobre 5 | Resultado sobre 100 |
-|---|---:|---:|
-| Backblaze B2 | 4.15 | 83 |
-| Wasabi | 3.50 | 70 |
-| Cloudflare R2 | 4.45 | 89 |
-
-**Interpretación:** Cloudflare R2 obtiene el mayor resultado ponderado preliminar. Backblaze B2 presenta la ventaja económica en el modelo de 100 GB. La decisión definitiva deberá considerar compatibilidad, operación, recuperación, retención y pruebas.
+Backblaze presenta la mejor relación de costo en el modelo de 3 TB. Cloudflare R2 tiene puntuación mayor en escalabilidad, seguridad y continuidad según valoración del equipo, pero su selección debe justificarse por requisitos de integración/egreso y no por ser el proveedor más económico. Wasabi queda como alternativa intermedia.
 
 ### 14.4 Decisión preliminar de proveedores
 
-| Categoría | Candidato preliminar | Alternativa | Motivo |
-|---|---|---|---|
-| Infraestructura cloud | DigitalOcean | AWS Lightsail | DigitalOcean coincide con la referencia de 4 vCPU, 8 GiB RAM y 160 GiB SSD. AWS ofrece menor precio en el paquete consultado, pero 2 vCPU. |
-| Almacenamiento externo | Cloudflare R2 | Backblaze B2 | R2 obtuvo el mayor puntaje ponderado preliminar; B2 presenta la ventaja de costo en el modelo ilustrativo. |
-
-La decisión permanece condicionada a la validación del escenario, la TRM, costos adicionales, región, condiciones comerciales, arquitectura, seguridad y pruebas de recuperación.
+La decisión de planificación es DigitalOcean para infraestructura y Cloudflare R2 para almacenamiento externo, manteniendo Backblaze B2 como alternativa de menor costo. La selección no se considera definitiva hasta verificar región, soporte, operaciones, egreso, seguridad y pruebas de restauración.
 
 
 
+## 15. Actualización de normalización y trazabilidad económica (2026-12-02)
 
+Esta sección prevalece sobre cualquier tabla o texto anterior que todavía describa una sola instancia, 100 GB de almacenamiento de respaldo o TCO sin conversión a COP.
+
+### 15.1 Infraestructura normalizada
+
+La arquitectura de G2 y A2 requiere **dos instancias separadas**: una para aplicación y otra para base de datos. Para cada nodo se utiliza como referencia 4 vCPU, 8 GiB RAM y al menos 150 GB SSD provisionados.
+
+| Proveedor | Precio por instancia/mes USD | Instancias | Costo mensual USD | TCO 36 meses USD | TCO 36 meses COP (TRM 4.000) |
+|---|---:|---:|---:|---:|---:|
+| DigitalOcean Basic Droplet | 48 | 2 | 96 | 3.456 | 13.824.000 |
+| AWS Lightsail Compute Optimized | 84 | 2 | 168 | 6.048 | 24.192.000 |
+| Vultr Optimized Cloud Compute | 90 | 2 | 180 | 6.480 | 25.920.000 |
+
+Fuentes oficiales consultadas el 2026-12-02:
+- DigitalOcean: https://www.digitalocean.com/pricing/droplets (4 vCPU, 8 GiB, 160 GiB SSD, USD 48/mes).
+- AWS Lightsail: https://aws.amazon.com/es/lightsail/pricing/ (4 vCPU, 8 GB, 320 GB SSD, USD 84/mes).
+- Vultr: https://www.vultr.com/pricing/ (4 vCPU, 8 GB, 150 GB SSD, USD 90/mes).
+
+### 15.2 Respaldos normalizados
+
+Se dimensionan 30 copias consecutivas, tomando 100 GB como tamaño de referencia por copia. La capacidad conservadora es 3.000 GB. Se agrega una provisión operativa de COP 70.000/mes para operaciones, verificación y recuperación.
+
+| Proveedor | Almacenamiento 3 TB USD/mes | Provisión operativa USD/mes | TCO 36 meses USD | TCO 36 meses COP |
+|---|---:|---:|---:|---:|
+| Backblaze B2 | 20,85 | 17,50 | 1.380,60 | 5.522.400 |
+| Wasabi Pay as You Go | 23,97 | 17,50 | 1.492,92 | 5.971.680 |
+| Cloudflare R2 Standard | 45,00 | 17,50 | 2.250,00 | 9.000.000 |
+
+Fuentes oficiales consultadas el 2026-12-02:
+- Backblaze B2: https://www.backblaze.com/cloud-storage/pricing (USD 6,95/TB-mes; egreso gratuito sujeto a condiciones).
+- Wasabi: https://wasabi.com/es/pricing y https://wasabi.com/es/pricing/faq (USD 7,99/TB-mes; mínimo de 1 TB y duración mínima de 90 días en Pay as You Go).
+- Cloudflare R2: https://developers.cloudflare.com/r2/pricing/ (USD 0,015/GB-mes; operaciones sujetas a tarifas/franquicias).
+
+La provisión operativa de USD 17,50/mes es un supuesto interno uniforme para comparar el presupuesto, no un precio publicado por los proveedores. El costo B2 de respaldo se fija en COP 250.000/mes para R2 (COP 180.000 de almacenamiento de 3 TB + COP 70.000 de operación/recuperación).
+
+### 15.3 Decisión preliminar
+
+Se conserva DigitalOcean como candidato de infraestructura por correspondencia de recursos y menor TCO de las configuraciones comparadas. Se conserva Cloudflare R2 como candidato de respaldo por la decisión de integración propuesta en B2; Backblaze B2 presenta menor costo modelado y deberá mantenerse como alternativa de ahorro. La decisión final requiere pruebas de restauración, revisión de región, soporte, transferencia, operaciones y cotización formal.
+
+**Advertencia:** las configuraciones y precios son referencias públicas consultadas el 2026-12-02, no cotizaciones formales ni contratos. La TRM de COP 4.000/USD es la tasa de referencia del ejercicio indicada en la guía G3.

@@ -1,22 +1,22 @@
-\# B6 – Checklist de revisión contractual SIGMAVITAL
+# B6 – Checklist de revisión contractual SIGMAVITAL
 
 
 
-\*\*Proyecto:\*\* SIGMAVITAL  
+**Proyecto:** SIGMAVITAL
 
-\*\*Producto:\*\* G3-P2 – Propuesta técnica  
+**Producto:** G3-P2 – Propuesta técnica
 
-\*\*Documento:\*\* Checklist de revisión contractual  
+**Documento:** Checklist de revisión contractual
 
-\*\*Versión:\*\* 1.0  
+**Versión:** 1.0
 
-\*\*Fecha:\*\* 1 de diciembre de 2026  
+**Fecha:** 2 de diciembre de 2026
 
-\*\*Estado:\*\* Instrumento académico de revisión – No constituye contrato  
+**Estado:** Instrumento académico de revisión – No constituye contrato
 
 
 
-\## 1. Objetivo
+## 1. Objetivo
 
 
 
@@ -28,7 +28,7 @@ Este checklist es un instrumento de revisión académica y no sustituye la revis
 
 
 
-\## 2. Checklist
+## 2. Checklist
 
 
 
@@ -54,9 +54,9 @@ Este checklist es un instrumento de revisión académica y no sustituye la revis
 
 | 9 | Seguridad y protección de información contempladas | B3 – Seguridad | Revisado | Revisar controles y responsabilidades |
 
-| 10 | Procedimiento de respaldo y recuperación documentado | B3 – Infraestructura y respaldo / B5 | Revisado | Incorporar ajustes acordados en el escenario |
+| 10 | Procedimiento de respaldo y recuperación documentado | G2 RNF-029 / A5 / B3 v1.1 / B6 ANS | Documentado, prueba pendiente | Respaldo diario, 30 copias consecutivas, RPO ≤24 h, RTO ≤4 h; restauración trimestral propuesta |
 
-| 11 | Soporte técnico y atención de incidentes definidos | B3 – Soporte / B6 – ANS | Documentado, pendiente de formalización | Tiempos propuestos: crítica 4 horas hábiles, alta 8 horas hábiles, media 1 día hábil y baja 2 días hábiles. Son tiempos de respuesta inicial, no de resolución. |
+| 11 | Soporte técnico y atención de incidentes definidos | B3 – Soporte / B6 – ANS | Documentado, pendiente de formalización | Tiempos propuestos de primera respuesta: crítica 4 horas calendario (ventana 24/7 propuesta), alta 8 horas hábiles, media 1 día hábil y baja 2 días hábiles. RTO ≤4 h y RPO ≤24 h son métricas separadas. Son tiempos de respuesta inicial, no de resolución. |
 
 | 12 | Procedimiento de aceptación y entrega definido | B3 – Entregables / B7 | Pendiente de validación | Definir criterios verificables de aceptación |
 
@@ -68,7 +68,7 @@ Este checklist es un instrumento de revisión académica y no sustituye la revis
 
 
 
-\## 3. Resultado de la revisión
+## 3. Resultado de la revisión
 
 
 
@@ -80,7 +80,7 @@ Los elementos marcados como pendientes requieren consolidación, revisión por l
 
 
 
-\## 4. Advertencia
+## 4. Advertencia
 
 
 
@@ -88,13 +88,12 @@ Los estados de revisión representan la elaboración y revisión documental acad
 
 
 
-\## 5. Responsable de revisión
+## 5. Responsable de revisión
 
 
 
-\*\*Equipo proponente:\*\* SIGMAVITAL  
+**Equipo proponente:** SIGMAVITAL
 
-\*\*Contraparte:\*\* Pendiente de identificación y validación real  
+**Contraparte:** Pendiente de identificación y validación real
 
-\*\*Fecha de validación formal:\*\* Pendiente
-
+**Fecha de validación formal:** Pendiente

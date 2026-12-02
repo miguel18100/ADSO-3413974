@@ -19,7 +19,7 @@
 | Evidencias de la fase de análisis (G1) | Carpeta de evidencias de G1 del proyecto de formación | Base de referencia para identificar requerimientos, contexto, alcance y necesidades técnicas del proyecto. |
 | Evidencias de diseño (G2) | `02-training-project/01-phase/02-planning/06-architecture/04-evidence-learning/` | Referencia de diagramas, diseño de datos y artefactos de arquitectura para establecer las especificaciones técnicas de la propuesta. |
 
-Los artefactos anteriores constituyen la base de referencia del proyecto. La reutilización específica, los ajustes y las decisiones derivadas se documentan en los entregables de G3-P1. Durante la revisión de consistencia se armonizaron las referencias preliminares de almacenamiento y ancho de banda de A2 con los escenarios de capacidad definidos en A5. La Variante B se utiliza como referencia de planificación adoptada por el equipo, no como asignación oficial del instructor ni como capacidad validada en producción.
+Los artefactos anteriores constituyen la base de referencia del proyecto. La reutilización específica, los ajustes y las decisiones derivadas se documentan en los entregables de G3-P1. Durante la revisión de consistencia se armonizaron las referencias preliminares de almacenamiento y ancho de banda de A2 con los escenarios de capacidad definidos en A5. La Variante B se utiliza como referencia de planificación adoptada por el equipo, no como asignación oficial del instructor ni como capacidad validada en producción. La infraestructura se armonizó con G2: dos instancias separadas, RTO ≤4 h, RPO ≤24 h y 30 copias consecutivas.
 
 ## 3. Qué ajusté o construí
 
@@ -68,7 +68,7 @@ La elaboración documental de los artefactos no implica que todos los componente
 | Ley 23 de 1982 incluida | Sí |
 | Decisión Andina 351 de 1993 incluida | Sí |
 | Referente técnico de calidad de software | Referencia académica sobre modelos de calidad en sistemas de salud |
-| Componentes, licencias y dependencias inventariados | 6 componentes y 5 dependencias |
+| Componentes, licencias y dependencias inventariados | 6 componentes y 6 dependencias |
 | Decisión definitiva de licencia del software propio | Pendiente |
 | Parámetros de condiciones técnicas estimados | Documentados en A5; pruebas reales pendientes |
 | Hoja económica con fórmulas | Variante B revisada mediante cálculo independiente y recálculo de fórmulas en una copia mediante Microsoft Excel; cotizaciones definitivas y validación oficial pendientes |

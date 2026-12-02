@@ -40,7 +40,7 @@
         <mxCell id="n4" parent="1" style="swimlane;startSize=32;horizontal=1;rounded=1;fillColor=#fef3c7;strokeColor=#d97706;strokeWidth=1.8;fontStyle=1;fontSize=12;swimlaneFillColor=#ffffff;html=1;" value="Nodo 4 · Almacenamiento Externo y Mensajería" vertex="1">
           <mxGeometry height="200" width="300" x="1000" y="340" as="geometry" />
         </mxCell>
-        <mxCell id="n4_bk" parent="n4" style="rounded=1;fillColor=#ffffff;strokeColor=#d97706;html=1;fontSize=11.5;" value="Bóveda Respaldos Diarios (30 días · SHA-256)&#xa;y Bóveda Documental + SMTP TLS" vertex="1">
+        <mxCell id="n4_bk" parent="n4" style="rounded=1;fillColor=#ffffff;strokeColor=#d97706;html=1;fontSize=11.5;" value="Bóveda respaldos diarios (30 copias · RPO 24 h · RTO 4 h · SHA-256)&#xa;y Bóveda Documental + SMTP TLS" vertex="1">
           <mxGeometry height="90" width="250" x="25" y="65" as="geometry" />
         </mxCell>
         <mxCell id="dn1" edge="1" parent="1" source="n1_b1" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=classic;strokeWidth=1.6;strokeColor=#1e293b;labelBackgroundColor=#ffffff;fontSize=10.5;fontStyle=1;exitX=1;exitY=0.5;entryX=0;entryY=0.5;" target="n2_b1" value="HTTPS / WSS (TCP 443)">

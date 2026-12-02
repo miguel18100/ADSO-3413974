@@ -1,10 +1,10 @@
-# PROPUESTA TÉCNICA Y COMERCIAL - SIGMAVITAL
+﻿# PROPUESTA TÉCNICA Y COMERCIAL - SIGMAVITAL
 
-**Versión:** 1.0
-**Fecha:** 1 de diciembre de 2026
+**Versión:** 1.1
+**Fecha:** 2 de diciembre de 2026
 **Proyecto:** SIGMAVITAL - Sistema Gestor de Ambulancias
 **Ficha:** 3413974
-**Documento:** B3 - Propuesta técnica
+**Documento:** B7 - Propuesta técnica ajustada
 
 ---
 
@@ -738,7 +738,7 @@ Los valores presentados corresponden a una estimación presupuestal y comercial,
 | Capacitación | $300.000 |
 | Licencias | $0 |
 | Hardware | $0 |
-| **Costo base estimado** | **$39.768.000** |
+| **Costo base estimado** | **$55.464.000** |
 
 ### 8.2. Contingencia y costos tributarios
 
@@ -746,33 +746,38 @@ El presupuesto contempla una reserva para contingencias estimada mediante el an�
 
 | Concepto | Valor estimado (COP) |
 |---|---:|
-| Costo base | $39.768.000 |
+| Costo base | $55.464.000 |
 | Reserva de contingencia estimada | $1.900.000 |
-| **Subtotal antes de IVA** | **$41.668.000** |
-| IVA estimado (19%) | $7.916.920 |
-| **Total estimado del proyecto** | **$49.584.920** |
+| **Subtotal antes de IVA** | **$57.364.000** |
+| IVA estimado (19%) | $10.899.160 |
+| **Total estimado del proyecto** | **$68.263.160** |
 
 La reserva de contingencia corresponde a una estimación para atender posibles desviaciones, necesidades adicionales o situaciones no previstas. Su utilización estará sujeta a evaluación y autorización.
 
 ### 8.3. Precio comercial estimado
 
-Como referencia comercial, se considera un margen del 15% sobre el costo estimado total utilizado en el modelo presupuestal.
+Como referencia comercial, se considera un margen del 15% sobre el precio comercial, calculado de manera que cubra el costo total estimado.
 
 | Concepto | Valor estimado (COP) |
 |---|---:|
-| Costo total estimado | $49.584.920 |
-| Margen comercial estimado (15%) | $8.750.280 |
-| **Precio comercial base (version 1.0)** | **$58.335.200** |
+| Costo total estimado | $68.263.160 |
+| Margen comercial estimado (15%) | $12.046.440 |
+| **Precio comercial base (version 1.0)** | **$80.309.600** |
 
 Para reflejar los ajustes aceptados en el escenario de negociación académica B5, se presenta el siguiente ajuste comercial sobre el precio base de la versión 1.0:
 
 | Concepto | Valor estimado (COP) |
 |---|---:|
-| Precio comercial base de la versión 1.0 | $58.335.200 |
-| Ajustes negociados documentados en B5 | $1.200.000 |
-| **Precio comercial ajustado de la versión 1.1** | **$59.535.200** |
+| Precio comercial base de la versión 1.0 | $80.309.600 |
+| Costo adicional B5 antes de IVA | $1.200.000 |
+| IVA estimado del costo adicional (19%) | $228.000 |
+| Costo adicional B5 con IVA | $1.428.000 |
+| Costo total estimado ajustado de la versión 1.1 | $69.691.160 |
+| Margen comercial estimado de la versión 1.1 (15%) | $12.298.440 |
+| Incremento del precio comercial por B5 | $1.680.000 |
+| **Precio comercial ajustado de la versión 1.1** | **$81.989.600** |
 
-El incremento corresponde a los ajustes comerciales aceptados en B5: reportes operativos (+$700.000) y fortalecimiento del procedimiento de respaldo (+$500.000). Se presenta como incremento directo sobre el precio comercial base; no modifica la estructura de costos, IVA y margen del modelo presupuestal base. Su formalización queda pendiente de confirmación por una contraparte real.
+El ajuste B5 comprende reportes operativos ($700.000) y fortalecimiento del procedimiento de respaldo ($500.000), para un incremento de costos de $1.200.000 antes de IVA. Al incluir el IVA estimado del 19% ($228.000), el costo adicional asciende a $1.428.000. El costo total estimado ajustado de la versión 1.1 es de $69.691.160 COP. Para conservar el margen comercial del 15% sobre el precio de venta, el precio comercial aumenta $1.680.000 frente a la versión 1.0, pasando de $80.309.600 a $81.989.600 COP. El margen comercial estimado de la versión 1.1 es de $12.298.440 COP. Estos valores son estimaciones y quedan sujetos a validación tributaria y confirmación por una contraparte real.
 
 El precio comercial estimado constituye una referencia para la presentación de la propuesta y deberá ajustarse conforme a las condiciones de negociación, alcance contractual, obligaciones tributarias y acuerdos con el cliente.
 
@@ -1002,7 +1007,7 @@ Las condiciones comerciales propuestas son:
 | Condición | Descripción propuesta |
 |---|---|
 | Modalidad de contratación | Contratación por alcance y entregables definidos. |
-| Valor comercial ajustado de la propuesta | $59.535.200 COP, sujeto a confirmación. |
+| Valor comercial ajustado de la propuesta | $81.989.600 COP, sujeto a confirmación. |
 | Moneda | Pesos colombianos (COP). |
 | Duración estimada de implementación | 38 días hábiles, según cronograma ajustado de la versión 1.1. |
 | Servicios tecnológicos | Sujetos a las configuraciones, consumos y tarifas de proveedores. |
@@ -1145,4 +1150,4 @@ La aprobación formal permitirá establecer la línea base para la ejecución y 
 | Versión | Fecha | Descripción |
 |---|---|---|
 | 1.0 | 2026-12-01 | Creación inicial y desarrollo de las secciones 1 a 6 |
-| 1.1 | 2026-12-02 | Ajustes de la negociación académica B5: reportes T16, fortalecimiento del procedimiento de respaldo T17, cronograma de 38 días hábiles y actualización comercial a $59.535.200 COP. Pendiente de confirmación por contraparte real. |
+| 1.1 | 2026-12-02 | Ajustes de la negociación académica B5: reportes T16, fortalecimiento del procedimiento de respaldo T17, cronograma de 38 días hábiles y actualización comercial a $81.989.600 COP. Pendiente de confirmación por contraparte real. |

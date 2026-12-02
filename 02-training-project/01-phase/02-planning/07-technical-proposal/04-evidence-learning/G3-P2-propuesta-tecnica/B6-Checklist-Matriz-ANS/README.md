@@ -34,7 +34,7 @@ Los documentos tienen carácter académico y propositivo. No representan contrat
 
 \- Matriz de cumplimiento con más de 6 requisitos.
 
-\- Métricas de disponibilidad y atención de incidentes.
+\- Métricas de disponibilidad, respuesta inicial, RTO ≤4 h, RPO ≤24 h y retención de 30 copias consecutivas.
 
 \- Definición de ventanas de medición y fuentes de datos.
 
@@ -85,8 +85,3 @@ Esta evidencia pertenece a:
 
 
 `G3-P2-propuesta-tecnica/B6-Checklist-Matriz-ANS/`
-
-
-
-
-

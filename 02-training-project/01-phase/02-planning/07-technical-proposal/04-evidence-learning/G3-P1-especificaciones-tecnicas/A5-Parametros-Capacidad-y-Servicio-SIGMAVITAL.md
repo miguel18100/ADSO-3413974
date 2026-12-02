@@ -118,7 +118,7 @@ Ejemplo:
 
 Para mantener la coherencia con el documento A2, se propone provisionar como referencia un almacenamiento SSD de 150 GB para el servidor de base de datos. Los 130 GB corresponden a la estimación de datos con reserva de crecimiento, mientras que los 150 GB representan la capacidad de almacenamiento provisionada de referencia, con margen adicional.
 
-La estimación deberá considerar datos, índices, archivos temporales, registros y respaldos cuando estos se almacenen localmente. Esta capacidad es preliminar y deberá validarse según las necesidades reales del sistema.
+La estimación deberá considerar datos, índices, archivos temporales y registros. Los respaldos se almacenarán fuera de las instancias principales. Para una base de datos de referencia de 100 GB y 30 copias completas se reserva una capacidad externa conservadora de 3.000 GB (100 GB × 30); si se adopta respaldo incremental o deduplicación, el consumo real deberá medirse y podrá ser menor.
 
 ### 5.4 Ancho de banda
 
@@ -186,9 +186,9 @@ Se establecen los siguientes objetivos preliminares para orientar la estrategia 
 | Parámetro | Objetivo preliminar | Justificación |
 |---|---|---|
 | RPO (objetivo de punto de recuperación) | 24 horas | Establece la pérdida máxima de datos que se plantea aceptar en el escenario inicial. |
-| RTO (objetivo de tiempo de recuperación) | 8 horas | Define el tiempo objetivo para recuperar el servicio después de una interrupción grave. |
+| RTO (objetivo de tiempo de recuperación) | 4 horas | Define el tiempo objetivo para recuperar el servicio después de una interrupción grave. |
 | Frecuencia de respaldo | 1 respaldo completo o estrategia equivalente diaria | Permite disponer de un punto de recuperación periódico. |
-| Retención de respaldos | 7 respaldos diarios | Propuesta inicial de retención, sujeta a evaluación de almacenamiento y requisitos legales. |
+| Retención de respaldos | 30 copias consecutivas | Requisito de diseño RNF-029 de G2; retención sujeta a prueba de capacidad y costo. |
 | Almacenamiento de respaldo | Medio o ubicación independiente del servidor principal | Reduce el riesgo de pérdida simultánea de datos y respaldos. |
 | Verificación de respaldos | Verificación periódica de integridad | Permite detectar respaldos incompletos o corruptos. |
 | Prueba de restauración | Trimestral como propuesta inicial | Permite comprobar que el procedimiento de recuperación es ejecutable. |
@@ -196,8 +196,8 @@ Se establecen los siguientes objetivos preliminares para orientar la estrategia 
 
 #### 5.8.1 Definiciones
 
-- **RPO (Recovery Point Objective):** periodo máximo de pérdida de información que se considera aceptable ante una interrupción. Para SIGMAVITAL se propone preliminarmente un RPO de 24 horas.
-- **RTO (Recovery Time Objective):** tiempo objetivo para recuperar el servicio después de una interrupción. Se propone preliminarmente un RTO de 8 horas.
+- **RPO (Recovery Point Objective):** periodo máximo de pérdida de información que se considera aceptable ante una interrupción. Para SIGMAVITAL se adopta como objetivo de diseño un RPO máximo de 24 horas, conforme al RNF-029 de G2.
+- **RTO (Recovery Time Objective):** tiempo objetivo para recuperar el servicio después de una interrupción. Se adopta como objetivo de diseño un RTO máximo de 4 horas, conforme al RNF-029 de G2.
 - **Respaldo:** copia de los datos y elementos necesarios para recuperar la información y los servicios.
 - **Restauración:** proceso de recuperación de datos y componentes a partir de respaldos disponibles.
 
@@ -214,9 +214,11 @@ Se establecen los siguientes objetivos preliminares para orientar la estrategia 
 9. Habilitar nuevamente el servicio.
 10. Documentar el incidente, las acciones realizadas y las oportunidades de mejora.
 
+**Relación entre disponibilidad y recuperación:** el objetivo de disponibilidad de 99,5 % mensual permite aproximadamente 3,6 horas de indisponibilidad en un mes de 30 días. Un evento que consuma las 4 horas completas de RTO podría exceder ese presupuesto mensual. Por ello, disponibilidad y RTO son métricas distintas que deben medirse conjuntamente; el RTO no garantiza por sí solo el 99,5 %.
+
 #### 5.8.3 Limitaciones
 
-Los objetivos de RPO y RTO y la política de respaldos son propuestas preliminares. No se ha comprobado su cumplimiento mediante ejercicios de recuperación. Su implementación dependerá de los recursos de infraestructura, las herramientas disponibles, el volumen de datos, las condiciones de operación y los requerimientos definitivos del proyecto.
+La política de diseño es respaldo automático diario, conservación de 30 copias consecutivas en ubicación externa separada del servidor principal, RPO máximo de 24 horas y RTO máximo de 4 horas. El almacenamiento presupuestado en A6/B2 contempla 3 TB de referencia (30 × 100 GB) y una provisión mensual para operaciones/recuperación. Los objetivos de RPO y RTO y la política de respaldos son propuestas preliminares. No se ha comprobado su cumplimiento mediante ejercicios de recuperación. Su implementación dependerá de los recursos de infraestructura, las herramientas disponibles, el volumen de datos, las condiciones de operación y los requerimientos definitivos del proyecto.
 
 ## 6. Indicadores y fórmulas de seguimiento
 
@@ -265,6 +267,3 @@ La definición de escenarios facilita evaluar diferentes niveles de crecimiento 
 ## 10. Declaración de apoyo mediante inteligencia artificial
 
 Se utilizó inteligencia artificial como herramienta de apoyo para organizar, estructurar y revisar los parámetros preliminares de capacidad y servicio. Las estimaciones, supuestos y propuestas deberán ser revisados, validados y ajustados por los integrantes del equipo de trabajo.
-
-
-

@@ -144,12 +144,16 @@ pero no representan resultados de rendimiento ni garantías de servicio.
 | Carga inicial de interfaz | Máximo 5 segundos | Prueba de carga de interfaz |
 | Tasa de errores | Menor al 1 % durante pruebas controladas | Registro y análisis de solicitudes fallidas |
 | RPO | 24 horas | Ejercicio de respaldo y recuperación |
-| RTO | 8 horas | Simulación de recuperación del servicio |
+| RTO | Máximo 4 horas | Ejercicio documentado de restauración y medición del tiempo de recuperación |
 
 Los objetivos deberán validarse en un entorno de pruebas definido,
 con condiciones documentadas de hardware, red, volumen de datos y carga.
 La disponibilidad mensual del 99,5 % es un objetivo de planificación,
-no un SLA contratado ni una garantía de operación.
+no un SLA contratado ni una garantía de operación. El objetivo de RTO de 4 horas
+se mantiene como requisito de diseño heredado de G2; no demuestra por sí solo
+que se alcance el 99,5 % mensual. Una interrupción de 4 horas en un mes de 30 días
+superaría el presupuesto aproximado de indisponibilidad de 3,6 horas permitido
+por el 99,5 %, por lo que ambos objetivos deben verificarse conjuntamente.
 
 Fuente de parámetros: A5 - Parámetros de capacidad y servicio de SIGMAVITAL.
 
@@ -209,5 +213,28 @@ y la estimación económica de G3-P1.
 
 ---
 
-Documento elaborado como evidencia técnica del producto G3-P1.
+## 12. Formato estandarizado de ficha técnica aplicado
 
+El formato propio se basa en los campos de identificación y especificación técnica de la plantilla de la guía G3. Se utiliza como estructura común para la solución y para las cuatro fichas detalladas de A2.
+
+| N.º | Campo | Valor documentado para SIGMAVITAL | Unidad | Método de verificación |
+|---:|---|---|---|---|
+| 1 | Identificación | SIGMAVITAL | Proyecto | Revisión de README y repositorio |
+| 2 | Descripción | Aplicación web de gestión de ambulancias | 1 solución | Revisión de alcance |
+| 3 | Característica: usuarios | 120 | usuarios registrados | Confirmación de variante de planificación |
+| 4 | Característica: concurrencia | 30 | usuarios simultáneos | Prueba de carga |
+| 5 | Característica: sedes | 2 | sedes | Validación de alcance |
+| 6 | Característica: disponibilidad | 99,5 | % mensual | Monitoreo mensual |
+| 7 | Característica: respuesta común | 3 | segundos, p95 | Prueba de rendimiento |
+| 8 | Característica: respuesta compleja | 5 | segundos, p95 | Prueba de rendimiento |
+| 9 | Característica: RPO | 24 | horas | Simulación de recuperación |
+| 10 | Característica: RTO | 4 | horas | Prueba de restauración cronometrada |
+| 11 | Cantidad y unidad | 1 | sistema lógico | Inventario del proyecto |
+| 12 | Normas / estándares | Ley 1581/2012, Decreto 1074/2015, Ley 23/1982, Decisión 351/1993, ISO/IEC 25010:2023 | referencias | Matriz A3 |
+| 13 | Garantía | 90 | días calendario propuestos | Condición comercial de B7; pendiente de aprobación |
+| 14 | Compatibilidad | Navegadores modernos y API HTTPS | navegadores / protocolo | Pruebas de compatibilidad |
+| 15 | Observaciones | Diseño documentado; no se certifica producción | — | Revisión de evidencias |
+
+**Control del formato:** cada ficha de A2 debe conservar identificación, descripción, característica con valor, unidad, método de verificación, cantidad, unidad de cantidad, norma o estándar aplicable, garantía/soporte, compatibilidad y observaciones. Los valores son objetivos de diseño y no resultados medidos.
+
+Documento elaborado como evidencia técnica del producto G3-P1.

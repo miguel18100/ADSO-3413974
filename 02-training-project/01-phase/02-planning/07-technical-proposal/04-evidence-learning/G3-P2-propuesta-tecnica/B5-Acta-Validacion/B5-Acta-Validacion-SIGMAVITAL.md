@@ -1,28 +1,28 @@
-\# B5 – ACTA DE VALIDACIÓN DE LA PROPUESTA TÉCNICA SIGMAVITAL
+# B5 – ACTA DE VALIDACIÓN DE LA PROPUESTA TÉCNICA SIGMAVITAL
 
 
 
-\*\*Proyecto:\*\* SIGMAVITAL – Sistema de Gestión Integral de Operaciones de Ambulancias  
+**Proyecto:** SIGMAVITAL – Sistema de Gestión Integral de Operaciones de Ambulancias
 
-\*\*Producto:\*\* G3-P2 – Propuesta técnica  
+**Producto:** G3-P2 – Propuesta técnica
 
-\*\*Documento:\*\* B5 – Acta de validación con sugerencias y ajustes  
+**Documento:** B5 – Acta de validación con sugerencias y ajustes
 
-\*\*Fecha de elaboración:\*\* 1 de diciembre de 2026  
+**Fecha de elaboración:** 1 de diciembre de 2026
 
-\*\*Versión:\*\* 1.0 – Borrador de validación  
+**Versión:** 1.0 – Borrador de validación
 
-\*\*Modalidad:\*\* Revisión técnica y negociación simulada para fines académicos  
+**Modalidad:** Revisión técnica y negociación simulada para fines académicos
 
-\*\*Estado:\*\* Pendiente de validación y confirmación por contraparte real  
-
-
-
-\---
+**Estado:** Escenario académico simulado; pendiente de validación y confirmación escrita por contraparte real
 
 
 
-\## 1. Objetivo de la reunión
+---
+
+
+
+## 1. Objetivo de la reunión
 
 
 
@@ -30,7 +30,7 @@ Analizar la propuesta técnica y económica presentada para el proyecto SIGMAVIT
 
 
 
-\## 2. Participantes
+## 2. Participantes
 
 
 
@@ -48,11 +48,11 @@ Analizar la propuesta técnica y económica presentada para el proyecto SIGMAVIT
 
 
 
-\*\*Nota:\*\* Los participantes y las intervenciones de la contraparte corresponden a un escenario de negociación académica simulado. La validación real y la confirmación escrita de una contraparte deberán realizarse antes de presentar este documento como un acta formal de aceptación.
+**Nota:** Los participantes y las intervenciones de la contraparte corresponden a un escenario de negociación académica simulado. La validación real y la confirmación escrita de una contraparte deberán realizarse antes de presentar este documento como un acta formal de aceptación.
 
 
 
-\## 3. Contexto de la revisión
+## 3. Contexto de la revisión
 
 
 
@@ -64,159 +64,159 @@ La propuesta inicial contempla una solución basada en React para la interfaz de
 
 
 
-La propuesta inicial presenta un presupuesto estimado de \*\*COP $58.335.200\*\* y un plazo de ejecución estimado de \*\*35 días hábiles\*\*.
+La propuesta inicial presenta un presupuesto estimado de **COP $99.663.200** y un plazo de ejecución estimado de **35 días hábiles**.
 
 
 
-\## 4. Sugerencias y observaciones recibidas
+## 4. Sugerencias y observaciones recibidas
 
 
 
-\### Sugerencia 1. Fortalecer los reportes operativos
+### Sugerencia 1. Fortalecer los reportes operativos
 
 
 
-\*\*Clasificación:\*\* Aceptada.
+**Clasificación:** Aceptada.
 
 
 
-\*\*Observación:\*\* Se propone mejorar la capacidad de consulta y seguimiento de las operaciones de ambulancias mediante reportes que permitan visualizar información relacionada con servicios, disponibilidad, estado de las operaciones y registros históricos.
+**Observación:** Se propone mejorar la capacidad de consulta y seguimiento de las operaciones de ambulancias mediante reportes que permitan visualizar información relacionada con servicios, disponibilidad, estado de las operaciones y registros históricos.
 
 
 
-\*\*Justificación:\*\* La disponibilidad de información organizada facilita la toma de decisiones administrativas y operativas.
+**Justificación:** La disponibilidad de información organizada facilita la toma de decisiones administrativas y operativas.
 
 
 
-\*\*Prioridad:\*\* Alta.
+**Prioridad:** Alta.
 
 
 
-\*\*Ajuste propuesto:\*\* Incorporar un módulo de reportes operativos con filtros por fecha, estado del servicio y datos relevantes para la gestión.
+**Ajuste propuesto:** Incorporar un módulo de reportes operativos con filtros por fecha, estado del servicio y datos relevantes para la gestión.
 
 
 
-\*\*Impacto estimado:\*\*
+**Impacto estimado:**
 
-\- Costo adicional: COP $700.000.
+- Costo adicional: COP $700.000.
 
-\- Tiempo adicional: 2 días hábiles.
+- Tiempo adicional: 2 días hábiles.
 
-\- Riesgo: Bajo, condicionado a la disponibilidad de datos y definición de reportes.
+- Riesgo: Bajo, condicionado a la disponibilidad de datos y definición de reportes.
 
 
 
-\### Sugerencia 2. Mejorar el procedimiento de respaldo y recuperación
+### Sugerencia 2. Mejorar el procedimiento de respaldo y recuperación
 
 
 
-\*\*Clasificación:\*\* Aceptada.
+**Clasificación:** Aceptada.
 
 
 
-\*\*Observación:\*\* Se recomienda especificar con mayor claridad los procedimientos de respaldo de la base de datos, verificación de copias y recuperación ante incidentes.
+**Observación:** Se recomienda especificar con mayor claridad los procedimientos de respaldo de la base de datos, verificación de copias y recuperación ante incidentes.
 
 
 
-\*\*Justificación:\*\* El respaldo periódico y la verificación de restauración permiten reducir los riesgos asociados a pérdida de información o indisponibilidad del sistema.
+**Justificación:** El respaldo periódico y la verificación de restauración permiten reducir los riesgos asociados a pérdida de información o indisponibilidad del sistema.
 
 
 
-\*\*Prioridad:\*\* Alta.
+**Prioridad:** Alta.
 
 
 
-\*\*Ajuste propuesto:\*\* Documentar el procedimiento de respaldo, incorporar controles de verificación y establecer un procedimiento de recuperación de información.
+**Ajuste propuesto:** Documentar el procedimiento de respaldo, incorporar controles de verificación y establecer un procedimiento de recuperación de información.
 
 
 
-\*\*Impacto estimado:\*\*
+**Impacto estimado:**
 
-\- Costo adicional: COP $500.000.
+- Costo adicional: COP $500.000.
 
-\- Tiempo adicional: 1 día hábil.
+- Tiempo adicional: 1 día hábil.
 
-\- Riesgo: Bajo, sujeto a disponibilidad de infraestructura y almacenamiento.
+- Riesgo: Bajo, sujeto a disponibilidad de infraestructura y almacenamiento.
 
 
 
-\### Sugerencia 3. Ampliar el alcance de la aplicación móvil
+### Sugerencia 3. Ampliar el alcance de la aplicación móvil
 
 
 
-\*\*Clasificación:\*\* Negociada.
+**Clasificación:** Negociada.
 
 
 
-\*\*Observación:\*\* Se solicita que el sistema tenga una experiencia más cómoda para usuarios que accedan desde teléfonos móviles.
+**Observación:** Se solicita que el sistema tenga una experiencia más cómoda para usuarios que accedan desde teléfonos móviles.
 
 
 
-\*\*Justificación:\*\* Algunos usuarios pueden necesitar consultar información desde dispositivos móviles durante sus actividades.
+**Justificación:** Algunos usuarios pueden necesitar consultar información desde dispositivos móviles durante sus actividades.
 
 
 
-\*\*Ajuste propuesto:\*\* Se contempla la adaptación responsive de las pantallas principales, sin comprometer la construcción de una aplicación móvil nativa independiente en esta etapa.
+**Ajuste propuesto:** Se contempla la adaptación responsive de las pantallas principales, sin comprometer la construcción de una aplicación móvil nativa independiente en esta etapa.
 
 
 
-\*\*Prioridad:\*\* Media.
+**Prioridad:** Media.
 
 
 
-\*\*Impacto estimado:\*\*
+**Impacto estimado:**
 
-\- Costo adicional: COP $0 en esta negociación, sujeto a que la adaptación responsive básica esté dentro del alcance existente.
+- Costo adicional: COP $0 en esta negociación, sujeto a que la adaptación responsive básica esté dentro del alcance existente.
 
-\- Tiempo adicional: 0 días adicionales previstos, mediante reorganización de actividades de diseño y pruebas.
+- Tiempo adicional: 0 días adicionales previstos, mediante reorganización de actividades de diseño y pruebas.
 
-\- Riesgo: Medio, debido a la necesidad de validar las diferentes resoluciones y navegadores.
+- Riesgo: Medio, debido a la necesidad de validar las diferentes resoluciones y navegadores.
 
 
 
-\*\*Condición:\*\* Funcionalidades móviles avanzadas o una aplicación nativa independiente deberán evaluarse como ampliación de alcance.
+**Condición:** Funcionalidades móviles avanzadas o una aplicación nativa independiente deberán evaluarse como ampliación de alcance.
 
 
 
-\### Sugerencia 4. Incorporar una plataforma de monitoreo avanzada
+### Sugerencia 4. Incorporar una plataforma de monitoreo avanzada
 
 
 
-\*\*Clasificación:\*\* Rechazada en el alcance actual.
+**Clasificación:** Rechazada en el alcance actual.
 
 
 
-\*\*Observación:\*\* Se propone incorporar un sistema avanzado de monitoreo con infraestructura adicional, alertas automatizadas y herramientas especializadas de observabilidad.
+**Observación:** Se propone incorporar un sistema avanzado de monitoreo con infraestructura adicional, alertas automatizadas y herramientas especializadas de observabilidad.
 
 
 
-\*\*Justificación de la decisión:\*\* La propuesta actual contempla controles básicos de monitoreo y seguimiento. La incorporación de una plataforma avanzada implica infraestructura, configuración, mantenimiento y costos adicionales que no se consideran prioritarios para la primera versión.
+**Justificación de la decisión:** La propuesta actual contempla controles básicos de monitoreo y seguimiento. La incorporación de una plataforma avanzada implica infraestructura, configuración, mantenimiento y costos adicionales que no se consideran prioritarios para la primera versión.
 
 
 
-\*\*Prioridad:\*\* Baja para la primera versión.
+**Prioridad:** Baja para la primera versión.
 
 
 
-\*\*Decisión:\*\* No incluir esta funcionalidad en la versión inicial.
+**Decisión:** No incluir esta funcionalidad en la versión inicial.
 
 
 
-\*\*Impacto estimado de no aceptar:\*\*
+**Impacto estimado de no aceptar:**
 
-\- Costo adicional en la versión actual: COP $0.
+- Costo adicional en la versión actual: COP $0.
 
-\- Tiempo adicional: 0 días.
+- Tiempo adicional: 0 días.
 
-\- Riesgo residual: Se mantendrán los mecanismos básicos de monitoreo planteados.
+- Riesgo residual: Se mantendrán los mecanismos básicos de monitoreo planteados.
 
 
 
-\*\*Alternativa:\*\* Evaluar esta funcionalidad en una futura fase de evolución del sistema.
+**Alternativa:** Evaluar esta funcionalidad en una futura fase de evolución del sistema.
 
 
 
-\## 5. Clasificación de las sugerencias
+## 5. Clasificación de las sugerencias
 
 
 
@@ -234,11 +234,11 @@ La propuesta inicial presenta un presupuesto estimado de \*\*COP $58.335.200\*\*
 
 
 
-\## 6. Ajustes técnicos acordados en el escenario de negociación
+## 6. Ajustes técnicos acordados en el escenario de negociación
 
 
 
-\### Ajuste técnico 1. Incorporación de reportes operativos
+### Ajuste técnico 1. Incorporación de reportes operativos
 
 
 
@@ -254,11 +254,11 @@ La propuesta inicial presenta un presupuesto estimado de \*\*COP $58.335.200\*\*
 
 
 
-\*\*Motivo del ajuste:\*\* Mejorar la capacidad de análisis y seguimiento de los procesos operativos.
+**Motivo del ajuste:** Mejorar la capacidad de análisis y seguimiento de los procesos operativos.
 
 
 
-\### Ajuste técnico 2. Fortalecimiento del respaldo y recuperación
+### Ajuste técnico 2. Fortalecimiento del respaldo y recuperación
 
 
 
@@ -274,11 +274,11 @@ La propuesta inicial presenta un presupuesto estimado de \*\*COP $58.335.200\*\*
 
 
 
-\*\*Motivo del ajuste:\*\* Reducir el riesgo de pérdida de información y fortalecer el procedimiento de recuperación ante incidentes.
+**Motivo del ajuste:** Reducir el riesgo de pérdida de información y fortalecer el procedimiento de recuperación ante incidentes.
 
 
 
-\## 7. Impacto consolidado de los ajustes
+## 7. Impacto consolidado de los ajustes
 
 
 
@@ -286,17 +286,17 @@ La propuesta inicial presenta un presupuesto estimado de \*\*COP $58.335.200\*\*
 
 |---|---:|---:|---:|
 
-| Presupuesto | $58.335.200 | $1.200.000 | $59.535.200 |
+| Presupuesto | $99.663.200 | $1.200.000 de costos antes de IVA | $101.343.200 (precio recalculado con IVA y margen) |
 
 | Tiempo de ejecución | 35 días hábiles | 3 días hábiles | 38 días hábiles |
 
 
 
-\*\*Nota:\*\* Las cifras corresponden a estimaciones académicas del escenario de negociación y deberán verificarse contra el presupuesto detallado, cronograma, alcance contractual y ANS de la versión 1.1.
+**Nota:** Las cifras corresponden a estimaciones académicas del escenario de negociación y deberán verificarse contra el presupuesto detallado, cronograma, alcance contractual y ANS de la versión 1.1.
 
 
 
-\## 8. Riesgos identificados
+## 8. Riesgos identificados
 
 
 
@@ -316,29 +316,29 @@ La propuesta inicial presenta un presupuesto estimado de \*\*COP $58.335.200\*\*
 
 
 
-\## 9. Decisiones del escenario de negociación
+## 9. Decisiones del escenario de negociación
 
 
 
-1\. Se acepta la incorporación de reportes operativos con filtros.
+1. Se acepta la incorporación de reportes operativos con filtros.
 
-2\. Se acepta fortalecer el procedimiento de respaldo y recuperación.
+2. Se acepta fortalecer el procedimiento de respaldo y recuperación.
 
-3\. Se negocia la adaptación responsive de las pantallas principales, sin incorporar una aplicación nativa independiente.
+3. Se negocia la adaptación responsive de las pantallas principales, sin incorporar una aplicación nativa independiente.
 
-4\. Se rechaza la incorporación de monitoreo avanzado especializado en la primera versión.
+4. Se rechaza la incorporación de monitoreo avanzado especializado en la primera versión.
 
-5\. Los cambios de costo y plazo deberán reflejarse en la propuesta técnica v1.1, presupuesto, cronograma y ANS.
+5. Los cambios de costo y plazo deberán reflejarse en la propuesta técnica v1.1, presupuesto, cronograma y ANS.
 
-6\. Las decisiones documentadas en esta acta son simuladas y no constituyen aceptación contractual real.
-
-
-
-\## 10. Confirmación de la contraparte
+6. Las decisiones documentadas en esta acta son simuladas y no constituyen aceptación contractual real.
 
 
 
-\*\*Estado de confirmación:\*\* Pendiente.
+## 10. Confirmación de la contraparte
+
+
+
+**Estado de confirmación:** Pendiente.
 
 
 
@@ -364,11 +364,11 @@ Este espacio deberá diligenciarse cuando la contraparte real revise el document
 
 
 
-\*\*Confirmación escrita:\*\* Pendiente de evidencia real.
+**Confirmación escrita:** Pendiente de evidencia real.
 
 
 
-\## 11. Conclusión
+## 11. Conclusión
 
 
 
@@ -376,7 +376,7 @@ El escenario de validación permitió identificar mejoras orientadas a fortalece
 
 
 
-Los ajustes propuestos generan un incremento estimado de COP $1.200.000 y de 3 días hábiles, llevando la estimación académica a COP $59.535.200 y 38 días hábiles.
+Los ajustes propuestos incorporan COP $1.200.000 de costos adicionales antes de IVA y 3 días hábiles. Al recalcular IVA y margen sobre el precio de venta, la estimación académica v1.1 asciende a COP $101.343.200 y 38 días hábiles.
 
 
 
@@ -384,17 +384,16 @@ Los cambios deberán incorporarse en la propuesta técnica v1.1, el presupuesto 
 
 
 
-\---
+---
 
 
 
-\*\*Elaborado por:\*\* Equipo de desarrollo SIGMAVITAL  
+**Elaborado por:** Equipo de desarrollo SIGMAVITAL
 
-\*\*Documento académico:\*\* G3-P2 – B5  
+**Documento académico:** G3-P2 – B5
 
-\*\*Versión:\*\* 1.0 – Borrador de validación  
+**Versión:** 1.0 – Borrador de validación
 
-\*\*Fecha:\*\* 1 de diciembre de 2026  
+**Fecha:** 1 de diciembre de 2026
 
-\*\*Estado:\*\* Pendiente de confirmación real de contraparte
-
+**Estado:** Pendiente de confirmación real de contraparte
