@@ -44,7 +44,7 @@ Identificar, organizar y evaluar los requisitos técnicos, funcionales y operati
 
 | TOR-06 | Respaldo y recuperación de información | B3 – Infraestructura / B5 – Acta | Cumple parcialmente | El procedimiento reforzado debe reflejarse en v1.1 y verificarse |
 
-| TOR-07 | Soporte y atención de incidentes definidos | B3 – Soporte / B6 – ANS | Pendiente de consolidación | Se debe verificar la consistencia de métricas y condiciones |
+| TOR-07 | Soporte y atención de incidentes definidos | B3 – Soporte / B6 – ANS | Pendiente de formalización | Los tiempos de respuesta inicial se alinean con B3. Horarios, canales, disponibilidad y condiciones definitivas requieren aprobación formal. |
 
 | TOR-08 | Cronograma de implementación documentado | B3 – Cronograma | Cumple documentalmente | Cronograma estimado sujeto a los cambios de B5 |
 

@@ -82,7 +82,7 @@ Las ventanas descritas son propuestas y deberán acordarse formalmente con la co
 
 | Indicador | Disponibilidad mensual del sistema |
 
-| Meta propuesta | 99,5 % mensual |
+| Meta propuesta | 99,5 % mensual, sujeta a aprobación formal |
 
 | Unidad | Porcentaje |
 
@@ -120,9 +120,9 @@ Disponibilidad (%) = ((Tiempo total del periodo − Tiempo de indisponibilidad n
 
 | Indicador | Tiempo de respuesta inicial a incidentes críticos |
 
-| Meta propuesta | Máximo 30 minutos |
+| Meta propuesta | Máximo 4 horas hábiles |
 
-| Unidad | Minutos |
+| Unidad | Horas hábiles |
 
 | Periodicidad | Por incidente |
 
@@ -156,7 +156,7 @@ Disponibilidad (%) = ((Tiempo total del periodo − Tiempo de indisponibilidad n
 
 | Indicador | Tiempo de respuesta inicial a incidentes de prioridad alta |
 
-| Meta propuesta | Máximo 2 horas hábiles |
+| Meta propuesta | Máximo 8 horas hábiles |
 
 | Unidad | Horas hábiles |
 
@@ -188,7 +188,7 @@ Disponibilidad (%) = ((Tiempo total del periodo − Tiempo de indisponibilidad n
 
 | Indicador | Tiempo de respuesta inicial a incidentes de prioridad media |
 
-| Meta propuesta | Máximo 8 horas hábiles |
+| Meta propuesta | Máximo 1 día hábil |
 
 | Unidad | Horas hábiles |
 
@@ -206,6 +206,22 @@ Disponibilidad (%) = ((Tiempo total del periodo − Tiempo de indisponibilidad n
 
 
 
+\### ANS-05. Tiempo de respuesta inicial para incidentes de prioridad baja
+
+| Campo | Definición |
+|---|---|
+| Indicador | Tiempo de respuesta inicial a incidentes de prioridad baja |
+| Meta propuesta | Máximo 2 días hábiles |
+| Unidad | Días hábiles |
+| Periodicidad | Por incidente |
+| Fuente | Sistema de tickets |
+| Responsable de medición | Responsable de soporte |
+| Ventana | Horario de soporte propuesto |
+
+**Definición:** Tiempo transcurrido entre el registro del incidente y la primera respuesta documentada durante la ventana de soporte acordada.
+
+**Objetivo:** Establecer un plazo de atención inicial para consultas, ajustes menores e inconvenientes sin afectación significativa.
+
 \## 5. Tabla consolidada de métricas
 
 
@@ -214,13 +230,14 @@ Disponibilidad (%) = ((Tiempo total del periodo − Tiempo de indisponibilidad n
 
 |---|---|---|---|---|
 
-| ANS-01 | Disponibilidad | 99,5 % mensual | Mensual | Logs y monitoreo |
+| ANS-01 | Disponibilidad | 99,5 % mensual (objetivo sujeto a aprobación) | Mensual | Logs y monitoreo |
 
-| ANS-02 | Respuesta inicial crítica | ≤ 30 minutos | Por incidente | Tickets |
+| ANS-02 | Respuesta inicial crítica | ≤ 4 horas hábiles | Por incidente | Tickets |
 
-| ANS-03 | Respuesta inicial alta | ≤ 2 horas hábiles | Por incidente | Tickets |
+| ANS-03 | Respuesta inicial alta | ≤ 8 horas hábiles | Por incidente | Tickets |
 
-| ANS-04 | Respuesta inicial media | ≤ 8 horas hábiles | Por incidente | Tickets |
+| ANS-04 | Respuesta inicial media | ≤ 1 día hábil | Por incidente | Tickets |
+| ANS-05 | Respuesta inicial baja | ≤ 2 días hábiles | Por incidente | Tickets |
 
 
 

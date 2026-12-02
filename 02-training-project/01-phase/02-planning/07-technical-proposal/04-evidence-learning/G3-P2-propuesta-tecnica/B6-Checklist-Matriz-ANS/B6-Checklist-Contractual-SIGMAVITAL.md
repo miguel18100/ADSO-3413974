@@ -56,7 +56,7 @@ Este checklist es un instrumento de revisión académica y no sustituye la revis
 
 | 10 | Procedimiento de respaldo y recuperación documentado | B3 – Infraestructura y respaldo / B5 | Revisado | Incorporar ajustes acordados en el escenario |
 
-| 11 | Soporte técnico y atención de incidentes definidos | B3 – Soporte / B6 – ANS | Pendiente de consolidación | Consolidar métricas de servicio |
+| 11 | Soporte técnico y atención de incidentes definidos | B3 – Soporte / B6 – ANS | Documentado, pendiente de formalización | Tiempos propuestos: crítica 4 horas hábiles, alta 8 horas hábiles, media 1 día hábil y baja 2 días hábiles. Son tiempos de respuesta inicial, no de resolución. |
 
 | 12 | Procedimiento de aceptación y entrega definido | B3 – Entregables / B7 | Pendiente de validación | Definir criterios verificables de aceptación |
 

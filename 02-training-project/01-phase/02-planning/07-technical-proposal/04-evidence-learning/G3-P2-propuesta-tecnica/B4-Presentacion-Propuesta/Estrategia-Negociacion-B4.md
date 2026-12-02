@@ -4,13 +4,18 @@
 Lograr la validación de la propuesta técnica y comercial SIGMAVITAL, acordando alcance, entregables, cronograma, valor, forma de pago, soporte y condiciones de aceptación.
 
 ## 2. Posición ideal
-- Valor comercial de referencia: $58.335.200 COP.
-- Cronograma estimado: 35 días hábiles.
-- Alcance: el descrito en la propuesta B3.
+- Precio comercial base v1.0: $58.335.200 COP.
+- Incremento académico B5: $1.200.000 COP ($700.000 reportes y $500.000 respaldos).
+- Precio ajustado v1.1: $59.535.200 COP, pendiente de confirmación por contraparte real.
+- Cronograma estimado v1.1: 38 días hábiles.
+- Alcance: el descrito en B7 v1.1, sujeto a formalización.
 - Pagos: 20%, 20%, 30%, 20%, 10% por hitos.
 - Garantía propuesta: 90 días calendario.
-- Soporte y objetivos: según los niveles y condiciones propuestos en B3.
+- Soporte y objetivos: según los niveles y condiciones propuestos en B7 v1.1, sujetos a validación y formalización.
 - Cambios de alcance: evaluación técnica, económica y temporal previa.
+- Ajustes académicos B5: reportes operativos (+$700.000), fortalecimiento de respaldos (+$500.000) y responsive sin costo adicional.
+- Monitoreo avanzado: rechazado; se mantiene monitoreo básico.
+- Los ajustes académicos están pendientes de confirmación por contraparte real.
 
 ## 3. Posición mínima de negociación (propuesta interna, no aprobada)
 No aceptar reducciones de precio sin una contraprestación o ajuste equivalente.
@@ -46,7 +51,7 @@ Si no se logra acuerdo sobre el alcance, valor y condiciones:
 Respuesta: El valor contempla desarrollo, infraestructura, respaldos, monitoreo, soporte, capacitación, contingencia, impuestos y margen estimado. Podemos revisar una alternativa por fases o ajustar alcance, manteniendo transparencia sobre los costos.
 
 ### Objeción 2: Necesitamos que se entregue antes.
-Respuesta: El cronograma se estima en 35 días hábiles. Podemos analizar priorización de funcionalidades y entregas parciales, siempre evaluando dependencias y riesgos antes de comprometer una nueva fecha.
+Respuesta: El cronograma ajustado se estima en 38 días hábiles e incorpora T16 (reportes) y T17 (respaldos). Podemos analizar priorización y entregas parciales, evaluando dependencias y riesgos.
 
 ### Objeción 3: Queremos más funcionalidades.
 Respuesta: Registraremos la solicitud, evaluaremos impacto técnico, económico y temporal, y presentaremos una alternativa para aprobación antes de incorporarla.
@@ -66,8 +71,8 @@ Respuesta: El esquema propuesto vincula pagos a hitos verificables, distribuyend
 6. Actualizar documentos y propuesta si corresponde.
 
 ## 9. Datos de referencia
-- Valor estimado: $58.335.200 COP.
-- Implementación: 35 días hábiles.
+- Precio comercial ajustado v1.1: $59.535.200 COP.
+- Implementación v1.1: 38 días hábiles.
 - Garantía propuesta: 90 días calendario.
 - Esquema de pagos: 20%, 20%, 30%, 20%, 10%.
 - Cambios: requieren evaluación y aprobación.
