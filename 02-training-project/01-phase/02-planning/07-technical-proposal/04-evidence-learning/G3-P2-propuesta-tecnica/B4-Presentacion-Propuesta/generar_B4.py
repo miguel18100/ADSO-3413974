@@ -174,7 +174,7 @@ add_card(s, 4.75, 2.0, 3.8, 3.4, "Backend",
          "PHP 8.3 + Laravel 11\n\nAPI y lógica de negocio.", CYAN)
 add_card(s, 8.8, 2.0, 3.8, 3.4, "Persistencia",
          "MySQL 8\n\nGestión y almacenamiento de datos.", GREEN)
-add_text(s, "Infraestructura propuesta: Docker, configuración de servidor, respaldos y monitoreo.",
+add_text(s, "Infraestructura propuesta: dos instancias cloud separadas (aplicación y base de datos), Docker, respaldos externos y monitoreo.",
          0.9, 6.0, 11.5, 0.65, 18, CYAN, True)
 
 # 6. CRONOGRAMA
@@ -208,15 +208,15 @@ add_text(s, "Los roles y responsabilidades se distribuirán según el plan de tr
 # 8. ECONOMIA
 s = new_slide()
 add_header(s, "07 | Propuesta económica", "Estimación comercial en pesos colombianos")
-add_text(s, "$59.535.200 COP", 0.8, 1.8, 11.7, 1.0, 38, CYAN, True)
-add_text(s, "Precio ajustado v1.1: base $58.335.200 + ajustes B5 $1.200.000", 0.8, 2.75, 11.7, 0.6, 22, WHITE)
+add_text(s, "$81.989.600 COP", 0.8, 1.8, 11.7, 1.0, 38, CYAN, True)
+add_text(s, "Precio ajustado v1.1: base $80.309.600 + costos B5, IVA y margen recalculados", 0.8, 2.75, 11.7, 0.6, 22, WHITE)
 add_card(s, 0.7, 3.5, 3.8, 2.3, "Costos base",
-         "$39.768.000 COP\nCostos estimados del proyecto y servicios.")
+         "$55.464.000 COP\nCostos estimados del proyecto y servicios.")
 add_card(s, 4.75, 3.5, 3.8, 2.3, "Contingencia + IVA",
-         "$9.816.920 COP\nReserva estimada e IVA calculado.")
-add_card(s, 8.8, 3.5, 3.8, 2.3, "Margen estimado",
-         "$8.750.280 COP\nMargen comercial contemplado.")
-add_text(s, "Ajustes académicos B5: reportes $700.000 y respaldos $500.000. Se conserva el modelo base de costos, IVA y margen; precio pendiente de formalización.",
+         "$12.799.160 COP\nReserva estimada e IVA calculado.")
+add_card(s, 8.8, 3.5, 3.8, 2.3, "Margen ajustado v1.1",
+         "$12.298.440 COP\nMargen comercial contemplado.")
+add_text(s, "Costos B5 propuestos: reportes $700.000 y respaldos $500.000 antes de IVA. Se agrega IVA incremental estimado de $228.000 y se recalcula el margen del 15 % sobre precio de venta; precio ajustado sujeto a confirmación real.",
          0.8, 6.3, 11.5, 0.5, 16, RGBColor(200, 215, 230))
 
 # 9. RIESGOS Y SOPORTE
@@ -227,7 +227,7 @@ add_card(s, 0.7, 1.8, 3.8, 3.8, "Riesgos",
 add_card(s, 4.75, 1.8, 3.8, 3.8, "Mitigación",
          "Monitoreo\nRespaldos\nPruebas de seguridad\nControl de cambios\nSeguimiento del cronograma")
 add_card(s, 8.8, 1.8, 3.8, 3.8, "Soporte propuesto",
-         "Garantía propuesta: 90 días\n\nDisponibilidad objetivo: 99,5% mensual*\n\nRespuesta inicial: crítica 4 h; alta 8 h; media 1 día hábil; baja 2 días hábiles\n\nRTO: 4 h | RPO: 24 h")
+         "Garantía propuesta: 90 días\n\nDisponibilidad objetivo: 99,5% mensual*\n\nRespuesta inicial: crítica 4 h calendario; alta 8 h hábiles; media 1 día hábil; baja 2 días hábiles\n\nRTO: 4 h | RPO: 24 h")
 add_text(s, "*Disponibilidad, tiempos y objetivos sujetos a validación, aprobación y formalización; no constituyen garantía de solución en esos plazos.",
          0.8, 6.2, 11.5, 0.5, 15, RGBColor(200, 215, 230))
 
@@ -271,10 +271,10 @@ La versión ajustada estima 38 días hábiles. Se agregan dos días para reporte
 El equipo se organizará en responsabilidades de análisis y coordinación, desarrollo, calidad, documentación y entrega, con trabajo colaborativo y seguimiento.
 
 ## Diapositiva 8 – Propuesta económica
-El precio comercial ajustado v1.1 es de $59.535.200 COP: precio base de $58.335.200 más $1.200.000 de ajustes académicos B5, distribuidos en $700.000 para reportes y $500.000 para respaldos. El modelo base de costos, IVA y margen no se recalcula. Está pendiente de confirmación real.
+El precio comercial ajustado v1.1 es de $81.989.600 COP. Los ajustes B5 incorporan COP $1.200.000 de costos adicionales antes de IVA: $700.000 para reportes y $500.000 para respaldos. Se añade IVA incremental estimado de $228.000 y se recalcula el precio con margen del 15 % sobre precio de venta; no se suma directamente el costo al precio. Está pendiente de confirmación real.
 
 ## Diapositiva 9 – Riesgos y soporte
-Se identifican riesgos de disponibilidad, datos, seguridad, retrasos, alcance, integración y proveedores. Se propone garantía de 90 días, disponibilidad objetivo de 99,5% mensual, RTO de hasta 4 horas y RPO de hasta 24 horas. La respuesta inicial propuesta es crítica 4 horas, alta 8 horas, media 1 día hábil y baja 2 días hábiles. Todo queda sujeto a validación y formalización.
+Se identifican riesgos de disponibilidad, datos, seguridad, retrasos, alcance, integración y proveedores. Se propone garantía de 90 días, disponibilidad objetivo de 99,5% mensual, RTO máximo de 4 horas y RPO máximo de 24 horas. La respuesta inicial propuesta es crítica 4 horas calendario, alta 8 horas hábiles, media 1 día hábil y baja 2 días hábiles. Todo queda sujeto a validación y formalización.
 
 ## Diapositiva 10 – Negociación
 Se propone el esquema de pagos P1 a P5: 20%, 20%, 30%, 20% y 10%. En la simulación académica B5 se aceptaron reportes operativos, fortalecimiento de respaldos y adaptación responsive sin costo adicional; se rechazó la plataforma avanzada de monitoreo. Estos ajustes están pendientes de confirmación por una contraparte real.
@@ -291,9 +291,9 @@ negociacion = """# Estrategia de negociación – B4 SIGMAVITAL
 Lograr la validación de la propuesta técnica y comercial SIGMAVITAL, acordando alcance, entregables, cronograma, valor, forma de pago, soporte y condiciones de aceptación.
 
 ## 2. Posición ideal
-- Precio comercial base v1.0: $58.335.200 COP.
-- Incremento académico B5: $1.200.000 COP ($700.000 reportes y $500.000 respaldos).
-- Precio ajustado v1.1: $59.535.200 COP, pendiente de confirmación por contraparte real.
+- Precio comercial base v1.0: $80.309.600 COP (costo total 36 meses y margen del 15 %).
+- Costos adicionales propuestos B5: $1.200.000 COP antes de IVA; el precio de venta se recalcula con IVA y margen.
+- Precio ajustado v1.1: $81.989.600 COP, pendiente de confirmación por contraparte real.
 - Cronograma estimado v1.1: 38 días hábiles.
 - Alcance: el descrito en B7 v1.1, sujeto a formalización.
 - Pagos: 20%, 20%, 30%, 20%, 10% por hitos.
@@ -358,7 +358,7 @@ Respuesta: El esquema propuesto vincula pagos a hitos verificables, distribuyend
 6. Actualizar documentos y propuesta si corresponde.
 
 ## 9. Datos de referencia
-- Precio comercial ajustado v1.1: $59.535.200 COP.
+- Precio comercial ajustado v1.1: $81.989.600 COP.
 - Implementación v1.1: 38 días hábiles.
 - Garantía propuesta: 90 días calendario.
 - Esquema de pagos: 20%, 20%, 30%, 20%, 10%.

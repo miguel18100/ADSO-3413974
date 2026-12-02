@@ -4,9 +4,9 @@
 Lograr la validación de la propuesta técnica y comercial SIGMAVITAL, acordando alcance, entregables, cronograma, valor, forma de pago, soporte y condiciones de aceptación.
 
 ## 2. Posición ideal
-- Precio comercial base v1.0: $58.335.200 COP.
-- Incremento académico B5: $1.200.000 COP ($700.000 reportes y $500.000 respaldos).
-- Precio ajustado v1.1: $59.535.200 COP, pendiente de confirmación por contraparte real.
+- Precio comercial base v1.0: $80.309.600 COP (costo total 36 meses y margen del 15 %).
+- Costos adicionales propuestos B5: $1.200.000 COP antes de IVA; el precio de venta se recalcula con IVA y margen.
+- Precio ajustado v1.1: $81.989.600 COP, pendiente de confirmación por contraparte real.
 - Cronograma estimado v1.1: 38 días hábiles.
 - Alcance: el descrito en B7 v1.1, sujeto a formalización.
 - Pagos: 20%, 20%, 30%, 20%, 10% por hitos.
@@ -71,7 +71,7 @@ Respuesta: El esquema propuesto vincula pagos a hitos verificables, distribuyend
 6. Actualizar documentos y propuesta si corresponde.
 
 ## 9. Datos de referencia
-- Precio comercial ajustado v1.1: $59.535.200 COP.
+- Precio comercial ajustado v1.1: $81.989.600 COP.
 - Implementación v1.1: 38 días hábiles.
 - Garantía propuesta: 90 días calendario.
 - Esquema de pagos: 20%, 20%, 30%, 20%, 10%.

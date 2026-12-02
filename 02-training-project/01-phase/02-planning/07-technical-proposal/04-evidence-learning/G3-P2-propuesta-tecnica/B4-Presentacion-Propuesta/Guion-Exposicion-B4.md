@@ -22,10 +22,10 @@ La versión ajustada estima 38 días hábiles. Se agregan dos días para reporte
 El equipo se organizará en responsabilidades de análisis y coordinación, desarrollo, calidad, documentación y entrega, con trabajo colaborativo y seguimiento.
 
 ## Diapositiva 8 – Propuesta económica
-El precio comercial ajustado v1.1 es de $59.535.200 COP: precio base de $58.335.200 más $1.200.000 de ajustes académicos B5, distribuidos en $700.000 para reportes y $500.000 para respaldos. El modelo base de costos, IVA y margen no se recalcula. Está pendiente de confirmación real.
+El precio comercial ajustado v1.1 es de $81.989.600 COP. Los ajustes B5 incorporan COP $1.200.000 de costos adicionales antes de IVA: $700.000 para reportes y $500.000 para respaldos. Se añade IVA incremental estimado de $228.000 y se recalcula el precio con margen del 15 % sobre precio de venta; no se suma directamente el costo al precio. Está pendiente de confirmación real.
 
 ## Diapositiva 9 – Riesgos y soporte
-Se identifican riesgos de disponibilidad, datos, seguridad, retrasos, alcance, integración y proveedores. Se propone garantía de 90 días, disponibilidad objetivo de 99,5% mensual, RTO de hasta 4 horas y RPO de hasta 24 horas. La respuesta inicial propuesta es crítica 4 horas, alta 8 horas, media 1 día hábil y baja 2 días hábiles. Todo queda sujeto a validación y formalización.
+Se identifican riesgos de disponibilidad, datos, seguridad, retrasos, alcance, integración y proveedores. Se propone garantía de 90 días, disponibilidad objetivo de 99,5% mensual, RTO máximo de 4 horas y RPO máximo de 24 horas. La respuesta inicial propuesta es crítica 4 horas calendario, alta 8 horas hábiles, media 1 día hábil y baja 2 días hábiles. Todo queda sujeto a validación y formalización.
 
 ## Diapositiva 10 – Negociación
 Se propone el esquema de pagos P1 a P5: 20%, 20%, 30%, 20% y 10%. En la simulación académica B5 se aceptaron reportes operativos, fortalecimiento de respaldos y adaptación responsive sin costo adicional; se rechazó la plataforma avanzada de monitoreo. Estos ajustes están pendientes de confirmación por una contraparte real.
