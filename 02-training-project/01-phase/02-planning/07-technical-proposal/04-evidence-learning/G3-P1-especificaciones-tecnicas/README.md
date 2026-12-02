@@ -7,9 +7,9 @@
 | Producto | P1 - Especificaciones técnicas |
 | Usuario de GitHub del autor | @miguel18100 |
 | Ficha | 3413974 |
-| Variante del escenario asignada | Pendiente de confirmar con el instructor |
+| Escenario de referencia | Variante B adoptada como planificación del equipo; pendiente de confirmación oficial del instructor |
 | Caso de estudio | SIGMAVITAL |
-| Fecha de actualización | 2026-11-30 |
+| Fecha de actualización | 2026-12-02 |
 | Fecha límite | 5 de diciembre de 2026 - 6:00 a. m. |
 
 ## 2. Qué reutilicé de mi trabajo del año
@@ -19,7 +19,7 @@
 | Evidencias de la fase de análisis (G1) | Carpeta de evidencias de G1 del proyecto de formación | Base de referencia para identificar requerimientos, contexto, alcance y necesidades técnicas del proyecto. |
 | Evidencias de diseño (G2) | `02-training-project/01-phase/02-planning/06-architecture/04-evidence-learning/` | Referencia de diagramas, diseño de datos y artefactos de arquitectura para establecer las especificaciones técnicas de la propuesta. |
 
-Los artefactos anteriores constituyen la base de referencia del proyecto. La reutilización específica, los ajustes y las decisiones derivadas se documentan conforme se construyen y verifican los entregables de G3-P1. Durante la revisión de consistencia se armonizaron las referencias preliminares de almacenamiento y ancho de banda de A2 con los escenarios de capacidad definidos en A5.
+Los artefactos anteriores constituyen la base de referencia del proyecto. La reutilización específica, los ajustes y las decisiones derivadas se documentan en los entregables de G3-P1. Durante la revisión de consistencia se armonizaron las referencias preliminares de almacenamiento y ancho de banda de A2 con los escenarios de capacidad definidos en A5. La Variante B se utiliza como referencia de planificación adoptada por el equipo, no como asignación oficial del instructor ni como capacidad validada en producción.
 
 ## 3. Qué ajusté o construí
 
@@ -31,7 +31,7 @@ Los artefactos anteriores constituyen la base de referencia del proyecto. La reu
 | A3 - Referencias legales y técnicas | Documentación de referentes normativos y técnicos, aplicabilidad y mecanismos de verificación; actualización de una referencia de calidad de software. | Identificar criterios legales y técnicos relevantes para el desarrollo de SIGMAVITAL. |
 | A4 - Inventario de componentes y licencias | Elaboración y revisión del inventario de componentes, dependencias, condiciones de licencia, obligaciones y decisiones pendientes. | Identificar recursos tecnológicos, dependencias, obligaciones y aspectos pendientes de verificación. |
 | A5 - Parámetros de capacidad y servicio | Elaboración de parámetros preliminares de usuarios, concurrencia, procesamiento, almacenamiento, conectividad, rendimiento, disponibilidad, seguridad, continuidad y recuperación. | Establecer una base de dimensionamiento y condiciones de servicio que deberán validarse mediante pruebas. |
-| A6 - Estimación económica y de esfuerzo | Elaboración de hoja de cálculo con fórmulas para estimar esfuerzo humano, infraestructura, licencias, operación, riesgos y costos a 12 y 36 meses. | Proporcionar una estimación económica preliminar trazable, con supuestos, fórmulas y escenarios que deberán ajustarse al escenario asignado. |
+| A6 - Estimación económica y de esfuerzo | Elaboración y revisión de hoja de cálculo con fórmulas para estimar esfuerzo humano, infraestructura, licencias, operación, riesgos y costos a 12 y 36 meses; recálculo y verificación de fórmulas en una copia independiente mediante Microsoft Excel; selección de Variante B como referencia de planificación del equipo. | Proporcionar una estimación económica preliminar trazable, con supuestos, fórmulas y escenarios. El recálculo y la revisión de resultados se realizaron en una copia mediante Microsoft Excel; las cotizaciones definitivas y la validación oficial siguen pendientes. |
 
 ## 4. Entregables
 
@@ -40,9 +40,9 @@ Los artefactos anteriores constituyen la base de referencia del proyecto. La reu
 - [x] A3. Referentes legales y técnicos documentados.
 - [x] A4. Inventario de componentes, licencias y dependencias elaborado.
 - [x] A5. Parámetros preliminares de capacidad, servicio, continuidad y recuperación documentados.
-- [x] A6. Hoja de cálculo económica con fórmulas y estimaciones preliminares elaborada.
+- [x] A6. Hoja de cálculo económica con fórmulas y estimaciones preliminares elaborada y revisada.
 
-La elaboración documental de los artefactos no implica que todos los componentes, parámetros, licencias, precios o escenarios hayan sido verificados o implementados. Las validaciones pendientes se identifican en los archivos correspondientes.
+La elaboración documental de los artefactos no implica que todos los componentes, parámetros, licencias, precios o escenarios hayan sido verificados o implementados. En A6 se recalcularon y revisaron las fórmulas mediante Microsoft Excel sobre una copia independiente, conservando el archivo original. Esta revisión no constituye una cotización contractual ni una validación de precios de mercado. La Variante B corresponde a una referencia de planificación del equipo y no a una asignación oficial. Las cotizaciones definitivas y demás validaciones pendientes se identifican en los archivos correspondientes.
 
 ### Archivos entregados
 
@@ -53,7 +53,7 @@ La elaboración documental de los artefactos no implica que todos los componente
 | A3. Referencias legales y técnicas | `A3-Referencias-Legales-y-Tecnicas-SIGMAVITAL.md` | Documentado; aplicabilidad y verificación final pendientes |
 | A4. Inventario de componentes y licencias | `A4-Inventario-Componentes-Licencias-SIGMAVITAL.md` | Elaborado; decisiones y verificaciones finales pendientes |
 | A5. Condiciones técnicas | `A5-Parametros-Capacidad-y-Servicio-SIGMAVITAL.md` | Parámetros documentados; pruebas reales pendientes |
-| A6. Estimación económica | `A6-Estimacion-Economica-y-Esfuerzo-SIGMAVITAL.xlsx` | Elaborado; valores preliminares y escenario definitivo pendientes de validación |
+| A6. Estimación económica | `A6-Estimacion-Economica-y-Esfuerzo-SIGMAVITAL.xlsx` | Variante B seleccionada como referencia del equipo; estimación preliminar revisada y fórmulas recalculadas y verificadas en una copia mediante Microsoft Excel; cotizaciones definitivas y validación oficial pendientes |
 
 ## 5. Autoevaluación de mínimos
 
@@ -71,7 +71,7 @@ La elaboración documental de los artefactos no implica que todos los componente
 | Componentes, licencias y dependencias inventariados | 6 componentes y 5 dependencias |
 | Decisión definitiva de licencia del software propio | Pendiente |
 | Parámetros de condiciones técnicas estimados | Documentados en A5; pruebas reales pendientes |
-| Hoja económica con fórmulas | Elaborada en A6; cotizaciones, supuestos y escenario definitivo pendientes de validación |
+| Hoja económica con fórmulas | Variante B revisada mediante cálculo independiente y recálculo de fórmulas en una copia mediante Microsoft Excel; cotizaciones definitivas y validación oficial pendientes |
 
 Esta autoevaluación constituye un registro del estado documental del producto y no sustituye la verificación de los criterios de la guía, las pruebas reales ni la validación por parte del instructor.
 

@@ -204,9 +204,7 @@ Estos criterios deberán traducirse en requisitos, métricas, pruebas y criterio
 
 ### Fuente
 
-Assessing the impact of software quality models in healthcare software systems.
-
-https://pmc.ncbi.nlm.nih.gov/articles/PMC10013535/
+Ronchieri, E., & Canaparo, M. (2023). Assessing the impact of software quality models in healthcare software systems. *Health Systems, 12*(1), 85–97. https://doi.org/10.1080/20476965.2022.2162445
 ## 8. Matriz de aplicabilidad y verificación
 
 | Referencia | Aspecto | Aplicación en SIGMAVITAL | Verificación propuesta |
@@ -245,8 +243,12 @@ no implica que SIGMAVITAL cumpla actualmente con ellas.
 ## 11. Registro de revisión
 
 - Evidencia: G3-P1 A3.
-- Estado: Documento preliminar elaborado.
+- Estado: Documento revisado y ajustado; análisis documental preliminar.
+- Supuesto de diseño: Variante B, seleccionada por el equipo para orientar
+  la planificación técnica de SIGMAVITAL; no corresponde a una asignación
+  oficial del instructor.
 - Próxima actividad: Verificar las referencias oficiales, revisar la
   correspondencia con los requisitos del proyecto y documentar evidencias
   de los mecanismos de verificación.
+
 

@@ -31,6 +31,23 @@ Para la estimación inicial se consideran los siguientes supuestos:
 - Los escenarios de capacidad son hipotéticos y deben confirmarse con el cliente o instructor.
 - Los dimensionamientos de CPU, RAM, almacenamiento y ancho de banda son estimaciones iniciales que deberán validarse mediante pruebas.
 
+## 3.1. Escenario seleccionado como referencia de planificación
+
+Para el ejercicio de especificaciones técnicas, el equipo toma como referencia el escenario B, con los siguientes parámetros:
+
+| Parámetro | Valor de referencia |
+|---|---|
+| Usuarios registrados | 120 |
+| Usuarios concurrentes estimados | 30 |
+| Sedes | 2 |
+| Disponibilidad objetivo mensual | 99,5 % |
+| Presupuesto de referencia para el primer año | COP 70.000.000 |
+
+La Variante B corresponde a un supuesto de planificación seleccionado por el equipo. No constituye una asignación oficial del instructor, una capacidad de producción comprobada, un SLA contratado ni un presupuesto aprobado.
+
+Los parámetros deberán validarse mediante pruebas técnicas, revisión de infraestructura y confirmación de los requerimientos definitivos.
+
+---
 ## 4. Escenarios de capacidad
 
 | Escenario | Usuarios registrados | Usuarios concurrentes estimados | Sedes | Disponibilidad objetivo | Presupuesto de referencia año 1 |
@@ -82,9 +99,11 @@ Estos valores son orientativos y no constituyen requerimientos definitivos. El d
 
 | Parámetro | Valor de referencia |
 |---|---|
-| Almacenamiento inicial de base de datos | 100 GB SSD como punto de partida |
+| Almacenamiento inicial estimado de datos de base de datos | 100 GB SSD como punto de partida |
 | Tipo de almacenamiento | SSD |
-| Reserva de crecimiento | 30 % de capacidad disponible |
+| Reserva de crecimiento | 30 % sobre la estimación inicial |
+| Capacidad estimada con reserva | 130 GB |
+| Capacidad de referencia provisionada para el servidor de base de datos | 150 GB SSD, conforme al dimensionamiento preliminar de A2 |
 | Copias de respaldo | Política de respaldo definida por el administrador |
 | Monitoreo de ocupación | Revisión mensual |
 | Almacenamiento de archivos y documentos | Evaluar almacenamiento separado de la base de datos |
@@ -95,9 +114,11 @@ Capacidad requerida = Almacenamiento estimado × (1 + porcentaje de reserva)
 
 Ejemplo:
 
-100 GB × 1,30 = 130 GB de capacidad recomendada para planificación.
+100 GB × 1,30 = 130 GB de capacidad estimada para planificación.
 
-La estimación deberá incluir datos, índices, archivos temporales, registros y respaldos cuando estos se almacenen localmente.
+Para mantener la coherencia con el documento A2, se propone provisionar como referencia un almacenamiento SSD de 150 GB para el servidor de base de datos. Los 130 GB corresponden a la estimación de datos con reserva de crecimiento, mientras que los 150 GB representan la capacidad de almacenamiento provisionada de referencia, con margen adicional.
+
+La estimación deberá considerar datos, índices, archivos temporales, registros y respaldos cuando estos se almacenen localmente. Esta capacidad es preliminar y deberá validarse según las necesidades reales del sistema.
 
 ### 5.4 Ancho de banda
 
@@ -244,4 +265,6 @@ La definición de escenarios facilita evaluar diferentes niveles de crecimiento 
 ## 10. Declaración de apoyo mediante inteligencia artificial
 
 Se utilizó inteligencia artificial como herramienta de apoyo para organizar, estructurar y revisar los parámetros preliminares de capacidad y servicio. Las estimaciones, supuestos y propuestas deberán ser revisados, validados y ajustados por los integrantes del equipo de trabajo.
+
+
 

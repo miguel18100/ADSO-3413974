@@ -102,9 +102,15 @@ validarse mediante pruebas y evidencia de implementación.
 
 ## 7. Requisitos de infraestructura
 
-La infraestructura definitiva deberá determinarse a partir de la variante
-de capacidad confirmada por el instructor, los resultados de las pruebas
-de carga y las condiciones del proveedor seleccionado.
+La infraestructura se dimensionará tomando como referencia la Variante B,
+seleccionada por el equipo como supuesto de diseño para este ejercicio:
+120 usuarios registrados, hasta 30 usuarios concurrentes en el pico de demanda,
+2 sedes, objetivo de disponibilidad mensual del 99,5 % y límite de presupuesto
+de referencia de COP .000.000 para el primer año. Estos parámetros son
+supuestos de planificación y no constituyen una asignación oficial del instructor
+ni una validación de capacidad en producción. El dimensionamiento definitivo
+deberá contrastarse con pruebas de carga, requisitos técnicos y condiciones
+del proveedor seleccionado.
 
 La propuesta contempla:
 
@@ -137,12 +143,12 @@ Esta ficha se construye a partir de los documentos técnicos previamente elabora
 
 - La solución se plantea como una aplicación web.
 - La arquitectura documentada corresponde a un monolito modular.
-- La infraestructura definitiva depende de la variante de capacidad aprobada.
+- La infraestructura se dimensionará con base en la Variante B, seleccionada por el equipo como supuesto de diseño, y deberá validarse mediante pruebas y evaluación técnica.
 - Las tecnologías propuestas deben verificarse en el entorno de implementación.
 - Los costos de infraestructura, licencias y servicios deberán detallarse en los productos posteriores.
 - La capacidad, rendimiento y disponibilidad no se consideran certificados sin pruebas.
 - El tratamiento de información personal deberá ajustarse a las obligaciones legales aplicables.
-- La variante de capacidad deberá confirmarse con el instructor antes de consolidar los cálculos de infraestructura.
+- La Variante B se adopta como supuesto de diseño del equipo para orientar las estimaciones; se deberá documentar que no corresponde a una asignación oficial del instructor.
 
 ## 10. Estado de validación
 
@@ -156,7 +162,7 @@ Esta ficha se construye a partir de los documentos técnicos previamente elabora
 | Tecnologías seleccionadas | Documentadas como propuesta |
 | Despliegue productivo | No verificado |
 | Pruebas de rendimiento | Pendientes de validación según entorno |
-| Capacidad definitiva | Pendiente de confirmación de variante |
+| Capacidad de referencia | Variante B: 120 usuarios, 30 concurrentes, 2 sedes; supuestos de diseño pendientes de validación técnica |
 | Validación integral de esta ficha | Pendiente |
 
 ## 11. Conclusión
@@ -177,3 +183,4 @@ y la estimación económica de G3-P1.
 ---
 
 Documento elaborado como evidencia técnica del producto G3-P1.
+
