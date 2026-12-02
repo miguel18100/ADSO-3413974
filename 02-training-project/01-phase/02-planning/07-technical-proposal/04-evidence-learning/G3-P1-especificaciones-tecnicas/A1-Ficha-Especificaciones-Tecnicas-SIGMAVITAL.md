@@ -1,4 +1,4 @@
-﻿# A1 - Ficha de Especificaciones Técnicas de SIGMAVITAL
+# A1 - Ficha de Especificaciones Técnicas de SIGMAVITAL
 
 ## 1. Identificación de la solución
 
@@ -36,7 +36,7 @@ documentos, novedades operativas, visitantes, PQRS, gestión financiera y audito
 | Frontend | React 18 con Vite |
 | Comunicación frontend-backend | API REST sobre HTTPS |
 | Comunicación en tiempo real | WebSockets, Laravel Echo y Reverb, según propuesta |
-| Motor de base de datos | MySQL 8.0 o MariaDB 10.4+ |
+| Motor de base de datos | MySQL 8.0 |
 | Motor de almacenamiento | InnoDB |
 | Persistencia | PDO/MySQL, según documentación arquitectónica |
 | Infraestructura propuesta | Docker y Docker Compose |
@@ -106,7 +106,7 @@ La infraestructura se dimensionará tomando como referencia la Variante B,
 seleccionada por el equipo como supuesto de diseño para este ejercicio:
 120 usuarios registrados, hasta 30 usuarios concurrentes en el pico de demanda,
 2 sedes, objetivo de disponibilidad mensual del 99,5 % y límite de presupuesto
-de referencia de COP .000.000 para el primer año. Estos parámetros son
+de referencia de COP 70.000.000 para el primer año. Estos parámetros son
 supuestos de planificación y no constituyen una asignación oficial del instructor
 ni una validación de capacidad en producción. El dimensionamiento definitivo
 deberá contrastarse con pruebas de carga, requisitos técnicos y condiciones
@@ -125,6 +125,33 @@ La propuesta contempla:
 
 No se declara capacidad de hardware, rendimiento ni disponibilidad productiva
 como verificados mientras no existan pruebas o evidencias correspondientes.
+
+
+### 7.1. Parámetros medibles de capacidad y servicio
+
+Se adoptan como objetivos preliminares los parámetros del escenario B
+documentado en A5. Estos valores orientan las pruebas y el dimensionamiento,
+pero no representan resultados de rendimiento ni garantías de servicio.
+
+| Indicador | Objetivo de referencia | Método de validación |
+|---|---|---|
+| Usuarios registrados | 120 | Confirmación del escenario de planificación |
+| Usuarios concurrentes | 30 | Prueba de concurrencia |
+| Sedes | 2 | Validación del alcance operativo |
+| Disponibilidad mensual | 99,5 % | Monitoreo y cálculo mensual |
+| Operaciones comunes | 95 % de solicitudes en máximo 3 segundos | Prueba de rendimiento |
+| Operaciones complejas | 95 % de solicitudes en máximo 5 segundos | Prueba de rendimiento |
+| Carga inicial de interfaz | Máximo 5 segundos | Prueba de carga de interfaz |
+| Tasa de errores | Menor al 1 % durante pruebas controladas | Registro y análisis de solicitudes fallidas |
+| RPO | 24 horas | Ejercicio de respaldo y recuperación |
+| RTO | 8 horas | Simulación de recuperación del servicio |
+
+Los objetivos deberán validarse en un entorno de pruebas definido,
+con condiciones documentadas de hardware, red, volumen de datos y carga.
+La disponibilidad mensual del 99,5 % es un objetivo de planificación,
+no un SLA contratado ni una garantía de operación.
+
+Fuente de parámetros: A5 - Parámetros de capacidad y servicio de SIGMAVITAL.
 
 ## 8. Referencias y trazabilidad documental
 

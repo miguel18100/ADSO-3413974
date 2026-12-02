@@ -1,4 +1,4 @@
-﻿# A3. Referencias legales y técnicas de SIGMAVITAL
+# A3. Referencias legales y técnicas de SIGMAVITAL
 
 ## 1. Identificación
 
@@ -170,39 +170,52 @@ en SIGMAVITAL.
 Decisión Andina 351 de 1993.
 https://www.derechodeautor.gov.co/es/decision-andina
 
-## 7. Modelo de calidad del software en sistemas de salud
+## 7. ISO/IEC 25010:2023 - Modelo de calidad del producto de software
 
 ### Descripción
 
-El artículo académico *Assessing the impact of software quality models in healthcare software systems* analiza la relevancia y aplicación de modelos de calidad de software en sistemas relacionados con el ámbito de la salud, considerando diferentes características y enfoques utilizados para evaluar la calidad de los productos de software.
+La norma ISO/IEC 25010:2023, segunda edición, define un modelo de calidad del producto de software compuesto por nueve características. Este modelo permite organizar la evaluación de calidad y orientar la definición de requisitos, mediciones y criterios de aceptación.
 
 ### Relevancia para SIGMAVITAL
 
-La publicación constituye una referencia académica para orientar el análisis de calidad de SIGMAVITAL, debido a que permite fundamentar la consideración de características de calidad del software en sistemas vinculados con servicios de salud.
+SIGMAVITAL es un sistema propuesto para gestionar información y procesos relacionados con ambulancias. Por ello, resulta pertinente utilizar un modelo reconocido de calidad de producto de software para orientar la evaluación de sus características funcionales, técnicas y operativas.
+
+La adopción de este modelo como referencia no significa que SIGMAVITAL esté certificado ni que haya demostrado cumplir todas sus características.
 
 ### Aplicabilidad propuesta
 
-Se utilizará como referencia académica complementaria para orientar criterios medibles relacionados con:
+Las nueve características del modelo se relacionan con SIGMAVITAL de la siguiente manera:
 
-- Adecuación funcional.
-- Eficiencia de desempeño.
-- Usabilidad.
-- Fiabilidad.
-- Seguridad.
-- Mantenibilidad.
-
-Estos criterios deberán traducirse en requisitos, métricas, pruebas y criterios de aceptación específicos para SIGMAVITAL.
+| Característica | Aplicación propuesta en SIGMAVITAL | Verificación propuesta |
+|---|---|---|
+| Adecuación funcional | Comprobar que las funciones implementadas respondan a los requisitos del sistema | Pruebas funcionales y matriz de trazabilidad |
+| Eficiencia de desempeño | Evaluar tiempos de respuesta y comportamiento bajo carga | Pruebas de rendimiento y medición de tiempos |
+| Compatibilidad | Revisar la coexistencia e intercambio de información con otros sistemas cuando corresponda | Pruebas de integración e interoperabilidad |
+| Capacidad de interacción | Evaluar que los usuarios puedan operar el sistema de manera comprensible y accesible | Pruebas de usabilidad y evaluación con usuarios |
+| Fiabilidad | Evaluar estabilidad, disponibilidad y recuperación ante fallos | Pruebas de recuperación, disponibilidad y registro de errores |
+| Seguridad | Proteger información y controlar el acceso a las funcionalidades | Pruebas de autenticación, autorización y seguridad |
+| Mantenibilidad | Facilitar el análisis, modificación y prueba del software | Revisión de código, estructura y pruebas automatizadas |
+| Flexibilidad | Evaluar la capacidad de adaptación a cambios de entorno, configuración o crecimiento | Pruebas de configuración, despliegue y escalabilidad |
+| Seguridad operacional | Evaluar los riesgos asociados al comportamiento del producto en su contexto de operación | Análisis de riesgos y pruebas de escenarios operativos |
 
 ### Mecanismos de verificación
 
-- Matriz de calidad y requisitos.
-- Pruebas funcionales.
-- Pruebas de desempeño.
-- Pruebas de seguridad.
-- Revisión de mantenibilidad y estructura.
-- Registro de resultados y criterios de aceptación.
+- Elaborar una matriz que relacione características de calidad con requisitos del proyecto.
+- Definir métricas y criterios de aceptación medibles.
+- Ejecutar pruebas funcionales, de rendimiento, compatibilidad y seguridad.
+- Documentar resultados, defectos y acciones correctivas.
+- Conservar evidencias de las pruebas realizadas.
+- Revisar periódicamente la correspondencia entre requisitos y características de calidad.
 
 ### Fuente
+
+International Organization for Standardization & International Electrotechnical Commission. (2023). *ISO/IEC 25010:2023 Systems and software engineering — Systems and software Quality Requirements and Evaluation (SQuaRE) — Product quality model* (2nd ed.).
+
+https://www.iso.org/standard/78176.html
+
+### Referencia académica complementaria
+
+El artículo *Assessing the impact of software quality models in healthcare software systems* se conserva como fuente académica complementaria para contextualizar la evaluación de calidad en sistemas relacionados con el ámbito de la salud.
 
 Ronchieri, E., & Canaparo, M. (2023). Assessing the impact of software quality models in healthcare software systems. *Health Systems, 12*(1), 85–97. https://doi.org/10.1080/20476965.2022.2162445
 ## 8. Matriz de aplicabilidad y verificación
@@ -213,7 +226,8 @@ Ronchieri, E., & Canaparo, M. (2023). Assessing the impact of software quality m
 | Decreto 1074 de 2015 | Reglamentación del tratamiento | Procedimientos, responsabilidades y documentación | Revisión documental y de procedimientos |
 | Ley 23 de 1982 | Derechos de autor | Código, documentación y recursos utilizados | Revisión de autoría, referencias y licencias |
 | Decisión 351 de 1993 | Propiedad intelectual | Protección de software y materiales del proyecto | Revisión del repositorio y componentes |
-| Artículo académico sobre modelos de calidad en sistemas de salud | Calidad del software | Criterios de calidad, métricas, evaluación y pruebas | Matriz de calidad y resultados de pruebas |
+| ISO/IEC 25010:2023 | Calidad del producto de software | Aplicación de las nueve características de calidad al sistema | Matriz de calidad, métricas y resultados de pruebas |
+| Artículo académico sobre modelos de calidad en sistemas de salud | Referencia académica complementaria | Contextualización de modelos de calidad en sistemas de salud | Revisión académica y matriz de calidad |
 
 ## 9. Limitaciones y supuestos
 

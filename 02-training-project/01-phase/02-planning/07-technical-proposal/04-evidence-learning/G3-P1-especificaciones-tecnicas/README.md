@@ -87,6 +87,7 @@ Esta autoevaluación constituye un registro del estado documental del producto y
 | 2026-11-30 | Elaboración y documentación de A5 - Parámetros de capacidad y servicio | `ab0b69b` |
 | 2026-11-30 | Elaboración de A6 - Estimación económica y de esfuerzo | `7b3f729` |
 | 2026-11-30 | Actualización de A3 - Sustitución de referencia de calidad de software | `a8ebd21` |
+| 2026-12-02 | Auditoría documental de A1-A6; recálculo, comprobación de fórmulas y actualización del archivo principal A6, conservando el original como respaldo. | Sin commit (cambio local) |
 
 El historial del repositorio registra el desarrollo y las actualizaciones del producto. Los commits anteriores relacionados con la organización inicial y el README también se conservan en Git.
 
@@ -116,4 +117,4 @@ Declaro además que no incluí datos personales reales ni documentos reales de t
 
 Usuario de GitHub: @miguel18100
 
-Fecha: 2026-11-30
+Fecha: 2026-12-02

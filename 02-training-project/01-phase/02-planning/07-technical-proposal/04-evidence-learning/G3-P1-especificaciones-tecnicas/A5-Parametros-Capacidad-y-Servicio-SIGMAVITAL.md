@@ -1,4 +1,4 @@
-﻿# A5. Parámetros de capacidad y servicio – SIGMAVITAL
+# A5. Parámetros de capacidad y servicio – SIGMAVITAL
 
 ## 1. Identificación
 
@@ -8,7 +8,7 @@
 - **Actividad:** A5 – Parámetros de capacidad y servicio
 - **Fecha de elaboración:** 30 de noviembre de 2026
 - **Estado:** Dimensionamiento preliminar sujeto a validación
-- **Arquitectura propuesta:** Aplicación web con arquitectura de monolito modular, frontend React, backend Laravel y base de datos MySQL/MariaDB.
+- **Arquitectura propuesta:** Aplicación web con arquitectura de monolito modular, frontend React, backend Laravel y base de datos MySQL 8.0.
 
 ## 2. Objetivo
 
@@ -24,7 +24,7 @@ Para la estimación inicial se consideran los siguientes supuestos:
 - La solución se implementará como una aplicación web.
 - El frontend se desarrollará con React.
 - El backend se desarrollará con PHP 8.3 y Laravel 11.
-- La base de datos utilizará MySQL 8.0 o una versión compatible de MariaDB.
+- La base de datos utilizará MySQL 8.0.
 - Se plantea una arquitectura de despliegue separada en cliente, servidor de aplicación y servidor de base de datos.
 - La comunicación entre cliente y servidor se realizará mediante HTTPS.
 - La base de datos estará ubicada en una red privada y no deberá exponerse directamente a Internet.
