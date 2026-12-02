@@ -32,14 +32,14 @@ Archivo: `B1-Comparativo-Proveedores-SIGMAVITAL.md`
 - [x] Revisión matemática independiente.
 - [x] Corrección de inconsistencia en fórmula de backup.
 - [x] Conciliación matemática del flujo con diferencia de cero.
-- [ ] Recalcular y verificar visualmente en Excel.
+- [x] Recalcular y verificar visualmente en Excel (confirmado por el aprendiz el 2026-12-02).
 
 Archivos:
 - `B2-Presupuesto-Detallado-SIGMAVITAL.xlsx`
 - `AUDITORIA-B2.md`
 
 ### B3. Propuesta técnica versión 1.0
-- [x] Documento de propuesta técnica v1.0 en Markdown y PDF (6 páginas).
+- [x] Documento de propuesta técnica v1.0 en Markdown y PDF (8 páginas, dentro del rango de 6 a 12 exigido).
 - [x] Diagramas de arquitectura y despliegue.
 - [x] EDT, actividades, dependencias, cronograma y ruta crítica documentados.
 - [x] Riesgos, recursos, costos y alcance documentados.
@@ -52,7 +52,7 @@ Archivos:
 ### B5. Validación con contraparte
 - [x] Acta de escenario académico simulado, con fecha 2026-12-01.
 - [x] Cuatro sugerencias documentadas y clasificadas en escenario simulado.
-- [ ] Confirmación escrita de contraparte real (pendiente; no se declara validación real).
+- [ ] Confirmación escrita de una contraparte académica distinta del autor (compañero o instructor), pendiente; no se declara confirmación inexistente.
 
 ### B6. Requisitos contractuales
 - [x] Checklist contractual.
@@ -60,7 +60,7 @@ Archivos:
 - [x] ANS propuesto con disponibilidad, tiempos de respuesta, RTO, RPO y retención.
 
 ### B7. Propuesta ajustada versión 1.1
-- [x] Registro de cambios v1.1 y propuesta ajustada en Markdown y PDF (7 páginas).
+- [x] Registro de cambios v1.1 y propuesta ajustada en Markdown y PDF (26 páginas; la rúbrica no fija extensión para B7).
 - [x] Ajustes técnicos y comerciales documentados como escenario académico.
 - [x] Presupuesto y propuesta conciliados; precios/cotizaciones pendientes de formalización.
 
@@ -99,6 +99,6 @@ Se mantiene la trazabilidad del trabajo mediante Git y GitHub.
 
 - Confirmar oficialmente con el instructor la variante asignada. La Variante B sigue siendo un supuesto del equipo.
 - Obtener cotizaciones formales y validar región, impuestos, soporte y SLA.
-- Conseguir confirmación escrita de una contraparte real para B5. El acta actual es una simulación académica y no se presenta como validación real.
+- Conseguir confirmación escrita de la contraparte académica que participó en B5 (compañero o instructor, distinta del autor). La simulación académica es válida como metodología de aprendizaje, pero el criterio C5 exige contraparte identificable y confirmación escrita.
 - Ejecutar pruebas de carga y restauración para demostrar los objetivos de capacidad, RPO y RTO.
 - Ratificar por escrito la decisión de licencia propietaria propuesta en A4.

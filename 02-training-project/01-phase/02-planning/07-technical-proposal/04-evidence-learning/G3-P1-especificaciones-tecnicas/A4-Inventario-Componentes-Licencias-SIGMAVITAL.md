@@ -87,7 +87,7 @@ instalados, adquiridos, desplegados o contratados.
 | Características preliminares | 4 vCPU, 8 GiB RAM y 160 GiB SSD |
 | Licencia | No aplica a hardware; software instalado sujeto a sus licencias |
 | Modelo de costo | Suscripción cloud mensual por instancia |
-| Costo | COP 384.000/mes; COP 4.608.000 a 12 meses; COP 13.824.000 a 36 meses (DigitalOcean USD 48 × TRM 4.000) |
+| Costo | COP 192.000/mes; COP 2.304.000 a 12 meses; COP 6.912.000 a 36 meses (DigitalOcean USD 48 × TRM 4.000) |
 | Obligaciones | Seguridad, mantenimiento, disponibilidad y soporte |
 | Estado | Dimensionamiento preliminar |
 
@@ -102,7 +102,7 @@ instalados, adquiridos, desplegados o contratados.
 | Características preliminares | 4 vCPU, 8 GiB RAM y 160 GiB SSD |
 | Licencia | No aplica a hardware; software instalado sujeto a sus licencias |
 | Modelo de costo | Suscripción cloud mensual por instancia |
-| Costo | COP 384.000/mes; COP 4.608.000 a 12 meses; COP 13.824.000 a 36 meses (DigitalOcean USD 48 × TRM 4.000) |
+| Costo | COP 192.000/mes; COP 2.304.000 a 12 meses; COP 6.912.000 a 36 meses (DigitalOcean USD 48 × TRM 4.000) |
 | Obligaciones | Protección de datos, copias de seguridad, mantenimiento y control de acceso |
 | Estado | Dimensionamiento preliminar |
 
@@ -246,8 +246,8 @@ Los valores de esta matriz corresponden a un dimensionamiento académico prelimi
 | C2 | MySQL Community 8.0 | 1 instancia BD por entorno de producción | GPLv2; modelo gratuito para Community, no por usuario | COP 0 provisional | Instancia cloud incluida en C6; no duplicar | Verificar versión/edición y obligaciones de distribución; cotizar si se requiere edición comercial |
 | C3 | Docker Engine / Compose | 1 entorno por ambiente inicial | Apache-2.0 en proyectos abiertos; no confundir con Docker Desktop | COP 0 para Engine/Compose | Operación incluida en infraestructura; Docker Desktop no incluido | Conservar avisos; si se usa Desktop, revisar suscripción por usuario/organización |
 | C4 | Nginx Open Source | 1 proxy por entorno | BSD-2-Clause | COP 0 para OSS | Incluido en instancia de aplicación C5 | Conservar avisos; Nginx Plus es producto comercial distinto |
-| C5 | Servidor cloud de aplicación | 1 instancia (1 rol de aplicación) | Suscripción por instancia mensual | No aplica a hardware | COP 384.000/mes; COP 4.608.000/12 meses; COP 13.824.000/36 meses | Referencia DigitalOcean USD 48 × TRM 4.000; cotización, región, transferencia y SLA pendientes |
-| C6 | Servidor cloud de base de datos | 1 instancia (1 rol de BD separado) | Suscripción por instancia mensual | No aplica a hardware | COP 384.000/mes; COP 4.608.000/12 meses; COP 13.824.000/36 meses | Referencia DigitalOcean USD 48 × TRM 4.000; acceso solo por red privada; cotización y SLA pendientes |
+| C5 | Servidor cloud de aplicación | 1 instancia (1 rol de aplicación) | Suscripción por instancia mensual | No aplica a hardware | COP 192.000/mes; COP 2.304.000/12 meses; COP 6.912.000/36 meses | Referencia DigitalOcean USD 48 × TRM 4.000; cotización, región, transferencia y SLA pendientes |
+| C6 | Servidor cloud de base de datos | 1 instancia (1 rol de BD separado) | Suscripción por instancia mensual | No aplica a hardware | COP 192.000/mes; COP 2.304.000/12 meses; COP 6.912.000/36 meses | Referencia DigitalOcean USD 48 × TRM 4.000; acceso solo por red privada; cotización y SLA pendientes |
 
 Los costos de C5 y C6 son referencias de precio público consultadas el 2026-12-02 y se encuentran armonizados con A6/B2. Los costos de licencia cero aplican únicamente a las ediciones abiertas indicadas; no incluyen infraestructura, operación, soporte ni asesoría. Si se cambia la edición o modalidad, se debe recalcular la licencia y el TCO.
 
@@ -287,7 +287,7 @@ Para el escenario B utilizado como supuesto de planificación, las cantidades se
 Las cantidades de infraestructura y almacenamiento son dimensionamiento preliminar, no licencias adquiridas ni recursos desplegados. Si se emplean copias incrementales/deduplicadas, el consumo real se medirá y el presupuesto se ajustará con evidencia.
 
 
-Para la infraestructura cloud seleccionada como referencia, el cálculo queda así: servidor de aplicación = 1 instancia × COP 384.000/mes × 12 o 36 meses; servidor de base de datos = 1 instancia × COP 384.000/mes × 12 o 36 meses. El valor mensual de COP 384.000 se obtiene de USD 48 × TRM COP 4.000. La cantidad de nodos se deriva de la arquitectura separada: 1 nodo de aplicación + 1 nodo de base de datos = 2 instancias.
+Para la infraestructura cloud seleccionada como referencia, el cálculo queda así: servidor de aplicación = 1 instancia × COP 192.000/mes × 12 o 36 meses; servidor de base de datos = 1 instancia × COP 192.000/mes × 12 o 36 meses. El valor mensual de COP 192.000 se obtiene de USD 48 × TRM COP 4.000. La cantidad de nodos se deriva de la arquitectura separada: 1 nodo de aplicación + 1 nodo de base de datos = 2 instancias.
 
 Para los componentes que requieran pago, se utilizarán las siguientes fórmulas:
 

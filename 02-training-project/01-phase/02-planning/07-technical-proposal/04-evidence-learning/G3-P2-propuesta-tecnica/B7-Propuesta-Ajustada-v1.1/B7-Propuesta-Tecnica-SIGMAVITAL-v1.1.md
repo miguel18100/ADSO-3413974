@@ -1,4 +1,4 @@
-﻿# PROPUESTA TÉCNICA Y COMERCIAL - SIGMAVITAL
+# PROPUESTA TÉCNICA Y COMERCIAL - SIGMAVITAL
 
 **Versión:** 1.1
 **Fecha:** 2 de diciembre de 2026
@@ -18,7 +18,7 @@ Para el despliegue se propone un entorno contenerizado con Docker, servicios de 
 
 La presente propuesta integra los requerimientos y decisiones técnicas documentadas en las fases previas de análisis, diseño de arquitectura, evaluación preliminar de proveedores y elaboración del presupuesto. Los recursos tecnológicos, costos, cronograma y condiciones descritos constituyen una estimación de planificación que deberá validarse antes de una contratación o implementación productiva.
 
-La versión 1.1 incorpora los ajustes del escenario de negociación académica documentado en B5: reportes operativos con filtros por fecha y estado del servicio, fortalecimiento del procedimiento de respaldo y recuperación, y adaptación responsive de las pantallas principales. Estos ajustes están pendientes de confirmación por una contraparte real.
+La versión 1.1 incorpora los ajustes del escenario de negociación académica documentado en B5: reportes operativos con filtros por fecha y estado del servicio, fortalecimiento del procedimiento de respaldo y recuperación, y adaptación responsive de las pantallas principales. Estos ajustes corresponden al escenario académico documentado en B5 y están pendientes de confirmación por una contraparte real.
 
 El objetivo es presentar una alternativa técnica, organizativa y económica viable para orientar la construcción, implementación y futura operación de SIGMAVITAL.
 
@@ -350,7 +350,9 @@ Se propone:
 - Mantenimiento del monitoreo básico de servicios y del registro de errores.
 
 La arquitectura de despliegue documentada plantea como objetivos de planificación un RPO de hasta 24 horas y un RTO de hasta 4 horas. Estos valores deberán validarse mediante pruebas, configuración de infraestructura y aprobación de los responsables antes de asumirlos como compromisos operativos.
-Como objetivo de planificación, se propone una disponibilidad mensual del 99,5 %, sujeta a aprobación, definición de las condiciones de medicion y validación de la infraestructura y los servicios contratados. Este valor no constituye una garantía de disponibilidad en esta etapa.
+Como objetivo de planificación, se propone una disponibilidad mensual del 99,5 %, sujeta a aprobación, definición de las condiciones de medición y validación de la infraestructura y los servicios contratados. Este valor no constituye una garantía de disponibilidad en esta etapa.
+
+La disponibilidad mensual del 99,5 % equivale, en un mes de 30 días, a un margen aproximado de 3,6 horas de indisponibilidad. Por tanto, el RTO objetivo de hasta 4 horas no demuestra por sí solo el cumplimiento de ese nivel de disponibilidad: ambos indicadores deberán revisarse conjuntamente, definir sus ventanas de medición, exclusiones y mecanismos de atención, y validarse mediante pruebas y acuerdos de servicio antes de ofrecerlos como compromisos.
 
 ### 4.8. Diagramas de arquitectura y despliegue
 
@@ -474,7 +476,7 @@ La cantidad de almacenamiento, retención y frecuencia deberá ajustarse al volu
 
 ### 5.6. Especificaciones de rendimiento y operación
 
-Los parámetros de rendimiento definitivos deberán establecerse mediante pruebas y mediciones de la solución implementada.
+Los parámetros de rendimiento definitivos deberán establecerse mediante pruebas y mediciónes de la solución implementada.
 
 Se propone evaluar:
 
@@ -764,7 +766,7 @@ Como referencia comercial, se considera un margen del 15% sobre el precio comerc
 | Margen comercial estimado (15%) | $12.046.440 |
 | **Precio comercial base (version 1.0)** | **$80.309.600** |
 
-Para reflejar los ajustes aceptados en el escenario de negociación académica B5, se presenta el siguiente ajuste comercial sobre el precio base de la versión 1.0:
+Para reflejar los ajustes definidos en el escenario de negociación académica B5, se presenta el siguiente ajuste comercial sobre el precio base de la versión 1.0:
 
 | Concepto | Valor estimado (COP) |
 |---|---:|
@@ -1132,9 +1134,14 @@ Los elementos descritos como objetivos de disponibilidad, seguridad, recuperaci�
 
 La presente propuesta se complementa con los documentos y evidencias elaborados dentro del proceso de planificación técnica del proyecto SIGMAVITAL, particularmente:
 
+- **A1 a A6 – Evidencias de especificaciones técnicas de G3-P1:** fichas, referencias, inventario de componentes y licencias, parámetros de capacidad y servicio, y estimación económica, según la estructura de evidencias del producto.
 - **B1 – Comparativo de proveedores y recursos tecnológicos:** análisis preliminar de alternativas de infraestructura, almacenamiento y servicios.
 - **B2 – Presupuesto detallado:** estimación de costos, escenarios económicos, contingencia, impuestos y margen de referencia.
-- **B7 ? Propuesta técnica ajustada v1.1:** presente documento, que integra alcance, arquitectura, especificaciones, cronograma, equipo, costos, riesgos, soporte y condiciones comerciales.
+- **B3 – Propuesta técnica y comercial base v1.0:** línea base técnica, de alcance, cronograma y costos del proyecto.
+- **B4 – Presentación de la propuesta:** material de exposición y estrategia de negociación; su presentación efectiva deberá respaldarse con la evidencia correspondiente.
+- **B5 – Acta de validación/negociación:** registro del escenario académico de ajustes; la aceptación por una contraparte real permanece pendiente.
+- **B6 – Checklist y matriz de ANS:** propuesta de niveles de servicio y criterios de seguimiento, sujeta a revisión y formalización.
+- **B7 – Propuesta técnica ajustada v1.1:** presente documento, que integra alcance, arquitectura, especificaciones, cronograma, equipo, costos, riesgos, soporte y condiciones comerciales.
 
 Los documentos complementarios deberán conservar su identificación, versión y ubicación dentro de la estructura documental del proyecto, de manera que faciliten la trazabilidad y revisión de la propuesta.
 

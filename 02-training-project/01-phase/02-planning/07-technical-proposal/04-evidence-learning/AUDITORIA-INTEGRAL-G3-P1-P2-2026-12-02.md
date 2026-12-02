@@ -3,7 +3,7 @@
 **Proyecto:** SIGMAVITAL
 **Ficha:** 3413974 – ADSO
 **Fecha:** 2 de diciembre de 2026
-**Base de revisión:** ZIP `ADSO-3413974-main (12).zip`, guía de aprendizaje G3, rúbrica G3 y evidencias G3-P1/G3-P2 incluidas en el paquete.
+**Base de revisión:** ZIP `ADSO-3413974-main (13).zip` y archivos corregidos en esta revisión, guía de aprendizaje G3, rúbrica G3 y evidencias G3-P1/G3-P2 incluidas en el paquete.
 
 ## 1. Resultado ejecutivo
 
@@ -18,8 +18,8 @@ Se realizó una corrección documental y matemática de G3-P1 y G3-P2. Se armoni
 | A1 - Ficha técnica | Se amplió a 15 campos con valor, unidad y método de verificación. Se corrigió RTO a 4 horas y se explicó su relación con disponibilidad 99,5 %. |
 | A2 - Fichas de software/hardware | Se reestructuraron cuatro fichas con formato común y características medibles, valor, unidad y método de verificación. Se especificaron dos instancias cloud separadas. |
 | A3 - Referencias legales y técnicas | Se completó registro de fuentes, enlaces y fecha de consulta; se añadió referencia a Ley 1915 de 2018 como modificación de derechos de autor. |
-| A4 - Inventario/licencias | Se completaron seis componentes y seis dependencias, con modelo de cobro, cantidades, costos y obligaciones. Se propone licencia propietaria, pendiente de ratificación escrita de los autores. |
-| A5 - Capacidad/servicio | Se armonizaron 30 copias consecutivas, capacidad conservadora de 3.000 GB, RPO ≤24 h y RTO ≤4 h. Se documentó que el 99,5 % mensual permite unas 3,6 horas de indisponibilidad en 30 días. |
+| A4 - Inventario/licencias | Se completaron seis componentes y seis dependencias, con modelo de cobro, cantidades, costos y obligaciones. Se corrigió el costo de cada instancia cloud de COP 384.000 a COP 192.000/mes para coincidir con B2 (USD 48 × TRM 4.000). Se propone licencia propietaria, pendiente de ratificación escrita de los autores. |
+| A5 - Capacidad/servicio | Se armonizaron 30 copias consecutivas, capacidad conservadora de 3.000 GB, almacenamiento provisionado de 160 GB coherente con A2/B2, RPO ≤24 h y RTO ≤4 h. Se documentó que el 99,5 % mensual permite unas 3,6 horas de indisponibilidad en 30 días. |
 | A6 - Estimación económica | Se actualizaron fórmulas, infraestructura, respaldos, siete riesgos y método bottom-up; se armonizó con B2. |
 
 ## 3. Correcciones realizadas en G3-P2
@@ -27,12 +27,12 @@ Se realizó una corrección documental y matemática de G3-P1 y G3-P2. Se armoni
 | Archivo | Corrección |
 |---|---|
 | B1 - Comparativo de proveedores | Se normalizó la comparación a dos instancias cloud y 3 TB de respaldo, se completaron TCO a 36 meses en COP, matrices ponderadas y fuentes/fechas. |
-| B2 - Presupuesto | Se reconstruyeron partidas y flujo de caja a 36 meses; se añadió columna de nodo/componente del diagrama, cálculo de primeros 12 meses y escenario ajustado B5. |
-| B3 - Propuesta técnica v1.0 | Se condensó en 12 secciones, con EDT/cronograma/CPM, arquitectura, costos, riesgos y soporte. Se exportó a PDF de 6 páginas. |
+| B2 - Presupuesto | Se reconstruyeron partidas y flujo de caja a 36 meses; se añadió columna de nodo/componente del diagrama, cálculo de primeros 12 meses y escenario ajustado B5. Se corrigió AUDITORIA-B2.md para eliminar valores obsoletos y reflejar el libro vigente. |
+| B3 - Propuesta técnica v1.0 | Se condensó en 12 secciones, con EDT/cronograma/CPM, arquitectura, costos, riesgos y soporte. El PDF revisado tiene 6 páginas, dentro del rango obligatorio de 6 a 12. |
 | B4 - Presentación | Se actualizó el precio, la arquitectura de dos instancias y los compromisos RTO/RPO. Se conserva presentación de 10 diapositivas y se actualizó el generador. |
-| B5 - Acta de validación | Se actualizaron cifras. El documento sigue identificado como simulación académica; no se inventó contraparte ni aprobación real. |
+| B5 - Acta de validación | Se actualizaron las cifras comerciales a COP 80.309.600 (v1.0) y COP 81.989.600 (v1.1). El documento sigue identificado como simulación académica; no se inventó contraparte ni confirmación escrita. |
 | B6 - Checklist/TOR/ANS | Se limpiaron errores de formato y se incorporaron RTO ≤4 h, RPO ≤24 h, 30 copias y aclaración de ventanas de respuesta. |
-| B7 - Propuesta ajustada v1.1 | Se corrigieron versión/fecha, se redujo a 12 secciones, se incluyeron cambios B5 y se exportó a PDF de 7 páginas. |
+| B7 - Propuesta ajustada v1.1 | Se corrigieron versión/fecha y se incluyeron cambios B5. El PDF actual tiene 27 páginas; la rúbrica fija el rango de 6 a 12 páginas para B3, no para B7. |
 | README y auditoría B2 | Se actualizaron estados, trazabilidad, pendientes y cálculos. |
 
 ## 4. Decisiones técnicas armonizadas
@@ -86,7 +86,7 @@ El costo del primer año se compara con el tope anual de COP 70.000.000 de la Va
 ## 7. Pendientes que requieren intervención o evidencia externa
 
 1. **Variante B:** confirmar oficialmente con el instructor. Mientras no exista confirmación, los 120 usuarios, 30 concurrentes, dos sedes y tope de COP 70 millones son supuestos de planificación.
-2. **B5:** conseguir validación y confirmación escrita de una contraparte real distinta del autor. La simulación académica actual no satisface por sí sola este requisito.
+2. **B5:** realizar la presentación/reunión con una contraparte académica distinta del autor (compañero o instructor) y obtener su confirmación escrita. La simulación redactada en el acta no sustituye la evidencia verificable de esa participación.
 3. **Cotizaciones:** obtener cotizaciones formales de infraestructura y almacenamiento; validar región, transferencia, impuestos, SLA y soporte.
 4. **Licencia SIGMAVITAL:** ratificar por escrito la propuesta propietaria con todos los autores y verificar titularidad antes de publicar LICENSE o conceder derechos.
 5. **Pruebas técnicas:** ejecutar prueba de carga con 30 usuarios concurrentes, medición p95, prueba de seguridad y restauración cronometrada que demuestre RPO/RTO.
@@ -102,3 +102,17 @@ El costo del primer año se compara con el tope anual de COP 70.000.000 de la Va
 - La aprobación del instructor y la calificación final no se pueden inferir de esta auditoría.
 
 **Conclusión:** se corrigieron los principales conflictos documentales y matemáticos entre G3-P1 y G3-P2. La entrega está más consistente, pero no debe marcarse como completamente validada hasta resolver los pendientes externos indicados.
+
+
+## 9. Correcciones aplicadas en esta revisión del 2 de diciembre
+
+| Archivo existente en Git | Ajuste preparado |
+|---|---|
+| A4-Inventario-Componentes-Licencias-SIGMAVITAL.md | Se alineó el costo de cada instancia cloud con B2: COP 192.000/mes, COP 2.304.000/12 meses y COP 6.912.000/36 meses. |
+| A5-Parametros-Capacidad-y-Servicio-SIGMAVITAL.md | Se corrigió el almacenamiento provisionado de 150 GB a 160 GB para coincidir con A2 y B2. |
+| AUDITORIA-B2.md | Se recalcularon y documentaron las cifras a partir de las fórmulas vigentes del Excel B2. |
+| B3-Propuesta-Tecnica-SIGMAVITAL.md y PDF | Se condensó la propuesta a 12 secciones, se corrigió el desglose de costos cloud/respaldos y se generó PDF de 6 páginas. |
+| B5-Acta-Validacion-SIGMAVITAL.md | Se corrigieron los importes base y ajustado; se conserva el estado pendiente de confirmación escrita, sin inventar participantes. |
+| README.md de G3-P2 | Se marcó la revisión visual de B2 confirmada por el aprendiz y se corrigió el número real de páginas de B7. |
+
+**Nota de alcance:** estas son sustituciones de archivos ya existentes en el repositorio; no se agregan artefactos auxiliares ni se modifican archivos ajenos a G3-P1/G3-P2.

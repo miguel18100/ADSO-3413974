@@ -14,7 +14,7 @@
 
 **Modalidad:** Revisión técnica y negociación simulada para fines académicos
 
-**Estado:** Escenario académico simulado; pendiente de validación y confirmación escrita por contraparte real
+**Estado:** Escenario académico simulado; pendiente de validación y confirmación escrita por contraparte académica distinta del autor (compañero o instructor)
 
 
 
@@ -48,7 +48,7 @@ Analizar la propuesta técnica y económica presentada para el proyecto SIGMAVIT
 
 
 
-**Nota:** Los participantes y las intervenciones de la contraparte corresponden a un escenario de negociación académica simulado. La validación real y la confirmación escrita de una contraparte deberán realizarse antes de presentar este documento como un acta formal de aceptación.
+**Nota:** Los participantes y las intervenciones de la contraparte corresponden a un escenario de negociación académica simulado. La validación con una contraparte académica distinta del autor y la confirmación escrita de una contraparte deberán realizarse antes de presentar este documento como un acta formal de aceptación.
 
 
 
@@ -64,7 +64,7 @@ La propuesta inicial contempla una solución basada en React para la interfaz de
 
 
 
-La propuesta inicial presenta un presupuesto estimado de **COP $99.663.200** y un plazo de ejecución estimado de **35 días hábiles**.
+La propuesta inicial presenta un presupuesto estimado de **COP $80.309.600** y un plazo de ejecución estimado de **35 días hábiles**.
 
 
 
@@ -286,7 +286,7 @@ La propuesta inicial presenta un presupuesto estimado de **COP $99.663.200** y u
 
 |---|---:|---:|---:|
 
-| Presupuesto | $99.663.200 | $1.200.000 de costos antes de IVA | $101.343.200 (precio recalculado con IVA y margen) |
+| Presupuesto | $80.309.600 | $1.200.000 de costos antes de IVA | $81.989.600 (precio recalculado con IVA y margen) |
 
 | Tiempo de ejecución | 35 días hábiles | 3 días hábiles | 38 días hábiles |
 
@@ -342,7 +342,7 @@ La propuesta inicial presenta un presupuesto estimado de **COP $99.663.200** y u
 
 
 
-Este espacio deberá diligenciarse cuando la contraparte real revise el documento y confirme por escrito los acuerdos, observaciones y cambios de alcance.
+Este espacio deberá diligenciarse cuando la contraparte académica distinta del autor (compañero o instructor) revise el documento y confirme por escrito los acuerdos, observaciones y cambios de alcance.
 
 
 
@@ -376,7 +376,7 @@ El escenario de validación permitió identificar mejoras orientadas a fortalece
 
 
 
-Los ajustes propuestos incorporan COP $1.200.000 de costos adicionales antes de IVA y 3 días hábiles. Al recalcular IVA y margen sobre el precio de venta, la estimación académica v1.1 asciende a COP $101.343.200 y 38 días hábiles.
+Los ajustes propuestos incorporan COP $1.200.000 de costos adicionales antes de IVA y 3 días hábiles. Al recalcular IVA y margen sobre el precio de venta, la estimación académica v1.1 asciende a COP $81.989.600 y 38 días hábiles.
 
 
 

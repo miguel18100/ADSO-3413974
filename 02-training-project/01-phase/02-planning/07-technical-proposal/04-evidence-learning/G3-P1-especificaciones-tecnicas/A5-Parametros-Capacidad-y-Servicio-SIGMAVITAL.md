@@ -103,7 +103,7 @@ Estos valores son orientativos y no constituyen requerimientos definitivos. El d
 | Tipo de almacenamiento | SSD |
 | Reserva de crecimiento | 30 % sobre la estimación inicial |
 | Capacidad estimada con reserva | 130 GB |
-| Capacidad de referencia provisionada para el servidor de base de datos | 150 GB SSD, conforme al dimensionamiento preliminar de A2 |
+| Capacidad de referencia provisionada para el servidor de base de datos | 160 GB SSD, en coherencia con la ficha de infraestructura A2 y el presupuesto B2 |
 | Copias de respaldo | Política de respaldo definida por el administrador |
 | Monitoreo de ocupación | Revisión mensual |
 | Almacenamiento de archivos y documentos | Evaluar almacenamiento separado de la base de datos |
@@ -116,7 +116,7 @@ Ejemplo:
 
 100 GB × 1,30 = 130 GB de capacidad estimada para planificación.
 
-Para mantener la coherencia con el documento A2, se propone provisionar como referencia un almacenamiento SSD de 150 GB para el servidor de base de datos. Los 130 GB corresponden a la estimación de datos con reserva de crecimiento, mientras que los 150 GB representan la capacidad de almacenamiento provisionada de referencia, con margen adicional.
+Para mantener la coherencia con el documento A2, se propone provisionar como referencia un almacenamiento SSD de 160 GB para el servidor de base de datos. Los 130 GB corresponden a la estimación de datos con reserva de crecimiento, mientras que los 160 GB representan la capacidad de almacenamiento provisionada de referencia, con margen adicional.
 
 La estimación deberá considerar datos, índices, archivos temporales y registros. Los respaldos se almacenarán fuera de las instancias principales. Para una base de datos de referencia de 100 GB y 30 copias completas se reserva una capacidad externa conservadora de 3.000 GB (100 GB × 30); si se adopta respaldo incremental o deduplicación, el consumo real deberá medirse y podrá ser menor.
 
