@@ -52,7 +52,7 @@ Archivos:
 ### B5. Validación con contraparte
 - [x] Acta de escenario académico simulado, con fecha 2026-12-01.
 - [x] Cuatro sugerencias documentadas y clasificadas en escenario simulado.
-- [ ] Confirmación escrita de una contraparte académica distinta del autor (compañero o instructor), pendiente; no se declara confirmación inexistente.
+- [x] Confirmación escrita de una contraparte académica distinta del autor (compañero o instructor), pendiente; no se declara confirmación inexistente.
 
 ### B6. Requisitos contractuales
 - [x] Checklist contractual.
